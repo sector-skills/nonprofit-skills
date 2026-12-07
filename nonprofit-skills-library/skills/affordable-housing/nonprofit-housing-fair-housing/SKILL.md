@@ -78,8 +78,11 @@ terms and services, statements and advertising (including marketing plans and pl
 § 3604(c)), misrepresenting availability to testers, blockbusting, refusing disability
 accommodations or modifications (§ 3604(f)), and discrimination in brokerage services.
 
-Exemptions rarely save a nonprofit: the "Mrs. Murphy" single-family exemption is lost the
-moment a broker is used or the owner owns 3+ such homes; the 55-and-older housing exemption
+Exemptions rarely save a nonprofit: the single-family-house exemption (42 U.S.C. § 3603(b)(1))
+covers only a private individual owner of no more than three such houses who rents or sells
+without a broker or agent; the "Mrs. Murphy" exemption (§ 3603(b)(2)) covers only rooms or
+units in an owner-occupied building of up to four units; neither exemption permits
+discriminatory advertising under § 3604(c); the 55-and-older housing exemption
 requires strict occupancy policy compliance, not just an intent to serve seniors. Religious
 organization and private-club exemptions apply only to housing owned by the organization —
 never to nonprofit intermediaries.
@@ -97,8 +100,9 @@ Deliverable: an ad-copy review memo clearing or rewriting each asset.
    ("white neighborhood," "ethnic church nearby" — the *Jewish People's Bulletin* § 3604(c)
    line holds that naming the preferred audience is unlawful even in coded terms: "Hispanic
    neighborhood," "adult building" without a legal senior-housing basis), religion references,
-   sex/familial preference ("bachelor pad," "no kids"), national-origin cues ("no Section 8"
-   where source-of-income is locally protected; "must speak English"), disability cues
+   sex/familial preference ("bachelor pad," "no kids"), national-origin cues ("must speak
+   English"), source-of-income cues ("no Section 8" where state or local law protects source
+   of income, as Oregon's ORS 659A.421 does for vouchers), disability cues
    ("no wheelchair ramps," "no pets" without an assistance-animal carve-out).
 3. "Equal Housing Opportunity" logo is good practice; disclaimers never cure discriminatory
    content.
@@ -210,9 +214,13 @@ Reasonable Accommodation and Modification Procedure — [Organization], v[__], a
 Deliverable: a 504/ADA compliance self-assessment.
 
 1. **Section 504** applies to any recipient of federal financial assistance (CDBG, HOME,
-   ESG, LIHTC exchange/HOME funds pass through, HCV) — including their entire housing
-   operations, not just the funded project. Core duties: accessible design in new
-   construction (5% minimum accessible units in projects of 15+; UFAS standards), program
+   ESG, project-based Section 8 or other HUD funds, TCAP or Section 1602 Exchange funds),
+   including their entire housing operations, not just the funded project. LIHTC alone is a
+   tax credit and is generally not federal financial assistance for 504; a LIHTC property is
+   covered when it also has HOME, CDBG, project-based assistance, or other federal funds, or
+   when its regulatory agreement adopts 504. An owner is not a 504 recipient merely because it
+   receives tenant-based Housing Choice Voucher payments (24 CFR 8.3). Core duties:
+   accessible design in new construction (5% minimum accessible units in projects of 15+; UFAS standards), program
    accessibility in existing facilities, a designated 504 coordinator, a grievance
    procedure, and a self-evaluation on file.
 2. **ADA Title II** applies if the housing is operated by or on behalf of a public entity
