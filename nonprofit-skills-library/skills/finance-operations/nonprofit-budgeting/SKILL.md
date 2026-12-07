@@ -7,6 +7,7 @@ metadata:
   supervision_note: "The board adopts this; errors propagate through the whole year."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-11-25"
 ---
 
 # Nonprofit Budgeting
@@ -31,7 +32,7 @@ reporting. Treat it as three linked documents, not one:
    categories.
 3. **Functional allocation** — the same expense dollars re-cut into Program Services, Management &
    General, and Fundraising, per FASB ASC 958-720. This is what a board and outside reviewers (Charity
-   Navigator, GuideStar/Candid, grantors) will judge.
+   Navigator, Candid (formerly GuideStar), grantors) will judge.
 
 ## Budgeting Methodologies — Choosing and Naming the Approach
 
@@ -158,8 +159,9 @@ Requested action: [motion text]
   year-end.
 - Approving a deficit budget without an explicit reserve drawdown plan and reserve-policy check.
 - Dumping all occupancy, IT, and admin salaries into Management & General without allocation, which
-  inflates the reported overhead ratio and triggers funder/watchdog scrutiny (Charity Navigator and BBB
-  Wise Giving Alliance both flag high M&G ratios). Fix by allocating a reasonable share of shared costs
+  inflates the reported overhead ratio and triggers funder/watchdog scrutiny (Charity Navigator scores
+  the program expense ratio, and BBB Wise Giving Alliance Standard 8 expects at least 65% of total
+  expenses to go to programs). Fix by allocating a reasonable share of shared costs
   to programs based on actual usage.
 - Over-allocating to programs to make the overhead ratio look artificially low; this fails an audit or
   a funder cost review when the allocation basis isn't documented and reproducible. Every allocation
