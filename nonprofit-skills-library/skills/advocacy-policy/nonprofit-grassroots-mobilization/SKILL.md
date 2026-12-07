@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Public action alerts speak for the organization and count toward lobbying."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-11-18"
 ---
 
 # Nonprofit Grassroots Mobilization
@@ -44,8 +45,9 @@ asking a past petition-signer to do so converts far better.
    "Urgent: Take Action Now")
 2. **One-sentence stakes statement**: what's at risk, in plain language, no jargon
 3. **The single ask**, stated as one clickable action ("Tell your senator to vote no") — never bundle
-   multiple asks in one alert; split-test data across the sector consistently shows single-ask alerts
-   outperform multi-ask ones
+   multiple asks in one alert; one ask per email is the standard rule in advocacy email practice guides.
+   If you want proof for your own list, A/B test a single-ask send against a multi-ask send and compare
+   completed actions
 4. **Brief why-it-matters** (2-3 sentences, values/story-driven — this is where emotional framing
    belongs, unlike the policy brief which leads with the ask itself)
 5. **The action button/link**, above the fold and repeated once more at the bottom
@@ -75,7 +77,8 @@ asking a past petition-signer to do so converts far better.
    astroturfing to legislative offices
 2. Provide an editable pre-drafted message/script, not a locked template — legislative staff report
    discounting identical mass-copy messages more than personalized ones; encourage at least a
-   one-line personal edit
+   one-line personal edit (Congressional Management Foundation surveys of congressional staff rate
+   individualized messages far above identical form messages)
 3. For call tools: give a short script with the ask stated in the first sentence, since staff
    answering calls are often tallying position counts quickly
 4. Track completion (calls connected/emails sent), not just tool page-views, as the real mobilization
@@ -102,15 +105,20 @@ Before sending any alert or launching a tool:
 - [ ] Any deadline or urgency marker is real (vote date, comment close) and stated accurately.
 - [ ] The call/email tool is district-matched and the message is editable.
 - [ ] No candidate, party or election reference appears; if one is needed, stop and use `nonprofit-voter-engagement`.
-- [ ] If the alert asks the public to contact legislators about specific legislation, it is flagged as
-      grassroots lobbying and its costs are logged for the organization's lobbying limits
-      (see `nonprofit-c3-c4-structure`).
+- [ ] If the alert or petition refers to specific legislation, takes a position, and asks people to
+      contact or petition legislators (city and county councils count), it is flagged as grassroots
+      lobbying (26 CFR 56.4911-2(b)(2)) and its costs are logged for the organization's lobbying limits.
+      Two exceptions change the category, not the logging: an alert sent only to members (26 CFR
+      56.4911-5(f): dues or more than nominal money or time) is direct lobbying, and an alert on a
+      ballot measure sent to voters in that jurisdiction is direct lobbying. Organizations without the
+      501(h) election still log it for the "substantial part" test. For the classification, use
+      `nonprofit-legislative-advocacy`; for the limits, use `nonprofit-c3-c4-structure`.
 - [ ] The alert has been reviewed by the person who approves public statements; it speaks for the organization.
 
 ## Common Failure Modes
 
-- **Multi-ask alerts.** Asking for a signature, a donation, and a call in one email measurably
-  depresses completion of all three; isolate one ask per send.
+- **Multi-ask alerts.** Asking for a signature, a donation, and a call in one email splits attention
+  and usually lowers completion of the main action; isolate one ask per send.
 - **Nationally-open call/email tools.** Letting anyone message any legislator regardless of
   district dilutes credibility with legislative offices and can look like astroturfing.
 - **Dead-end petitions.** No next-rung ask after signature wastes the peak-engagement moment.
@@ -120,8 +128,9 @@ Before sending any alert or launching a tool:
   rates on every subsequent alert once supporters learn to discount the org's urgency signal.
 - **No rapid-response template pre-built.** Missing a fast-moving legislative window because the
   first draft only starts after the moment breaks.
-- **Confusing this with electoral activity.** Action alerts about a bill or ballot measure are issue
-  advocacy; alerts that reference a candidate's election require the stricter nonpartisan rules in
+- **Confusing this with electoral activity.** Action alerts about a bill or ballot measure are
+  lobbying, not campaign intervention (under 501(h), ballot-measure alerts to the voting public count as
+  direct lobbying, 26 CFR 56.4911-2(b)(1)(iii)); alerts that reference a candidate's election require the stricter nonpartisan rules in
   `nonprofit-voter-engagement` — never blend a legislative action alert with candidate framing.
 
 ## For advisors
