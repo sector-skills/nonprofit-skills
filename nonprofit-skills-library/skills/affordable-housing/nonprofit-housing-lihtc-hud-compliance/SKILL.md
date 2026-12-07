@@ -88,10 +88,17 @@ Gross rent = rent charged (including mandatory charges) plus the utility allowan
   approach where the HFA permits). Update allowances on the HFA's schedule — commonly annually — and
   apply at the next lease or renewal per state rules. A stale allowance silently pushes gross rent
   over the limit; it is one of the most common findings.
-- **Gross rent floor.** In low-income areas the statutory floor can exceed the
-  30%-of-imputed-income calculation. The HFA's tables bake this in — use them.
-- Test gross rent at move-in and every certification. Even a few dollars over the limit makes the
-  unit noncompliant for the whole period.
+- **Gross rent floor.** Under [§42(g)(2)(A)](https://www.law.cornell.edu/uscode/text/26/42), the income
+  limit used for rents never drops below the limit in effect when the floor took effect, so the
+  maximum rent does not fall when area income limits decline. [Rev. Proc. 94-57](https://www.treasurer.ca.gov/sites/default/files/2026-01/1994-57_proc.pdf)
+  sets that date: the initial allocation date (or determination letter date for bond-financed
+  buildings), unless the owner elected the placed-in-service date and told the HFA by that date.
+  Keep the election record in the compliance file and check which date applies before using the
+  HFA's tables.
+- Test gross rent at move-in and every certification. Even a few dollars over the limit in any
+  month takes the unit out of low-income status for the rest of the owner's tax year; it is back in
+  compliance on the first day of the next tax year if rent is then within the limit. Refunding the
+  excess does not restore the credit ([IRS Guide for Completing Form 8823, ch. 11](https://www.irs.gov/pub/irs-pdf/p5913.pdf)).
 
 ### Tenant certifications
 
@@ -314,8 +321,8 @@ Sequence for an on-site review by a state HFA, PJ, PHA, or HUD contract administ
 
 | Finding | Why it happens | Remedy and control |
 |---|---|---|
-| Missing/late annual recert | No tickler system; recerts keyed to lease date not cert date | Recertify immediately, backdate effective date per agency guidance, adopt a 90-day tickler with escalation at 60 days |
-| Rent over limit (incl. mandatory fees) | Fees added without gross-rent test; stale rent tables | Refund/credit the overcharge to tenants, adjust rent prospectively, add a gross-rent test to every lease-up and renewal workflow |
+| Missing/late annual recert | No tickler system; recerts keyed to lease date not cert date | Recertify now, either on current income and limits or as a retroactive recert using the income, assets and limits in place on the due date; date and sign all documents with the current date and never backdate them (the effective date stays the move-in anniversary, per the [8823 Guide, ch. 5](https://www.irs.gov/pub/irs-pdf/p5913.pdf)); adopt a 90-day tickler with escalation at 60 days |
+| Rent over limit (incl. mandatory fees) | Fees added without gross-rent test; stale rent tables | Refund/credit the overcharge to tenants (this does not restore credit for that tax year), adjust rent prospectively, add a gross-rent test to every lease-up and renewal workflow |
 | Utility allowance out of date | Allowance updates not calendared | Recompute gross rents with the current allowance, refund overcharges, calendar the HFA's allowance update date |
 | Student rule violation | Move-in questionnaire never re-administered | Cure by correcting household composition or documenting an exception; re-verify student status at every annual recert |
 | File documentation order/signature errors | Loose filing practices; unsigned forms | Rebuild the file to the standard order; dual review of every new file before closing |
