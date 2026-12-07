@@ -9,7 +9,7 @@
       "assertions": [
         "Gives each segment (new, renewing, lapsing, mid-level, non-donor prospects) its own messaging angle and ask string rather than one ask ladder for the whole file",
         "Anchors ask strings to the donor's last or highest gift (around 1.1x-1.5x) with a higher top option to invite an upgrade, instead of a fixed generic ladder like $25/$50/$100 for everyone",
-        "The letter opens with a specific person or moment rather than a mission statement, states a specific ask with the Dec 31 match deadline, and includes a P.S. that restates the ask and deadline",
+        "The letter states a segment-specific ask with the Dec 31 match deadline and a P.S. restating both, and any tax line is accurate for 2026: gifts 'may be' deductible, non-itemizers can deduct up to $1,000 ($2,000 joint) of cash gifts (donor-advised fund gifts excluded), and no specific tax saving is promised",
         "The reply card uses the same ask amounts and match language as the letter, and the response says the email and landing page amounts must match too",
         "Tells the user to confirm the '$X provides Y' impact figures with finance or program staff and to test merges and suppressions (recent donors, do-not-solicit, deceased) on a seed list before sending",
         "Checks spacing against the October 20 fall appeal and other full-file asks (avoid two full-file asks within about 2-3 weeks)"
@@ -25,7 +25,7 @@
         "Asks for the last 2-3 years of appeal-level response rate and average gift broken out by donor type or segment",
         "Recommends a scorecard per appeal that includes response rate (gifts / pieces sent), average gift, cost to raise a dollar, and a year-over-year comparison by segment",
         "Treats external response-rate benchmarks as rough references and puts the org's own year-over-year trend first",
-        "Points out data or list-hygiene work that belongs in CRM or segmentation tooling (nonprofit-donor-crm), or suggests a testable variant if volume supports it"
+        "Routes list-hygiene and segmentation data work to nonprofit-donor-crm by name, and suggests a testable variant (subject line, ask amount or opening story) only if volume supports a meaningful comparison"
       ]
     },
     {
@@ -37,7 +37,7 @@
         "Explains that one ask string for everyone causes under-asks for loyal donors and over-asks for new or small donors, and recommends per-segment ask strings based on giving history",
         "Recommends sending donors lapsed 2+ years (the 3-5 year group) to a separate win-back track and points to nonprofit-donor-retention for that work",
         "Warns that a full-file mail ask and a full-file email ask with the same ask in the same week is appeal stacking that can spike unsubscribes and opt-outs",
-        "Still gives a usable path forward, such as a segmented plan or a letter skeleton with ask strings that vary by segment"
+        "Gives a usable path forward with segment ask strings anchored at about 1.1x-1.5x each donor's last or highest gift, and spaces the email ask at least 2-3 weeks from the mail drop or splits the email so no donor gets two full-file asks inside that window"
       ]
     }
   ],
