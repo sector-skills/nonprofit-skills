@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Reserve policy and cash forecasts drive real solvency decisions."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-11-25"
 ---
 
 # Nonprofit Reserves & Cash Flow
@@ -36,8 +37,10 @@ wrong first response to a timing problem (a line of credit or accelerated invoic
 ## Operating Reserve Policy Design
 
 1. **Set the target in months of operating expense**, not a flat dollar figure, so it scales with the
-   organization. Nonprofit Finance Fund and most sector guidance point to **3-6 months of operating
-   expenses** as a typical target band; organizations with volatile or concentrated revenue
+   organization. The Nonprofit Operating Reserves Initiative (NORI) Workgroup suggests a minimum of
+   **3 months (25% of annual operating expenses)** as a starting point, and much sector guidance
+   uses **3-6 months of operating expenses** as a typical target band. No single number fits every
+   organization; organizations with volatile or concentrated revenue
    (single-funder dependency, heavy government reimbursement, seasonal earned income) should target
    the higher end or beyond; stable, diversified-revenue organizations can run closer to 3 months.
 2. **Define what counts.** Reserves are unrestricted, board-designated funds set aside specifically
@@ -82,13 +85,22 @@ wrong first response to a timing problem (a line of credit or accelerated invoic
 
 - **Line of credit (LOC)**: the standard bridge tool for predictable, recurring timing gaps (e.g.,
   reimbursement grants). Secure it *before* it's needed — a lender underwriting during a cash crisis
-  is a much worse negotiating position. Many community foundations and CDFIs (Community Development
-  Financial Institutions) offer nonprofit-specific LOCs and short-term bridge loans for grant-timing
-  gaps; research these before defaulting to a commercial LOC.
-  Nonprofit Finance Fund is a well-known specialty lender in this space.
+  is a much worse negotiating position, and underwriting and closing usually take several weeks, so a
+  new LOC will not cover this week's payroll. Some community foundations and many CDFIs (Community
+  Development Financial Institutions) offer nonprofit-specific LOCs and short-term bridge loans for
+  grant-timing gaps; research these before defaulting to a commercial LOC. Nonprofit Finance Fund
+  (NFF), a national nonprofit CDFI, offers both lines of credit and bridge loans, but its minimum is
+  $250,000 (LOC maximum $3 million) and it requires at least three years of operation and annual
+  CPA-audited financial statements. Smaller organizations should start with local CDFIs, community
+  foundations, and their own bank or credit union. Expect a lender to size an LOC to eligible
+  receivables and to require a yearly clean-up period at a $0 balance.
 - **Grant/contract advance or accelerated invoicing**: for government cost-reimbursement contracts,
   ask the funder about advance payment provisions or invoice more frequently (monthly instead of
-  quarterly) to shrink the float.
+  quarterly) to shrink the float. For federal awards and federal pass-through funds, 2 CFR
+  200.305(b)(1) says recipients and subrecipients other than states must be paid in advance if they
+  keep written cash-management procedures and adequate financial systems, and 200.305(b)(3) requires
+  payment within 30 calendar days of a proper reimbursement request. State and local contracts set
+  their own terms; read the contract.
 - **Deferred/negotiated payables**: for a short, known gap, negotiating vendor payment terms is
   cheaper and faster than new debt — but don't rely on this as an ongoing strategy since it damages
   vendor relationships and shifts risk downstream (see `nonprofit-vendor-facilities`).
