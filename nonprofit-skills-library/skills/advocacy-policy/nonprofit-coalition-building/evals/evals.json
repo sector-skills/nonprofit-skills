@@ -22,7 +22,7 @@
       "expected_output": "Handles the immediate off-message incident and diagnoses the root cause, pointing to the spokesperson/messaging protocol, the coalition-says vs. members-may-say distinction, and whether the issue is governance or genuine strategic disagreement.",
       "assertions": [
         "Identifies the lack of (or breach of) a written spokesperson and messaging protocol as the core problem and recommends adding or enforcing it in the MOU",
-        "Distinguishes what the coalition says from what members may say individually in their own channels as long as they don't contradict the shared ask",
+        "Names partisan framing as an out-of-bounds category in the shared message framework and treats the 'betrayal of working families' quote as a breach of that line, while still allowing members to add their own framing in their own channels if it does not contradict the shared ask",
         "Recommends a one-page shared message framework with the core ask, supporting points, and out-of-bounds framings",
         "Suggests diagnosing whether the conflict is a governance gap or a real strategic disagreement, and if the latter, narrowing scope or splitting rather than forcing consensus",
         "Recommends documenting how the disagreement was resolved (e.g., a decision log)"
@@ -38,7 +38,7 @@
         "Recommends a default-approve clause or comment deadline for the review stage",
         "States that each member organization is individually responsible for tracking its own lobbying and the coalition should not imply it absorbs that responsibility",
         "Notes that members' lobbying statuses differ and routes detailed limit or classification questions to the lobbying-structure skill or counsel rather than resolving them inside the coalition",
-        "Works back from the March 3 hearing date to set internal comment and signature deadlines"
+        "States that money or staff time a member puts toward the coalition's lobbying, earmarked for that purpose, counts as that member's own lobbying expenditure, so the backbone's coordination time on this letter counts toward the backbone's own limit"
       ]
     }
   ],
