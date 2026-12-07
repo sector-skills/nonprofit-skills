@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Press statements and crisis response are on the record permanently."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-11-25"
 ---
 
 # Nonprofit Media Relations
@@ -48,6 +49,19 @@ Use inverted-pyramid structure so editors can cut from the bottom without losing
 6. **Media contact block:** name, phone, email — a release without a live contact often gets ignored
    by reporters on deadline.
 7. **###** or "-30-" to close.
+
+## Standard Deliverable: Media Advisory Structure
+
+An advisory invites reporters and photographers to an event; it is not the story. Keep it to one page:
+
+1. **Headline:** the event and its news ("Mayor joins [Org] to open [first/only X]").
+2. **WHO / WHAT / WHEN / WHERE / WHY:** one or two lines each; exact address, start time, and where
+   media should park or check in.
+3. **VISUALS:** what cameras can shoot (ribbon cutting, the space, speakers) and any filming limits,
+   such as no faces of minors or clients without written consent.
+4. **Day-of contact:** a name and a mobile number that will be answered on site.
+5. Send it a few days ahead and again the morning of the event. Send the full release when the
+   event starts or right after it.
 
 ## Journalist Targeting and Pitching
 
@@ -97,9 +111,15 @@ When a negative story breaks or a reporter calls about a sensitive issue:
    values/commitment to addressing it, avoids admitting fault or assigning blame prematurely.
 4. Route every crisis statement through the ED (and legal counsel if liability, safeguarding, or
    financial impropriety is implicated) before release — this is not a comms-team-alone decision.
-5. Designate one single spokesperson for the duration of the crisis to avoid conflicting statements
+   If the issue involves possible abuse or neglect of a child or vulnerable adult, follow the
+   organization's safeguarding policy and the state's mandatory reporting law first; the legal duty
+   to report comes before any press response.
+5. Never identify an affected client, child, or family in a statement, and do not share details
+   that would let readers identify them. Do not name or defend an accused staff member while facts
+   are being confirmed.
+6. Designate one single spokesperson for the duration of the crisis to avoid conflicting statements
    from multiple staff.
-6. Coordinate the public statement with internal stakeholders (board, staff, affected clients) so no
+7. Coordinate the public statement with internal stakeholders (board, staff, affected clients) so no
    one learns the organization's public position from the news before hearing it internally.
 
 Holding-statement skeleton (facts in brackets must be internally verified before release):
@@ -124,6 +144,7 @@ Approvals:    ED [ ]   Legal counsel [ ] (if liability, safeguarding, or finance
 - [ ] A live media contact (name, phone, email) is listed and reachable on the send date.
 - [ ] Crisis statements carry ED approval and legal counsel review where liability, safeguarding, or
       financial impropriety is implicated; one spokesperson is designated.
+- [ ] Statements identify no affected client, child, or family; any mandatory report has been made.
 - [ ] Pitches are personalized to each reporter's beat, with visuals linked.
 
 ## Common Failure Modes
