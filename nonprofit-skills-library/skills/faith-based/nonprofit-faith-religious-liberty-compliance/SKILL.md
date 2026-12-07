@@ -163,8 +163,10 @@ discovering the religious-character trade-offs at the first audit.
    1557 exposure — is the organization principally engaged in health services (all operations
    subject) or providing an isolated service? Verify current HHS OCR guidance and the status
    of Franciscan Alliance-line injunctions in the circuit. Model financial-audit exposure
-   under 2 CFR Part 200 (Uniform Guidance) and Single Audit Act thresholds ($750,000 in
-   federal funds triggers a Single Audit — verify current FY threshold in 2 CFR 200.501).
+   under 2 CFR Part 200 (Uniform Guidance) and Single Audit Act thresholds (expending
+   $1,000,000 or more in federal awards in a fiscal year triggers a Single Audit for fiscal
+   years beginning on or after October 1, 2024; earlier fiscal years used $750,000. Verify
+   the current threshold in 2 CFR 200.501).
 10. **Board decision with a mission-drift trip-wire**: the decision memo goes to the board
     with three columns — what we gain (revenue, reach, credibility), what we give up
     (separation costs, notice-and-referral obligation, audit exposure, hiring uncertainty),
@@ -299,9 +301,12 @@ procedure; and how to file a complaint with the awarding agency's civil-rights o
 
 Deliver at intake, post visibly in the service space, translate into the languages spoken by a
 meaningful share of beneficiaries, and get signed receipt. Verify the operative agency's
-current model notice — the Biden-era HHS rule (89 FR 15671, March 4, 2024) restored the
-alternative-provider referral requirement that Trump-era EO 13831 had rolled back for HHS
-programs; agencies vary and the operative rule can move.
+current model notice. The 2024 joint rule (89 FR 15671, March 4, 2024; HHS amendments at
+89 FR 15721) restored the written beneficiary notice that the 2020 rule had removed. For HHS
+it did not restore a mandatory alternative-provider referral: under 45 CFR 87.3(m) and
+appendix A, the HHS awarding agency may require the notice to tell beneficiaries they can ask
+the agency about other federally funded providers in their area. As of November 2026, Part 87
+shows no amendment after the 2024 rule. Agencies vary and the operative rule can move.
 
 Notice skeleton — adapt to the operative agency's current model language; counsel reviews before use:
 
