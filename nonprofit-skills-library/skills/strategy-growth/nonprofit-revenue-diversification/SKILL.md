@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Earned-income and social-enterprise models raise unrelated business income tax questions."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-11-18"
 ---
 
 # Nonprofit Revenue Diversification
@@ -31,10 +32,12 @@ contributed sources.
    largest funder/contract, (b) the largest revenue *type* (grants vs. individual giving vs. earned
    income vs. events), and (c) government funding overall. A widely used rule of thumb: no single
    source above roughly 25-30% of total revenue is a healthier risk profile; above ~50% from one
-   source or one revenue type is a red-flag concentration that funders, auditors, and rating
-   agencies (e.g., Charity Navigator's revenue diversification factors) will flag. These are rules
-   of thumb, not standards; verify current rating methodology on Charity Navigator's site before
-   citing it to a board or funder.
+   source or one revenue type is a red-flag concentration that funders, lenders, and auditors
+   may question. These are rules of thumb, not standards. Charity Navigator's current Encompass
+   financial-health metrics (program expense ratio, liabilities to assets, working capital,
+   fundraising efficiency) do not score revenue concentration, so do not cite a rating agency as
+   the source of these thresholds; check its current methodology before citing it to a board or
+   funder.
 2. **Classify current mix** as contributed vs. earned. Resilient organizations typically blend
    both; pure earned-income shifts can drift mission focus, and pure contributed reliance creates
    funder-dependency risk.
@@ -42,7 +45,7 @@ contributed sources.
    earned revenue) → program-integrated social enterprise (the venture *is* the program, e.g., a
    job-training cafe) → mission-related business (funds the mission, doesn't deliver it directly,
    e.g., a thrift store) → unrelated business (pure revenue diversification, no mission link, e.g.,
-   renting excess parking). Program-integrated ventures have the strongest mission case but the
+   running a paid public parking lot). Program-integrated ventures have the strongest mission case but the
    hardest unit economics (staff time split between training and production); unrelated ventures
    have the cleanest economics but weakest mission narrative and the most UBIT exposure.
 
@@ -63,8 +66,19 @@ contributed sources.
    no, and (a) and (b) are yes, the net income is likely subject to UBIT (reported on Form 990-T) —
    this doesn't bar the venture, but changes the tax and reporting picture and should be flagged to
    the org's accountant/counsel early, not discovered after launch. Common UBIT exceptions to check:
-   substantially-all-volunteer-labor exception, convenience-of-members exception, and the
+   substantially-all-volunteer-labor exception, the convenience exception (a 501(c)(3) business run
+   mainly for the convenience of its members, students, patients, officers, or employees), and the
    sale-of-donated-goods exception (thrift stores).
+   Then check the modifications that exclude passive income from UBTI: dividends, interest,
+   royalties, and rents from real property are generally excluded. The rent exclusion does not
+   apply when personal services are provided to the occupant (the IRS gives parking-lot space as an
+   example), when personal property is a large share of the rent, when the rent depends on the
+   tenant's income or profits, or when the property is debt-financed. Payments from a controlled
+   subsidiary can also be taxable. A facility rental or licensing deal can be outside UBIT even
+   though it is not mission-related, so do not assume either way.
+   Filing: Form 990-T is required when gross income from all unrelated businesses is $1,000 or
+   more. Each unrelated trade or business is computed separately (a separate Schedule A for each),
+   so a loss from one venture cannot offset a profit from another.
 4. **Legal structure decision**: Run the venture inside the existing 501(c)(3) (simplest, but exposes
    the parent to the venture's liability and any UBIT), or spin it into a separate taxable
    subsidiary (cleaner liability and tax separation, but adds legal/accounting overhead and requires
@@ -72,7 +86,8 @@ contributed sources.
    revenue or risk profile is large relative to the parent's budget, or if there's outside investment
    or complex liability exposure (e.g., a commercial kitchen, a retail lease).
    UBIT rules, exceptions, and Form 990-T requirements change; confirm current IRS guidance (Pub.
-   598 and the Form 990-T instructions) with the accountant or counsel.
+   598, last revised March 2021, and the Form 990-T instructions for the current tax year) with
+   the accountant or counsel.
 5. **Pilot before scaling**: Launch a time-boxed pilot (one site, one cohort, 6-12 months) with clear
    go/no-go financial and mission-fit thresholds before committing capital to a full build-out.
 6. **Governance and approval**: Present the business case to the board as a distinct decision (not
