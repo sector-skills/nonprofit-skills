@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Gift agreements, multi-year pledges and naming rights are enforceable commitments."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-11-18"
 ---
 
 # Major & Principal Gift Strategy
@@ -56,6 +57,12 @@ confidence in a near-term ask.
 4. Decide the ask structure: outright cash, multi-year pledge (typically 3-5 years), or a
    blended cash + appreciated stock/DAF gift. Multi-year pledges let you propose a materially
    larger total commitment at a comfortable annual cash-flow level for the donor.
+   If the donor plans to pay a pledge from a donor-advised fund (DAF), set it up with care. Under
+   [IRS Notice 2017-73](https://www.irs.gov/pub/irs-drop/n-17-73.pdf), a DAF grant can pay a
+   pledge only if the DAF sponsor makes no reference to the pledge, the donor gets no other
+   more-than-incidental benefit (such as gala tickets) from the grant, and the donor claims no
+   deduction for the grant. DAF sponsors also set their own grant policies, so record planned
+   DAF payments in the agreement as an intention and confirm the sponsor's rules.
 5. Identify the right asker (peer-to-peer solicitation by a board member or major donor
    consistently outperforms staff-only asks) and confirm they are briefed and rehearsed.
 
@@ -88,6 +95,10 @@ confidence in a near-term ask.
 6. Conduct the solicitation; record the outcome, amount, and any conditions immediately.
 7. On a "yes," draft the gift agreement within 5-10 business days while intent is fresh; route
    through legal/finance review before signature for any gift with naming rights or restrictions.
+   Send a written acknowledgment for each payment of $250 or more, stating the amount (or a
+   description of non-cash property, without a value) and whether any goods or services were
+   provided ([IRS written acknowledgments](https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-contributions-written-acknowledgments)).
+   Ask finance or counsel how to describe any benefit the donor receives in return.
 8. On a multi-year pledge, set up pledge reminder and payment tracking (a stewardship handoff to
    `nonprofit-donor-retention`).
 
@@ -119,6 +130,8 @@ Before the ask, and again before any gift agreement is signed:
   commitments and variance clause match the proposal and the donor's verbal yes.
 - [ ] The org can deliver any restricted purpose long term, and naming terms fit its gift
   acceptance and naming policies.
+- [ ] Any pledge payments planned from a donor-advised fund follow IRS Notice 2017-73 (no
+  reference to the pledge by the sponsor, no other benefit to the donor, no deduction for the grant).
 - [ ] Legal and finance have reviewed any agreement with naming rights, restrictions or a
   multi-year pledge before signature.
 
