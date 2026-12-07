@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Summarises financials for lay readers; the numbers must match the statements."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-11-25"
 ---
 
 # Nonprofit Annual Report
@@ -48,7 +49,10 @@ Boards and lay donors misread raw financial statements; the annual report's job 
 duplication:
 
 - Convert the functional expense allocation into a simple donut/bar chart showing Program %,
-  Management & General %, Fundraising %, sourced from the audited statement of functional expenses.
+  Management & General %, Fundraising %, sourced from the audit's analysis of expenses by function
+  and nature. Under GAAP (ASU 2016-14) every nonprofit reports this analysis, but it may appear on the
+  face of the statement of activities, as a separate statement of functional expenses, or in the
+  notes; check all three places. On Form 990 the same split is Part IX, line 25, columns (B)-(D).
   State the methodology briefly ("shared costs allocated by staff time") if allocation isn't obvious.
 - Show a 2-3 year trend for total revenue and program expense, not just one year in isolation — a
   single year can mislead (e.g., a one-time bequest inflating revenue).
@@ -59,6 +63,10 @@ duplication:
 - Always reconcile: numbers in the annual report must match the audited financials or 990 for the
   same fiscal year; a mismatch (even from good-faith rounding or a different reporting period) is the
   most common credibility failure reviewers catch.
+- Pick one source for the whole section and name it. Audit and 990 totals often differ for normal
+  reasons (for example, donated services or investment expenses treated differently); organizations
+  with audited statements reconcile those differences on Form 990 Schedule D, Parts XI-XII. Do not mix
+  audit revenue with 990 expenses.
 
 One-page financial summary skeleton (fill only with figures from the audit/990; leave blanks blank):
 
@@ -76,7 +84,7 @@ Expenses by function         $            % of total
   Fundraising                $[  ]        [  ]%
 Methodology note: [how shared costs were allocated, e.g., by staff time]
 Context line: [plain-language caveat on what the ratio does and does not mean]
-Tie-out: totals match [audit / 990 line references] for the same fiscal year — checked by [name]
+Tie-out: totals match [audit page or note / 990 Part VIII line 12, Part IX line 25] for the same fiscal year — checked by [name]
 ```
 
 ## Step-by-Step: Producing the Report
