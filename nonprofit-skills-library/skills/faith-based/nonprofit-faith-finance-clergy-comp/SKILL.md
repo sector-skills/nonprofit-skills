@@ -184,8 +184,9 @@ This split status constantly trips up new church treasurers and secular payroll 
   warrants.
 - **Legitimate 1099 cases** are narrow: **guest/supply preacher** paid a one-time honorarium, a
   **visiting scholar**, a **wedding officiant** not on staff, an **itinerant evangelist**, or a
-  **musician** hired for a single service. Issue a 1099-NEC if $600+ in a calendar year (verify the
-  current reporting threshold in the Form 1099-NEC instructions).
+  **musician** hired for a single service. Issue a 1099-NEC if payments reach the calendar-year
+  threshold: $600 for payments made through 2025, $2,000 for 2026 and $2,100 for 2027 (indexed
+  yearly after 2026; verify in the Form 1099-NEC instructions).
 - **Denominational assignment vs. local call**. In appointive systems (United Methodist, Roman
   Catholic, LDS, some Episcopal functions), the denomination/bishop appoints, but the local
   church is usually the employer of record for payroll unless the denominational structure
@@ -211,8 +212,8 @@ This split status constantly trips up new church treasurers and secular payroll 
     a $50,000 "purse" cannot.
   - **Honorarium for a wedding, funeral, or bar/bat mitzvah** paid by the family directly to the
     clergyperson: **self-employment income on Schedule C**, reported by the payer on 1099-NEC if
-    $600+. If the congregation requires all fees be paid to the church and then to the
-    clergyperson, they become W-2 wages.
+    at or above the reporting threshold ($2,000 for 2026). If the congregation requires all fees
+    be paid to the church and then to the clergyperson, they become W-2 wages.
   - **Truly private gift** from one congregant — direct, unsolicited, unaggregated, motivated by
     personal relationship — is likely a §102 gift, not taxable, and **not deductible** by the
     giver. No charitable deduction is available for a designated gift to a specific individual
@@ -327,7 +328,9 @@ comp is set or materially changed; a raise approved in a hallway conversation ha
    adopted by the next meeting.
 6. **Refresh annually** and put a comp-committee cycle on the calendar. Every material change
    (raise, new benefit, one-time bonus) needs its own presumption-building record. If comp was
-   set without the process, rerun it retroactively for the current year.
+   set without the process, run the full process now and apply the result only to pay going
+   forward. The presumption covers only pay approved in advance, so it does not reach amounts
+   already paid; review those past payments for excess benefit and correct any excess.
 7. **Watch the total**. A pastor with $70,000 salary, $30,000 housing allowance, rent-free
    parsonage (~$36,000 FRV), $10,000 SECA offset, 12% retirement, full HRA, and a $15,000
    Christmas offering has a very different total than the salary line suggests.
@@ -357,7 +360,8 @@ comp is set or materially changed; a raise approved in a hallway conversation ha
 - Most congregations are too small for a group plan. The two workable HRA substitutes:
   - **QSEHRA (Qualified Small Employer HRA)** — fewer than 50 FTEs, no group plan offered.
     Reimburses individual-market premiums and qualified medical expenses up to statutory annual
-    caps (indexed; ~$6,150 self / ~$12,450 family for 2024 — verify current year). 90-day written
+    caps (indexed; $6,450 self / $13,100 family for 2026 and $6,700 / $13,550 for 2027; verify
+    the current year in the IRS annual revenue procedure). 90-day written
     notice required.
   - **ICHRA (Individual Coverage HRA)** — no size limit, no dollar cap; employees must be
     enrolled in individual-market coverage; can be varied by defined employee classes.
