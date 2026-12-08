@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Mergers, joint ventures and fiscal sponsorship are legal structures requiring counsel."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-11-18"
 ---
 
 # Nonprofit Mergers & Fiscal Sponsorship
@@ -27,10 +28,12 @@ and **fiscal sponsorship** (model choice plus the Agreement Key Terms Checklist)
 
 ## Core Framework: Types of Combination
 
-From least to most integrated: strategic alliance (closer to `nonprofit-coalition-building` if
-advocacy-focused) → joint venture (a new, often jointly governed program or entity; parents stay
-independent) → fiscal sponsorship → full merger/consolidation.
+From least to most integrated:
 
+1. **Strategic alliance**: shared work under a contract or MOU; each organization stays fully
+   independent (closer to `nonprofit-coalition-building` if advocacy-focused).
+2. **Joint venture**: a new, often jointly governed program or entity; the parents stay
+   independent.
 3. **Fiscal sponsorship** — A sponsored project operates under a sponsor's 501(c)(3) status rather
    than obtaining its own; two standard models:
    - **Model A (Comprehensive/Direct)**: The project's staff become employees of the sponsor, the
@@ -40,14 +43,21 @@ independent) → fiscal sponsorship → full merger/consolidation.
      administrative/HR infrastructure they can't build themselves yet.
    - **Model C (Pre-Approved Grant Relationship / Independent Contractor)**: The project remains its
      own separate (often unincorporated) entity or runs through its own staff/contractors; the
-     sponsor simply receives funds on the project's behalf and re-grants them, exercising expenditure
-     responsibility but with a lighter touch than Model A. Best for a mature project team that mainly
-     needs 501(c)(3) status for grant eligibility, not back-office infrastructure.
+     sponsor receives funds restricted to the project's purpose and grants them to the project under a
+     written grant agreement, keeping discretion and control over the funds but with a lighter touch
+     than Model A. The project keeps its own liabilities and tax reporting. Best for a mature
+     project team that mainly needs 501(c)(3) status for grant eligibility, not back-office
+     infrastructure.
    Nonprofit-specific terminology to use precisely with clients: "fiscal sponsor," "sponsored
-   project," "expenditure responsibility" (the sponsor's legal obligation under Model C to ensure
-   funds are used for the intended charitable purpose) — using "fiscal agent" instead of "fiscal
-   sponsor" is a common and legally meaningful error, since a fiscal agent relationship (no real
-   discretion/control by the sponsor) can jeopardize the arrangement's tax treatment.
+   project," "discretion and control" (also called variance power: the sponsor's authority over how
+   funds received for the project are spent, which is what makes gifts deductible as gifts to the
+   sponsor; see Rev. Rul. 68-489). "Expenditure responsibility" is a private-foundation rule under
+   IRC 4945(h) for grants to non-charities. It does not bind a public-charity sponsor, though many
+   Model C sponsors copy its practices (pre-grant review, written grant terms, regular reports).
+   Using "fiscal agent" instead of "fiscal sponsor" is a common and legally meaningful error. In
+   a fiscal agent relationship the charity acts on the project's direction with no discretion or
+   control, so donations count as gifts to the project and are generally not deductible if the
+   project is not itself a 501(c)(3).
 4. **Full merger/consolidation** — Two entities combine into one surviving entity (statutory merger)
    or both dissolve into a new third entity (consolidation); alternatively, one becomes a subsidiary
    of the other (parent-subsidiary restructure) short of a full legal merger.
@@ -64,7 +74,8 @@ independent) → fiscal sponsorship → full merger/consolidation.
 2. **Sign a Letter of Intent (LOI) and mutual NDA** before deep due diligence, establishing
    exclusivity period, target timeline, and who bears due-diligence costs.
 3. **Due diligence checklist** (run bidirectionally, both orgs on both orgs):
-   - Financial: 3 years of audited financials, current balance sheet, outstanding debt/liabilities,
+   - Financial: 3 years of audited financials (or reviewed or compiled statements if there is no
+     audit), current balance sheet, outstanding debt/liabilities,
      restricted fund obligations, pending litigation
    - Legal/compliance: 501(c)(3) status letter, state charitable registrations, Form 990s, any open
      regulatory issues, real estate/lease obligations, contracts requiring change-of-control consent
@@ -83,8 +94,11 @@ independent) → fiscal sponsorship → full merger/consolidation.
    parent-subsidiary (lighter integration, useful when full merger isn't yet palatable
    politically but a shared strategy is wanted).
 6. **Board approval and legal filing**: both boards must formally approve per their bylaws and
-   applicable state nonprofit corporation law; file merger/consolidation documents with the state,
-   notify the IRS, and update charitable registrations in every state where either entity is
+   applicable state nonprofit corporation law; file merger/consolidation documents with the state.
+   Each entity that goes out of existence files a final Form 990 or 990-EZ marked "final return"
+   with Schedule N and a certified copy of the merger or dissolution documents. A consolidation
+   creates a new corporation, so confirm with counsel whether it needs its own EIN and IRS
+   exemption application. Update charitable registrations in every state where either entity is
    registered to solicit. Confirm current filing, notice, and attorney general requirements with
    counsel and the state's secretary of state and charity regulator before setting the timeline.
 7. **Integration planning** (100-day plan): systems (CRM, financial, HR/payroll) consolidation
@@ -99,6 +113,8 @@ independent) → fiscal sponsorship → full merger/consolidation.
   Fiscal Sponsors or comparable sponsors before quoting.
 - **Scope of sponsor's control and liability** (should match the chosen model — Model A sponsors
   need real approval authority over hiring/spending to justify their liability exposure).
+- **Discretion and control of funds**: the agreement states that the sponsor keeps discretion and
+  control (variance power) over funds received for the project, in both models.
 - **IP and asset ownership**: who owns the project name, donor list, website, and any created IP if
   the relationship ends — this is the single most contentious term and should be negotiated
   up front, not after a falling-out.
@@ -130,9 +146,12 @@ Before either board votes or anyone signs:
 - [ ] Restricted funds, namesake gifts, and contracts needing change-of-control consent have a
       documented treatment.
 - [ ] Sponsorship agreements match the chosen model (Model A control and liability vs. Model C
-      expenditure responsibility) and include IP, donor-list, and exit terms.
+      grant agreement and reporting), state the sponsor's discretion and control over funds, and
+      include IP, donor-list, and exit terms.
 - [ ] The agreement and all materials say "fiscal sponsor," not "fiscal agent."
 - [ ] Charitable registration updates are listed for every state where either entity solicits.
+- [ ] Each entity that will cease to exist has a final Form 990 or 990-EZ with Schedule N on the
+      timeline.
 
 ## Common Failure Modes
 
