@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Leases and contracts legally bind the organization; federal procurement rules apply to grant funds."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-11-18"
 ---
 
 # Nonprofit Vendor & Facilities Management
@@ -26,11 +27,25 @@ metadata:
    duplicating a separate, conflicting threshold table.
 2. **If the organization receives federal funds** (directly or as a pass-through subrecipient), the
    procurement policy must satisfy **2 CFR 200.317-327 (Uniform Guidance procurement standards)** for
-   any purchases charged to those awards: full and open competition, documented cost/price analysis,
-   a written conflict-of-interest policy covering procurement staff, and specific micro-purchase and
-   simplified acquisition thresholds (dollar figures are set/updated by OMB — verify the current
-   thresholds rather than assuming a fixed number). Purchases funded by federal awards without a
-   compliant procurement process are a common Single Audit finding (see
+   any purchases charged to those awards: written procurement procedures (200.318(a)), full and open
+   competition (200.319), written standards of conduct on conflicts of interest for anyone involved in
+   selection, award, or administration of contracts (200.318(c)), and records of each procurement's
+   method, selection, and price basis (200.318(i)). Apply the procurement method that matches the
+   total expected contract value, including all option or renewal years (200.320):
+   - **Micro-purchase** (at or below the micro-purchase threshold): no quotes required if the price
+     is reasonable; spread purchases among qualified suppliers where practical.
+   - **Small purchase** (above the micro-purchase threshold, up to the simplified acquisition
+     threshold): price or rate quotes from an adequate number of qualified sources.
+   - **Formal** (above the simplified acquisition threshold): sealed bids or proposals, plus a cost or
+     price analysis (200.324(a); also required for contract modifications above that threshold).
+   - Contracts must include the applicable Appendix II clauses (200.327).
+   The thresholds come from the FAR (48 CFR 2.101), not from 2 CFR 200 itself. Since October 1, 2025,
+   the FAR micro-purchase threshold is $15,000 and the simplified acquisition threshold is $350,000.
+   An organization may self-certify a micro-purchase threshold up to $50,000 each year with
+   documentation (200.320(a)(1)(iv)). The FAR adjusts these figures for inflation every five years,
+   and a pass-through entity or the organization's own policy may set lower limits, so confirm the
+   current figures and the award terms before relying on them. Purchases funded by federal awards
+   without a compliant procurement process are a common Single Audit finding (see
    `nonprofit-financial-controls` for the audit-response side).
 3. **Require a written conflict-of-interest disclosure** from any staff/board member involved in
    vendor selection before the process starts, not after a vendor is chosen — recuse anyone with a
@@ -108,9 +123,11 @@ metadata:
 ## Verify Before Acting
 
 - [ ] For federally funded purchases, the procurement policy covers each 2 CFR 200.317-327 element:
-      full and open competition, documented cost/price analysis, written conflict-of-interest rules for
-      procurement staff, micro-purchase and simplified acquisition thresholds (verify the current
-      figures in 2 CFR 200 / OMB guidance), and retained selection documentation.
+      written procedures, full and open competition, written conflict-of-interest standards, the
+      procurement method that fits the total contract value (FAR thresholds since October 1, 2025:
+      $15,000 micro-purchase, $350,000 simplified acquisition; confirm current figures and any lower
+      pass-through limits), cost or price analysis above the simplified acquisition threshold,
+      Appendix II contract clauses, and retained procurement records.
 - [ ] Purchasing tiers match the approval thresholds in `nonprofit-financial-controls`; no second,
       conflicting table.
 - [ ] Every contract reviewed has its auto-renewal cancellation deadline and insurance certificate
