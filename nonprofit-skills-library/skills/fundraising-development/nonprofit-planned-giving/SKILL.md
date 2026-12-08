@@ -7,13 +7,15 @@ metadata:
   supervision_note: "Gift annuities, remainder trusts and bequests are legal instruments with state registration rules."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-11-18"
 ---
 
 # Planned & Legacy Giving
 
 ## Boundaries
 
-- Outright current major gifts, including large QCD gifts: `nonprofit-major-gifts`.
+- Outright current major gifts, including large QCD gifts: `nonprofit-major-gifts`. The one-time
+  QCD to a gift annuity or remainder trust stays here because it is a life-income gift.
 - Pipeline stage mechanics: `nonprofit-donor-pipeline`. Planned-giving prospects still move through
   those stages before a legacy conversation.
 
@@ -37,9 +39,21 @@ describe options and provide sample bequest language, not give individualized le
 4. **Charitable Remainder Trust (CRT)** — requires the donor's own estate attorney to draft; the
    org's role is cultivation and stewardship, not drafting the trust.
 5. **IRA Qualified Charitable Distribution (QCD)** — a current (not deferred) gift, often promoted
-   alongside planned giving since it targets the same donor segment (70½+; verify the current QCD
-   age and annual limit in IRS guidance before citing them). Note it if a donor conversation
-   surfaces it, and route large current gifts to `nonprofit-major-gifts`.
+   alongside planned giving since it targets the same donor segment. The IRA owner must be at least
+   70½ on the date of the distribution, and the IRA trustee pays the charity directly. The annual
+   limit is per person and indexed for inflation under SECURE 2.0: $111,000 for 2026 and $114,000
+   for 2027 (IRS Notice 2025-67 and Notice 2026-66). Donor-advised funds and supporting
+   organizations cannot receive QCDs. Note it if a donor conversation surfaces it, and route large
+   current gifts to `nonprofit-major-gifts`.
+   - **One-time QCD to a split-interest entity (SECURE 2.0)**: once in a lifetime, a donor can
+     elect to send QCDs to a charitable gift annuity, charitable remainder annuity trust or
+     charitable remainder unitrust. The limit is $55,000 for 2026 and $57,000 for 2027, and it
+     counts inside the annual QCD limit. The entity must be funded only by QCDs, only the donor
+     and/or spouse may hold the income interest, and a gift annuity must start fixed payments of
+     5% or more within one year of funding. Offer this only if the org already runs compliant CGAs
+     (item 3) or the donor's attorney is setting up the trust (item 4).
+   - Recheck both limits each year in the IRS annual retirement-plan limits notice or Publication
+     590-B before citing them.
 
 ## Legacy Society Design
 
@@ -124,8 +138,9 @@ Before any legacy marketing material, bequest language sheet or donor script goe
 - [ ] Sample bequest language has been reviewed by the org's legal counsel.
 - [ ] No material or script gives individualized tax or legal advice, and each refers donors to
   their own advisors.
-- [ ] Any QCD age or limit, ACGA rate, or tax statement has been checked against the current
-  official source (IRS, ACGA, state insurance regulator).
+- [ ] Any QCD age, annual limit or one-time split-interest limit, ACGA rate, or tax statement
+  has been checked against the current official source (IRS, ACGA, state insurance regulator)
+  for the tax year the gift will be made.
 - [ ] If CGAs are offered, state registration and administration (in-house or outsourced) are
   confirmed for every state where annuitants live.
 - [ ] A gift acceptance policy covering vehicle types, minimums and complex assets is in place.
