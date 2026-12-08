@@ -321,9 +321,11 @@ audit, or audits of non-church affiliated organizations. Confirm the target and 
   engaged in an unrelated trade or business.
 - **Two-year completion rule**: an examination must generally be completed within two years of the
   examination notice.
-- **Statute of limitations**: shorter than the general SOL for exemption revocation and UBIT — 3
-  years back for UBIT; only the tax year at issue plus (in cases of fraud) prior years, per the
-  §7611 limits.
+- **Assessment period (§7611(d)(2))**: in a church tax examination about revocation of exemption,
+  income tax may be assessed only for the 3 most recent tax years ending before the examination
+  notice date, or the 6 most recent if the church was not an exempt church in any of those 3 years.
+  For UBIT (§511), assessment is limited to the 6 most recent tax years ending before the examination
+  notice date. These limits never lengthen a shorter period that applies under the general rules.
 - **Outside §7611**: it does NOT apply to (a) inquiries into whether an organization is actually a
   church, if the IRS is treating it as not-a-church; (b) criminal matters; (c) third-party
   recordkeeping; (d) certain routine payroll and information-return audits (Form 941, W-2
@@ -431,7 +433,7 @@ overlay.
   any group-ruling listing letter, the last three years of financials and the payroll register;
   for group-covered clients, confirm current listing with the central org's group-ruling administrator.
 - Build the church's federal-filings calendar explicitly (941 quarterly, W-2/1099 in January, 990-T
-  May 15 if applicable, 5578 if the church runs a school, 8282 and 1098-C
-  event-driven) plus the state overlay; most failures here are calendar failures.
+  by the 15th day of the 5th month after year-end if applicable (May 15 for calendar-year
+  churches), 5578 if the church runs a school, 8282 and 1098-C event-driven) plus the state overlay; most failures here are calendar failures.
 - Record the "file a 1023 anyway?" decision in writing and revisit it when the church seeks
   foundation grants, plants congregations, opens a school or fundraises in new states.
