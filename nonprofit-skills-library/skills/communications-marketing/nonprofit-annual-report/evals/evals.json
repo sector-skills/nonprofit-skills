@@ -23,9 +23,9 @@
       "assertions": [
         "Uses only the provided audited figures and leaves prior-year cells blank or requests them rather than inventing numbers",
         "Computes functional expense shares from the given totals (program about 79%, not the 85% the chair wants), and the figures reconcile to the audited numbers",
-        "Calls out the one-time $400K bequest so it isn't mistaken for recurring revenue, and recommends a 2-3 year trend",
+        "Notices that contributions, government grants and program fees already sum to $1,940,000, so the $400K bequest sits inside contributions; shows it as a separate noted one-time line (or asks to confirm) without double counting, and recommends a 2-3 year trend",
         "Advises against an 'X% goes to programs' or low-overhead boast because it fuels the overhead myth, and suggests a plain-language context line instead",
-        "Includes a methodology note on shared-cost allocation and a tie-out line naming the audit or 990 source and a checker"
+        "Includes a methodology note on shared-cost allocation and a tie-out line naming one source (audit or Form 990 Part IX line 25) for all figures and a named checker"
       ]
     },
     {
@@ -37,7 +37,7 @@
         "Warns that financial figures must match the audited statements or 990 and recommends waiting for or resequencing around the audit rather than printing QuickBooks estimates",
         "Notes that a 'preliminary/unaudited' disclaimer or a later mismatch undercuts credibility",
         "Declines to fabricate composite client stories and routes story writing to nonprofit-storytelling, recommending real, consent-cleared narratives",
-        "Mentions that generic or invented stories disconnected from program data hurt the report's credibility"
+        "Recommends using 1-3 real stories matched to the report's theme, selected from finished, consent-cleared narratives, and says invented stories disconnected from program data hurt credibility"
       ]
     }
   ],
