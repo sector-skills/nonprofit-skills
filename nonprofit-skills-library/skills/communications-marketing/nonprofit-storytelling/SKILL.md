@@ -5,6 +5,7 @@ license: MIT
 metadata:
   supervision: "review"
   supervision_note: "Beneficiary stories involve consent, dignity and identifiable people."
+  last_reviewed: "2026-11-25"
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
 ---
@@ -77,6 +78,13 @@ A defensible protocol has five parts — build this as a one-page document if th
    whether it can be reused in future campaigns) — a signature for "the newsletter" does not cover a
    paid social ad a year later. For minors, obtain guardian consent AND age-appropriate assent from
    the minor themselves.
+   Check privacy law before drafting. If the org is a HIPAA covered entity, fundraising use without
+   authorization is limited to demographic data, dates and department of service, treating
+   physician, outcome and insurance status (45 CFR 164.514(f)); a patient's story needs a signed
+   HIPAA authorization (45 CFR 164.508). Records from a federally assisted substance use disorder
+   program need written patient consent under 42 CFR Part 2. Details taken from school records are
+   covered by FERPA and need the parent's (or the student's, at 18) signed, dated written consent
+   (34 CFR 99.30). When in doubt, use only what the person tells you in the consented interview.
 2. **Right of review.** The subject sees the final draft/edit (and photo selection) before
    publication and can request changes or withdraw, not just approve a transcript.
 3. **Power-aware interviewing.** The interviewer discloses their role, avoids leading questions that
