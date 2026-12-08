@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Impact claims per gift amount are representations made to donors."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-11-25"
 ---
 
 # Nonprofit Donation Page Copy
@@ -40,7 +41,9 @@ A high-converting donation page has these elements, each doing a specific persua
    with `nonprofit-donor-retention` on downstream stewardship of new recurring donors).
 5. **Trust signals near the form**, not just elsewhere on the site: a security/SSL indicator,
    nonprofit status (EIN/501(c)(3) confirmation for tax-deductibility), a charity-rating badge if
-   held (Charity Navigator, Candid/GuideStar Seal), and a one-line financial transparency statement.
+   held (Charity Navigator rating, Candid Seal of Transparency at the Bronze, Silver, Gold or
+   Platinum level), and a one-line financial transparency statement. Show only a rating or Seal the
+   org currently holds; Candid Seals are dated by year and expire if the profile is not kept current.
 6. **Minimal required fields.** Every additional required form field is a potential drop-off point;
    ask only for what's operationally necessary (name, email, payment, and address only if required for
    receipting/compliance) and defer optional fields (phone, "how did you hear about us") to
@@ -70,13 +73,34 @@ CONFIRMATION:  Thank you, [Name]. Your $[X] [monthly] gift will fund [same outco
                Receipt: [sent to email / EIN shown]. One next step: [share OR newsletter]
 ```
 
+## Tax-deductibility wording
+
+Deductibility lines on the page, button area and receipt are statements to donors. Keep them
+accurate:
+
+- Say gifts are "tax-deductible to the extent allowed by law." Do not promise every donor a
+  deduction or a specific tax saving.
+- Starting with 2026 gifts, donors who do not itemize may deduct up to $1,000 ($2,000 married
+  filing jointly) of cash gifts to qualifying charities. Gifts to donor-advised funds and supporting
+  organizations and noncash gifts do not qualify. Itemizers now deduct only gifts above 0.5% of
+  their contribution base, and top-bracket itemizers get a capped benefit. If the page mentions the
+  non-itemizer deduction, state the limits and suggest donors ask their tax advisor.
+- If a gift tier includes a premium (tote bag, event ticket), a payment over $75 that is partly a
+  gift needs a written disclosure that only the amount above the fair market value of the benefit
+  is deductible, with a good-faith estimate of that value. Show it next to the tier and on the
+  receipt.
+- A donor needs a written acknowledgment to deduct any single gift of $250 or more. It must state
+  the amount and whether any goods or services were provided. Have the confirmation email or receipt
+  meet this, and have finance or a tax advisor approve the wording.
+
 ## Thank-You/Confirmation Page
 
 Treat the confirmation page as a stewardship touchpoint, not an afterthought:
 
 - Confirm the gift amount and (if recurring) the schedule clearly.
 - Reiterate impact in the same terms as the ask string ("Your $50 gift will fund...").
-- Include the tax-receipt/EIN information or note that a receipt is coming by email.
+- Include the tax-receipt/EIN information or note that a receipt is coming by email. Use the same
+  deductibility wording as the page (see "Tax-deductibility wording").
 - Offer one, and only one, secondary action (share on social, sign up for the newsletter) — avoid
   stacking multiple asks that dilute the primary confirmation purpose.
 - Trigger this page content to also inform the automated thank-you email sequence so on-page and
@@ -98,7 +122,8 @@ Treat the confirmation page as a stewardship touchpoint, not an afterthought:
 6. Set or reposition the recurring-gift option to be visually prominent, not a low-contrast checkbox.
 7. Audit form fields; remove any field not strictly necessary for processing or legal receipting.
 8. Add/verify trust signals (EIN, security badge, rating seal) are present near the payment fields,
-   not just in a distant footer.
+   not just in a distant footer. Check that any Candid Seal shown is the current year's and that
+   deductibility and premium (quid pro quo) wording is accurate.
 9. Rewrite the confirmation page and check it against the automated thank-you email for consistency.
 10. Re-test conversion rate after changes; isolate one major change at a time (e.g., ask string vs.
     headline) if running a true A/B test, since bundling multiple changes obscures which one worked.
@@ -118,6 +143,8 @@ Treat the confirmation page as a stewardship touchpoint, not an afterthought:
 - **No mobile QA**, silently losing the majority-mobile share of nonprofit online giving traffic.
 - **Thank-you page as dead end** — a blank "Thank you for your donation" with no impact reinforcement
   or receipt clarity, wasting the highest-trust moment in the entire donor relationship.
+- **Overstated tax language**: "100% tax-deductible" on a tier that includes a premium, or a
+  promise that every donor gets a deduction.
 - **Copy/finance mismatch** — impact-per-dollar claims that programs or finance can't actually
   substantiate if questioned, creating a credibility and compliance risk.
 
