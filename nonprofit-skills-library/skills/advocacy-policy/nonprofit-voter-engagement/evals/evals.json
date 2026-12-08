@@ -8,22 +8,23 @@
       "expected_output": "Plans each activity against the absolute 501(c)(3) candidate-intervention ban using the nonpartisanship factors, with forum, registration and GOTV designs, documentation, disclaimers, training and pre-clearance.",
       "assertions": [
         "States that 501(c)(3)s are absolutely prohibited from intervening for or against any candidate, with no dollar threshold, distinguishing this from 501(h) lobbying limits",
-        "Forum plan invites all legally qualified candidates in writing with equal notice, uses an identical neutral question set, a neutral moderator, and neutral handling of an empty seat",
+        "Forum plan invites all legally qualified candidates in writing with equal notice and an equal setting, uses an identical neutral question set prepared by an independent nonpartisan panel or screened audience questions covering a broad range of issues, does not ask candidates to agree with the org's positions, and handles an empty seat neutrally",
         "Registration drive targets unregistered visitors generally by nonpartisan criteria, uses the nonpartisan national or state form, a scripted neutral volunteer pitch, and does not track party affiliation",
         "GOTV reminders are factual (deadlines, early voting, polling lookup) and sent at volumes consistent with normal communications",
-        "Recommends documenting even-handedness per activity (invitations, materials) plus a 'does not endorse any candidate' disclaimer and pre-cycle staff/volunteer training",
-        "Recommends pre-clearance by a designated reviewer or counsel given exempt-status risk"
+        "Recommends documenting even-handedness per activity (invitations, materials), a 'does not endorse any candidate' disclaimer, pre-cycle staff/volunteer training, and pre-clearance by a designated reviewer or counsel",
+        "Tells them to check New Mexico's rules for third-party voter registration drives (drive registration, volunteer training, deadlines to return completed forms) with the state election office before launch"
       ]
     },
     {
       "id": 2,
       "type": "varied",
       "prompt": "Can our ED post on her personal Instagram that she's voting for Jensen for county commissioner? She's kinda well known as our ED.",
-      "expected_output": "Explains that a staff member's personal endorsement is allowed on personal time and accounts but must never use organizational resources or identity, recommends safeguards and training, and suggests counsel review for a high-profile ED.",
+      "expected_output": "Explains that a staff member's personal endorsement is allowed on personal time and accounts but must never use organizational resources or identity, covers the identification-only title rule from Rev. Rul. 2007-41, recommends training, and suggests counsel review for a high-profile ED.",
       "assertions": [
         "Explains that personal political activity is permitted on the ED's own time and personal account but must not use org letterhead, logo, email signature, official accounts, or resources",
         "Advises against the post being framed in her organizational capacity (e.g., speaking as the ED or tagging the org)",
         "Recommends pre-cycle staff training on the personal vs. organizational distinction",
+        "Explains that she may be identified as ED in a personal endorsement only with a note that titles are for identification purposes only, and that the org's accounts must not share, link to or pay for the post",
         "Recommends checking with counsel given the absolute ban and her high public profile"
       ]
     },
@@ -35,7 +36,7 @@
       "assertions": [
         "Identifies the A–F candidate scorecard as a high-risk de facto endorsement/opposition and advises against it, offering a neutral side-by-side guide using candidates' own words instead",
         "Explains that a 501(c)(3) may support or oppose a ballot measure because it is issue advocacy, not candidate intervention",
-        "Notes ballot-measure advocacy counts toward 501(h) lobbying limits if applicable and should be tracked (coordinating with legislative advocacy)",
+        "Explains that for a 501(h)-electing org, public advocacy for Measure 4 is direct lobbying because the voters are treated as the legislature, and for a non-electing org it counts under the substantial part test, and that state campaign-finance reporting may apply to ballot-measure spending",
         "States the board member is partly wrong — candidates are an absolute bar, ballot measures are capped, not banned",
         "Recommends counsel review or pre-clearance before publishing"
       ]
