@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Solicitation copy goes to your whole donor file at once."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-11-25"
 ---
 
 # Annual Fund Appeals
@@ -33,6 +34,17 @@ metadata:
   appeal, December year-end appeal (often 30-40%+ of annual-fund dollars for many orgs), and a
   January thank-you/tax-receipt touch. Avoid stacking two full-file asks within 2-3 weeks of each
   other.
+- **Tax language (US federal, from tax year 2026)** — keep any deductibility line short and
+  accurate, and say gifts "may be" deductible. Donors who do not itemize can deduct up to $1,000
+  ($2,000 married filing jointly) of cash gifts to qualifying charities; gifts to donor-advised
+  funds or supporting organizations and noncash gifts (stock, goods) do not count. Itemizers can
+  deduct only the part of their charitable gifts above 0.5% of AGI, and top-bracket (37%) itemizers
+  see a reduced benefit. Do not promise a tax saving or name a dollar amount the donor will save;
+  tell donors to check with their tax advisor. A "give by December 31" line is accurate: a mailed
+  check counts on the date it is mailed and a card gift on the date charged. Send a written
+  acknowledgment for any single gift of $250 or more, and a good-faith estimate of value when a
+  payment over $75 buys goods or services (event tickets, premiums). Route stock gifts and IRA
+  qualified charitable distributions to `nonprofit-major-gifts` or `nonprofit-planned-giving`.
 
 ## Standard Deliverables
 
@@ -97,6 +109,8 @@ P.S. [restate ask amount and deadline]
 - [ ] Every segment maps to exactly one ask string, and the string is based on that donor's giving history.
 - [ ] Deadline, match or challenge language is real, consistent across channels, and approved by whoever holds the match.
 - [ ] Impact statements ("$75 provides X") are confirmed with finance or program staff.
+- [ ] Any tax or deductibility line matches the current-year IRS rules, promises no specific
+  saving, and has been checked by finance staff or the org's tax advisor.
 - [ ] Merge fields, salutations and suppressions (recent donors, do-not-solicit, deceased) are tested on a seed list.
 - [ ] No other full-file ask lands within 2-3 weeks of this drop.
 - [ ] Copy has been reviewed by a second person before it goes to the whole file.
