@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Published position papers are quoted back to you; errors are public."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-11-25"
 ---
 
 # Nonprofit Policy Analysis
@@ -25,8 +26,8 @@ metadata:
 ## Core Framework: The Issue Brief Structure
 
 A credible nonprofit policy brief follows a standard structure funders, legislative staff, and
-journalists all recognize. Deviating from it (e.g., leading with emotion instead of the ask) is the
-single most common reason briefs get set aside unread.
+journalists all recognize. Deviating from it (e.g., leading with emotion instead of the ask) is a
+common reason briefs get set aside unread.
 
 1. **Header/title** — Neutral, specific (e.g., "The Impact of SB 214 on Rural Behavioral Health
    Access" not "SB 214 is Dangerous")
@@ -35,7 +36,7 @@ single most common reason briefs get set aside unread.
 3. **Background/context** — The problem in plain terms, scoped to why it matters to this audience
    (district, committee jurisdiction, budget cycle)
 4. **Evidence/data** — Statistics, studies, fiscal notes, constituent impact data; every figure cited
-   to a source with a date (stale data is the #2 credibility killer)
+   to a source with a date (stale data costs a brief credibility fast)
 5. **Section-by-section or provision-by-provision analysis** (for bill/reg analysis specifically) —
    What each key section does, who it affects, effective date
 6. **Counterarguments addressed** — Steelman the opposing view and rebut it; briefs that ignore
@@ -45,9 +46,9 @@ single most common reason briefs get set aside unread.
 8. **Call to action / next step** — What the reader (legislator, funder, board) should do next
 9. **Sources/citations and contact** — Named staff contact for follow-up questions
 
-Keep the brief to 1-2 pages for a legislative audience; a 6-10 page version with full appendix data
-is appropriate for board adoption or a funder-facing white paper — produce both from the same
-research base rather than writing two separate documents from scratch.
+Keep the brief to 1-2 pages for a legislative audience. For board adoption or a funder-facing white
+paper, write the longer position paper (5-15 pages, see Standard Deliverables), with full appendix
+data. Produce both from the same research base; do not write two separate documents from scratch.
 
 ## Bill and Regulation Analysis Method
 
@@ -66,6 +67,11 @@ When asked to analyze a specific bill or proposed rule:
 5. **Trace committee/procedural status**: committee of jurisdiction, companion bill in the other
    chamber, comment period deadline for regulations — this determines urgency and the brief's shelf
    life.
+   Under the 501(h) rules, a comment letter to an agency on a proposed rule is generally not
+   lobbying, because "legislation" means action by Congress, a state legislature, a local council or
+   the public in a ballot measure, and agencies are administrative bodies (Treas. Reg.
+   § 56.4911-2(d)). A comment that also urges a change to a bill is a different case; route it to
+   `nonprofit-c3-c4-structure`.
 6. **Draft the position recommendation** using the four standard postures: support, oppose,
    support-if-amended (specify exact amendment language), or monitor/no position — avoid "concerned
    about" as a final posture; boards need one of the four.
@@ -93,6 +99,10 @@ Before a brief, one-pager or comment letter is published or used in a meeting:
 - [ ] Any fiscal-note comparison uses the official estimate as published, and the org's contrary data is cited.
 - [ ] If the piece includes a call to action on specific legislation, it is flagged for lobbying
       classification (`nonprofit-c3-c4-structure`); if meant as nonpartisan analysis, the call to action is removed.
+      A piece that asks readers to contact legislators about a bill loses the nonpartisan analysis
+      exception and is a grassroots lobbying communication, even if the analysis is full and fair
+      (Treas. Reg. § 56.4911-2(b)(2) and (c)(1)). A neutral, balanced analysis without that ask can
+      qualify for the exception.
 - [ ] The position has been adopted through the ED/board process before public use.
 
 ## Common Failure Modes
