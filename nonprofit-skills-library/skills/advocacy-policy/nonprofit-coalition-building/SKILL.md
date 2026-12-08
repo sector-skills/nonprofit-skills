@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Coalition MOUs and shared decision rights commit the organization to partners."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-11-18"
 ---
 
 # Nonprofit Coalition Building
@@ -71,7 +72,13 @@ action, covering:
 8. **Legal/lobbying disclosure note** — if any member's participation counts toward its own 501(h)
    lobbying ceiling, that member is individually responsible for its own tracking (see
    `nonprofit-legislative-advocacy`); the MOU should say so explicitly rather than implying the
-   coalition absorbs that risk
+   coalition absorbs that risk. Money or staff time a member gives the coalition that is earmarked
+   for lobbying counts as that member's own lobbying expenditure (26 CFR 56.4911-3(c)). If the
+   coalition hires a federal lobbyist, the coalition is the client under the Lobbying Disclosure
+   Act, and a member that contributes more than $5,000 toward the lobbying in a quarter and actively
+   helps plan, supervise or control it is listed as an affiliated organization on the registration
+   unless the coalition lists its members on its website. State lobbying laws have their own
+   registration rules; check them for state campaigns.
 
 ## Message Alignment Process
 
@@ -136,5 +143,6 @@ covering purpose/scope (this bill and directly related amendments only), decisio
 majority of steering committee for tactical decisions, full-coalition majority for public position
 changes), spokesperson protocol, and a sunset review at end of legislative session; draft the
 one-page shared message framework with the single ask and 3 supporting points; note that each
-member's own lobbying-hour tracking for this bill remains its individual responsibility under
+member's own lobbying expenditure tracking for this bill (staff time included) remains its
+individual responsibility under
 `nonprofit-legislative-advocacy`.
