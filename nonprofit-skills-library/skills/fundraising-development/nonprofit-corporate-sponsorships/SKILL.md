@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Benefit tiers touch the sponsorship-vs-advertising line and UBIT."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-09"
 ---
 
 # Corporate Sponsorships & Cause Marketing
@@ -22,14 +23,37 @@ metadata:
 
 Frame this distinction explicitly with clients/staff: a sponsorship is a **transaction** where the
 business receives marketing value (logo placement, attendee access, hospitality, co-branded
-content) roughly proportionate to their payment — this has tax and accounting implications
-(sponsorship payments with substantial return benefit may not be fully deductible as a charitable
-contribution to the sponsor, and may create unrelated business income tax (UBIT) exposure for the
-nonprofit if benefits exceed IRS qualified sponsorship payment thresholds — flag this for finance
-review, especially for high-value in-kind benefit packages; verify the current qualified
-sponsorship rules and thresholds in IRS guidance; do not give definitive tax advice). Conflating
-sponsorships and grants in the org's own tracking and gift-acceptance policy causes downstream tax
-and donor-recognition confusion.
+content) roughly proportionate to their payment. This has tax and accounting implications. Flag
+them for finance review, especially for high-value hospitality or in-kind benefit packages, and do
+not give definitive tax advice. Conflating sponsorships and grants in the org's own tracking and
+gift-acceptance policy causes downstream tax and donor-recognition confusion.
+
+### Qualified sponsorship rules to flag (IRC 513(i), Treas. Reg. 1.513-4)
+
+Use these to spot issues for finance; confirm the current regulation before relying on them.
+
+- A **qualified sponsorship payment** is a payment from a business with no arrangement or
+  expectation of a **substantial return benefit**. It is not unrelated business income.
+- **Acknowledgment is fine**: the sponsor's name, logo, established slogan, locations, phone or web
+  address, value-neutral product-line descriptions, and being named the **exclusive sponsor** of
+  the event or of an industry category ("presented by", "exclusive financial sponsor").
+- **Advertising is a substantial return benefit**: qualitative or comparative language ("best
+  rates in town"), price or savings information, endorsements, or an inducement to buy. A single
+  message that mixes acknowledgment and advertising counts as advertising.
+- **Exclusive provider deals are a substantial return benefit**: limiting the sale or use of
+  competing products at the event (for example, only the sponsor's beer may be poured).
+- **2% test**: if the total fair market value of benefits to the sponsor in the year (tickets,
+  tables, hospitality, advertising) is no more than 2% of the payment, the benefits are
+  disregarded. Above 2%, the full value of the benefits counts, and only the part of the payment
+  above that value is a qualified sponsorship payment. The org must be able to show that value.
+- The rules do not cover ads or acknowledgments in regularly scheduled periodicals (including
+  newsletters published electronically) that are not tied to a specific event, or qualified
+  convention and trade show activity. Those follow separate UBIT rules.
+- **Sponsor side**: a business may treat the payment as a business expense or as a charitable
+  contribution, not both; that is the sponsor's question for its own tax adviser. For tax years
+  beginning after December 31, 2025, a C corporation can deduct charitable contributions only to
+  the extent they exceed 1% of its taxable income (and up to the 10% limit), so do not promise
+  sponsors a charitable deduction.
 
 ## Sponsorship Tier Design
 
@@ -41,8 +65,9 @@ and donor-recognition confusion.
    smaller logo) to make upgrading obviously attractive.
 3. Allocate benefit levers across tiers: logo placement, verbal/stage recognition, tickets/tables,
    VIP hospitality, speaking or branded materials, social mentions/co-branded content, category
-   exclusivity (e.g., "presenting sponsor in the beverage category" excludes competitors), and a
-   post-event impact report.
+   exclusivity (e.g., "exclusive beverage sponsor" means no competing beverage sponsor is
+   acknowledged), and a post-event impact report. If the sponsor also wants only its products sold
+   or served at the event, that is an exclusive provider deal: flag it for finance.
 4. Reserve category exclusivity and naming rights only for the top 1-2 tiers — over-granting
    exclusivity at lower price points erodes what top sponsors are paying for.
 5. Include an in-kind/gift-in-kind tier for goods/services donations (auction items, printing,
@@ -113,6 +138,8 @@ Before the prospectus or any agreement goes out:
 - [ ] Every benefit beyond acknowledgment (advertising language, endorsements, substantial return
   benefits such as high-value hospitality) is flagged for finance review against current IRS
   qualified sponsorship guidance.
+- [ ] For each tier, the fair market value of tickets, tables and hospitality is listed so finance
+  can apply the 2% test, and any exclusive provider (sole product or pouring) term is flagged.
 - [ ] Each lower tier is a visibly smaller bundle than the one above it, and exclusivity or naming
   rights appear only in the top 1-2 tiers.
 - [ ] New category-exclusivity grants are checked against existing sponsor agreements.
