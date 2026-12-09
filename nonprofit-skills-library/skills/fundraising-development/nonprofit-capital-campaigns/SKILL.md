@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Gift tables and feasibility findings set a public goal you must hit."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-09"
 ---
 
 # Capital Campaigns
@@ -17,6 +18,8 @@ metadata:
   same donors are not over-solicited.
 - Ask amount, proposal and gift agreement for any single campaign gift: `nonprofit-major-gifts`.
 - Prospect qualification and stage tracking behind the gift table: `nonprofit-donor-pipeline`.
+- Booking pledges as contributions receivable and reporting restricted campaign funds:
+  `nonprofit-financial-statements`.
 
 This skill uses four phase names throughout: **planning**, **quiet**, **public**, and **close**.
 
@@ -44,7 +47,9 @@ consultant to get candid input current staff/board relationships may not surface
 
 Most of the goal comes from very few gifts. Construct the table by working backward from the goal:
 
-1. Set the lead gift at roughly 10-20% of the total goal (a single largest gift).
+1. Set the lead gift at no less than about 10-20% of the total goal (a single largest gift).
+   Many campaign counsel now start at 20-25%, and higher when the donor base is small or
+   this is a first campaign. A lead gift below 10% of goal is a warning sign.
 2. Build subsequent tiers, each roughly half the previous tier's gift size, with the number of
    gifts needed per tier increasing as size decreases (a common rule of thumb: you need
    meaningfully more prospects than gifts needed at each tier, since not every solicited prospect
@@ -63,7 +68,7 @@ pipeline.
 
 | Tier | Gift amount | Gifts needed | Prospects needed | Named prospects | Tier total | Cumulative total | % of goal |
 |---|---|---|---|---|---|---|---|
-| Lead | [10-20% of goal] | 1 | [org ratio x gifts] | [names] | [ ] | [ ] | [ ] |
+| Lead | [10-25% of goal] | 1 | [org ratio x gifts] | [names] | [ ] | [ ] | [ ] |
 | 2 | [~half of lead] | [ ] | [ ] | [names] | [ ] | [ ] | [ ] |
 | 3 | [~half of tier 2] | [ ] | [ ] | [names] | [ ] | [ ] | [ ] |
 | ... | ... | ... | ... | ... | ... | ... | ... |
@@ -75,8 +80,9 @@ pipeline.
    internal (board/staff) gifts secured first — internal giving participation (ideally 100% of
    board) is a credibility signal used throughout the rest of the campaign.
 2. **Quiet** — solicitation of lead and major gifts (top tiers of the gift table) before any public
-   announcement; campaigns commonly aim to have 50-70%+ of the goal committed before public launch,
-   since public momentum depends on visible early success.
+   announcement. The traditional benchmark is 50-70% of the goal committed before public launch;
+   many campaign counsel now advise 65-80%, and the high end for small organizations, first
+   campaigns or a thin mid-level donor base. Public momentum depends on visible early success.
 3. **Public** — public announcement/launch event, broader donor base solicitation (mid-level
    and annual-fund-level asks), public progress reporting (e.g., a campaign thermometer), and
    community-wide engagement.
@@ -101,8 +107,27 @@ pipeline.
 - **Gift range table** tied to identified prospects per tier.
 - **Campaign timeline** across all four phases with named milestones.
 - **Campaign leadership org chart** (chair, cabinet, staff roles).
+- **Campaign counting policy** that defines which gifts and pledges count toward the goal.
 - **Progress dashboard** — cumulative $ committed vs. goal, by phase and by tier, updated
   regularly for the board and campaign cabinet.
+
+## Counting gifts and pledges
+
+Adopt a written campaign counting policy before the quiet phase, so "committed" means the same
+thing in every board report and in the public total:
+
+- Count only gifts and pledges made during the campaign period. The quiet phase is part of the
+  campaign period.
+- Count a pledge only when it is in writing, for a specific amount, on a fixed payment schedule.
+  A common rule, from the CASE Global Reporting Standards, is to count pledge payments due within
+  the campaign period and up to five years after it ends.
+- Count each gift in one campaign only. Payments on pledges counted in an earlier campaign do not
+  count again.
+- Set rules for revocable bequest intentions and other planned gifts (for example, a minimum donor
+  age and documentation) and report them separately from cash and pledges
+  (`nonprofit-planned-giving`).
+- Tell pledging donors that a pledge is deductible only in the year each payment is made, and that
+  they should ask their own tax adviser how to time payments.
 
 ## Concrete Steps
 
@@ -113,8 +138,9 @@ pipeline.
 4. Secure 100% board participation and other internal (staff, close-in) gifts first.
 5. Run the quiet phase: solicit top-tier prospects using major-gift mechanics
    (`nonprofit-major-gifts`) in the order the gift table implies (top tier first).
-6. Set the public-launch threshold (commonly 50-70% of goal committed) before announcing publicly;
-   do not launch publicly on a weak quiet-phase result.
+6. Set the public-launch threshold before announcing publicly (at least 50-70% of goal
+   committed; 65-80% for small organizations, first campaigns or a thin donor base); do not
+   launch publicly on a weak quiet-phase result.
 7. Execute the public phase: launch event, expanded solicitation to mid-level/annual donor
    segments, progress communication.
 8. Track cumulative progress against the gift table continuously; if a tier is underperforming,
@@ -127,10 +153,11 @@ pipeline.
 Before presenting a goal to the board or announcing it publicly:
 
 - [ ] The feasibility study supports the goal (lead-level willingness and a viable chair emerged).
-- [ ] The gift range table foots to the goal, and the lead gift sits at roughly 10-20% of it.
+- [ ] The gift range table foots to the goal, and the lead gift is at least about 10-20% of it.
 - [ ] The top 2-3 tiers each have named, qualified prospects in the pipeline.
 - [ ] Board participation is at or near 100% before external solicitation begins.
-- [ ] For a public launch, committed gifts meet the threshold set in step 6 (commonly 50-70%).
+- [ ] For a public launch, committed gifts meet the threshold set in step 6 (at least 50-70%;
+  65-80% for small organizations or first campaigns), counted under the written counting policy.
 - [ ] The campaign calendar has been reconciled with the annual appeal calendar.
 
 ## Common Failure Modes
