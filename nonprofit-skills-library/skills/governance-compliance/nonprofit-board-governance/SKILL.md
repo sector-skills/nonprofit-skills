@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Internal process design; consequential but not externally filed."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-09"
 ---
 
 # Nonprofit Board Governance
@@ -33,7 +34,9 @@ operationalize the split:
   policies (what the ED may *not* do — e.g., "the ED shall not allow financial conditions that
   jeopardize solvency") and **Ends policies** (what results the organization exists to produce for
   whom, at what cost), then monitors the ED's compliance against those written limits rather than
-  approving each operational decision.
+  approving each operational decision. The board's own means sit in two more policy categories,
+  **Governance Process** and **Board-Staff Linkage** (how authority is delegated to and monitored
+  through the ED), so a full Carver board has written policies in all four.
 - **Consensus/traditional model**: board approves budgets, major contracts, and policies directly by
   vote at meetings — more common in smaller and mid-size nonprofits than full Carver adoption.
 
@@ -58,7 +61,9 @@ written Ends and Executive Limitations policies, treat it as the traditional mod
    shortening meetings, since members arrive prepared instead of reading materials live.
 5. **Executive session**: reserve time without staff present for sensitive topics (ED evaluation,
    legal matters, compensation) — minute only that a session occurred and its general subject, not
-   full discussion detail, unless legally required otherwise.
+   full discussion detail, unless legally required otherwise. Exception: when the session approves ED
+   compensation, the minutes must carry the documentation the rebuttable-presumption process needs
+   (see ED evaluation below); a subject-only minute loses the presumption.
 6. **Quorum and voting**: confirm the bylaws-defined quorum and any supermajority requirements (e.g.,
    removing a director, amending bylaws) before convening a vote — check `nonprofit-bylaws-policy` or
    the organization's actual bylaws for the exact figures, since this skill does not draft them.
@@ -74,7 +79,12 @@ Common standing committees and what each actually owns:
   often combine Finance + Audit, which creates an independence tension worth flagging to a client).
 - **Audit Committee** — auditor selection, oversight of the audit process, and receiving the
   management letter directly, ideally with no staff (including the ED/CFO) as voting members, to
-  preserve independence (see `nonprofit-financial-controls` for the audit process itself).
+  preserve independence (see `nonprofit-financial-controls` for the audit process itself). Check
+  state law before treating this as optional. Example: California Gov. Code 12586(e)(2) requires a
+  charitable corporation with $2 million or more in gross revenue (excluding government grants and
+  contracts that require their own accounting) to have a board-appointed audit committee with no staff
+  members (including the CEO and CFO/treasurer), kept separate from any finance committee, with finance
+  committee members under half of its seats and an audit chair who is not on the finance committee.
 - **Governance/Nominating Committee** — board self-assessment administration, board matrix
   maintenance, slate development for new members (recruitment details in
   `nonprofit-board-recruitment`), and orientation.
@@ -125,10 +135,24 @@ Run annually or every 2 years, separate from individual board member performance
   board chair/committee input, optionally 360-degree staff/peer input) and delivered in executive
   session by the board chair (or a designated committee), never as a surprise.
 - **Compensation setting**: for the ED's pay, apply the IRS **rebuttable presumption of
-  reasonableness** process — independent body approval (no one with a conflict of interest voting),
-  use of comparability data (peer nonprofit compensation surveys), and contemporaneous documentation
-  of the decision and rationale — this protects both the ED and board from an excess-benefit-
-  transaction finding.
+  reasonableness** process under IRC 4958 and Treas. Reg. 53.4958-6. It has three conditions, all
+  required, and it protects both the ED and board from an excess-benefit-transaction finding:
+  1. **Advance approval by an authorized body made up entirely of members without a conflict of
+     interest.** Under the regulation a member is conflicted if they are the ED, a family member of the
+     ED as defined in IRC 4958(f)(4) (spouse, ancestors, children, grandchildren, great-grandchildren,
+     siblings and their spouses), work under the ED's direction, are paid subject to the ED's approval,
+     have a material financial interest in the decision, or are in a reciprocal approval arrangement with
+     the ED. Relatives outside that list (for example, a cousin) and close friends are usually covered
+     by the organization's conflict-of-interest policy; recuse them as well.
+  2. **Comparability data obtained and relied on before the vote** (compensation of similar positions
+     at similar organizations, taxable and exempt; independent compensation surveys; written offers
+     from competing organizations). Safe harbor: an organization with annual gross receipts under
+     $1 million meets this condition with data from three comparable organizations in the same or
+     similar communities.
+  3. **Concurrent documentation**: terms and date approved, members present for the debate and vote,
+     the comparability data and how it was obtained, and any action by a conflicted member. Records must
+     be prepared before the later of the body's next meeting or 60 days after the final action, then
+     approved by the body within a reasonable time.
 
 ## Standard Deliverables
 
@@ -151,7 +175,7 @@ Run annually or every 2 years, separate from individual board member performance
 - [ ] Quorum, supermajority votes and committee authority match the organization's actual bylaws, not a template.
 - [ ] Each committee charter states whether it recommends or acts, and any power to act is permitted by the bylaws.
 - [ ] Executive-session and ED-evaluation steps keep the evaluation in executive session, against goals set at the start of the period.
-- [ ] ED compensation steps follow the rebuttable-presumption process (independent approval, comparability data, contemporaneous documentation).
+- [ ] ED compensation steps follow the rebuttable-presumption process (conflict-free approving body, comparability data before the vote, documentation prepared by the later of the next meeting or 60 days).
 - [ ] CEO-side work (board report, self-eval) is handed to `nonprofit-ceo-board-partnership`.
 
 ## Common Failure Modes
