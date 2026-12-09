@@ -9,8 +9,8 @@
       "assertions": [
         "Defines the five stages (identification, qualification, cultivation, solicitation, stewardship) in a matrix with entry criteria, exit criteria, typical duration and explicit time-in-stage caps, with each prospect in exactly one stage",
         "Works the pipeline math backward from $1.2M / $20K (about 60 closed gifts) through an assumed solicitation-to-close rate to the number of solicitation-ready prospects, and on to a larger qualification pool, shown as an explicit ratio table, and says to swap in the org's own close rates when available",
-        "Qualifies prospects on all three axes (capacity, affinity, propensity) rather than wealth alone, with a documented rating scale",
-        "Caps the portfolio near 100-150 active prospects and says the 340 names must be triaged rather than all held",
+        "Qualifies prospects on all three axes (capacity, affinity, propensity) rather than wealth alone, with a documented rating scale, and keeps only wealth-screening and research data relevant to cultivating, asking or stewarding each prospect, with its source noted",
+        "Caps the portfolio near 100-150 active prospects and triages the 340 names into exactly one stage each, giving every name with no recent move one disposition: a dated next move, a downgraded rating, or the low-touch annual-appeal track (nonprofit-annual-appeals)",
         "Rejects vague moves like 'keep in touch' and requires each next move to have a specific action, a date and a stated purpose",
         "Hands ask amounts and proposal writing off to nonprofit-major-gifts and stops pipeline work at 'ready to solicit'"
       ]
@@ -23,7 +23,7 @@
       "assertions": [
         "Flags Gloria Tran, Marcus Bell, Dr. Haddad and the Iverson solicitation as stalled (no move in roughly 60-90+ days) and does not flag the Ostrowskis",
         "Gives each stalled prospect one disposition: a dated next move with a stated purpose, a downgraded rating, or a move to a low-touch or annual-appeal track",
-        "Rewrites 'follow up' into a specific move with a purpose and date",
+        "Rewrites Gloria Tran's 'follow up' into a move that names the question it answers or the relationship step it advances (for example, a visit to confirm her interest area before a proposal), with a date",
         "Notes Marcus Bell has been in qualification well beyond a typical time-in-stage cap and needs a disposition",
         "For Rev. Iverson, logs the solicitation outcome or follow-up in the pipeline and leaves ask strategy to nonprofit-major-gifts"
       ]
@@ -35,8 +35,8 @@
       "expected_output": "Before recommending training, the response opens with a pipeline health audit: stage counts, time in stage and conversion by stage transition. It flags a likely cultivation-to-solicitation bottleneck or ghost pipeline, and frames the advice for the ED as a capacity question with the weakest transition highlighted.",
       "assertions": [
         "Recommends a pipeline health audit (stage counts, time-in-stage, stage-to-stage conversion rates) before spending on training",
-        "Suggests the problem may be stalled cultivation or a cultivation-to-solicitation bottleneck that training won't fix, since 9 asks against 410 prospects points to low solicitation volume",
-        "Raises the possibility of a ghost pipeline or oversized portfolios (beyond about 100-150 per officer) and recommends clearing prospects with no disposition",
+        "Says to calculate stage-to-stage conversion and fix the weakest transition, likely cultivation-to-solicitation, before adding top-of-funnel volume or training, since 9 asks against 410 prospects points to low solicitation volume",
+        "Notes 410 prospects across two officers is about 205 each, above the 100-150 cap, raises a likely ghost pipeline (no stage movement in 6+ months) and recommends clearing prospects with no disposition",
         "Suggests presenting findings to the ED as a funnel with the weakest transition highlighted, or putting the stage matrix and portfolio caps in a written gift-officer job aid"
       ]
     }

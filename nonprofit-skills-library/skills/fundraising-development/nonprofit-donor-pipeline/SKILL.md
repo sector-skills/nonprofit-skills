@@ -5,6 +5,7 @@ license: MIT
 metadata:
   supervision: "review"
   supervision_note: "Moves management runs on donor records and personal information."
+  last_reviewed: "2026-12-09"
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
 ---
@@ -90,6 +91,16 @@ Before a pipeline report or portfolio plan ships:
 - [ ] Stage counts and $ values by stage sum to the pipeline totals, and the backward pipeline math
   uses the org's own average gift and close rates where available.
 - [ ] Donor personal information in the report is limited to what the audience needs.
+- [ ] Wealth-screening results and research notes hold only information relevant to cultivating,
+  asking or stewarding the prospect, with the source of each item noted
+  ([Apra Principles of Ethics and Compliance](https://aprahome.org/Resources/Statement-of-Ethics)).
+- [ ] If the org meets the data threshold of a state consumer privacy law that covers nonprofits,
+  its privacy notice and data-rights request process are checked before purchased or appended
+  data goes into the pipeline. In Colorado and Oregon the threshold is personal data of 100,000 or
+  more state residents in a year, or 25,000 or more plus revenue from selling personal data. The
+  laws cover nonprofits in Colorado since July 1, 2023
+  ([Colorado AG](https://coag.gov/resources/colorado-privacy-act/)) and Oregon since
+  July 1, 2025 ([Oregon DOJ](https://www.doj.state.or.us/consumer-protection/for-businesses/privacy-law-faqs-for-nonprofits/)).
 
 ## Common Failure Modes
 
