@@ -22,7 +22,7 @@ Copy the `SKILL.md` file(s) you want into your agent's skills folder. For exampl
 skill:
 
 ```
-curl -o SKILL.md https://raw.githubusercontent.com/<your-org>/nonprofit-skills/main/skills/fundraising-development/nonprofit-grant-writing/SKILL.md
+curl -o SKILL.md https://raw.githubusercontent.com/sector-skills/nonprofit-skills/main/nonprofit-skills-library/skills/fundraising-development/nonprofit-grant-writing/SKILL.md
 ```
 
 Or clone the whole library and point your agent at the `skills/` directory.
