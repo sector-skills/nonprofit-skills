@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Acknowledgment processes carry tax-receipt language donors rely on."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-09"
 ---
 
 # Donor Retention & Stewardship
@@ -47,11 +48,19 @@ specific onboarding sequence rather than silence until the next mass appeal.
 1. **Speed**: send the tax receipt/acknowledgment within 24-48 hours of gift receipt; treat
    anything beyond a week as a process failure. Speed is one of the most consistently cited
    donor-perception drivers in retention research.
-2. **Required receipt elements**: organization's legal name, gift amount and date, a statement of
-   whether goods/services were provided in exchange (and their value, if any) for IRS
-   substantiation compliance, and the org's EIN/tax-exempt status language. Verify current
-   substantiation and quid pro quo disclosure rules in IRS Publication 1771 before finalizing
-   templates.
+2. **Required receipt elements**: IRS Publication 1771 lists what a contemporaneous written
+   acknowledgment must contain for any single gift of $250 or more: the organization's name; the
+   amount of a cash gift; a description (but not the value) of a non-cash gift; a statement that
+   no goods or services were provided, or a description and good-faith estimate of the value of
+   what was provided; and, if the only benefit was an intangible religious benefit, a statement
+   saying so. Include the gift date on every receipt, since a donor's record for any cash gift
+   must show the organization's name, date and amount. The EIN and tax-exempt status language are
+   good practice, not IRS requirements. When a donor pays more than $75 and receives goods or
+   services (a gala ticket, a dinner), the organization must give a written disclosure stating
+   that only the amount above the good-faith value is deductible; the IRS penalty for missing it
+   is $10 per contribution, up to $5,000 per event or mailing. Verify current substantiation and
+   quid pro quo disclosure rules in IRS Publication 1771
+   (https://www.irs.gov/pub/irs-pdf/p1771.pdf) before finalizing templates.
 3. **Separate the receipt from the "thank you"**: a compliant tax receipt is not the same as a
    warm, personal acknowledgment — pair the formal receipt with a genuine thank-you (a call from a
    board member for larger gifts, a handwritten note, or at minimum a warm, specific letter that
@@ -85,7 +94,12 @@ specific onboarding sequence rather than silence until the next mass appeal.
   and $ value, trended year-over-year.
 - **Win-back campaign plan** — segmented LYBUNT/SYBUNT messaging, offer, and channel plan.
 - **Acknowledgment templates** — first-gift welcome letter, standard renewal receipt, major-gift
-  personal thank-you framework, year-end/tax-summary letter.
+  personal thank-you framework, year-end/tax-summary letter. Starting with tax year 2026, donors
+  who do not itemize may deduct up to $1,000 of cash gifts ($2,000 married filing jointly); gifts
+  to donor-advised funds and supporting organizations and non-cash gifts do not count
+  (https://www.irs.gov/newsroom/working-families-tax-cuts). Small cash donors may now use their
+  receipts, so send every cash donor a year-end summary listing the date and amount of each gift.
+  Do not tell donors what they can deduct; refer them to their tax adviser.
 
 ### Output template: stewardship matrix and receipt skeleton
 
@@ -98,8 +112,10 @@ specific onboarding sequence rather than silence until the next mass appeal.
 
 ```
 [Organization legal name] | EIN [00-0000000] | [tax-exempt status language]
-Donor: [name]   Gift date: [date]   Amount: [$ or description of non-cash gift]
-Goods or services provided: [None] / [Description and good-faith estimated value]
+Donor: [name]   Gift date: [date]   Amount: [$ amount] / [description of non-cash gift, no value stated]
+Goods or services provided: [No goods or services were provided in exchange for this gift.] /
+  [Description and good-faith estimated value; for payments over $75: "Only the amount above
+  $[value] is deductible."]
 [Warm, specific thank-you paragraph sent with or alongside the receipt: what the gift funds]
 ```
 
@@ -122,8 +138,12 @@ Goods or services provided: [None] / [Description and good-faith estimated value
 
 ## Verify Before Acting
 
-- [ ] Every receipt template includes the legal name, amount and date, goods-or-services statement
-  (with value if any), and EIN/tax-exempt language, checked against current IRS Publication 1771.
+- [ ] Every receipt template includes the organization's name, gift date, cash amount or a
+  description (no value) of a non-cash gift, and a goods-or-services statement (with a good-faith
+  value if any), checked against current IRS Publication 1771. EIN and tax-exempt language are
+  included as good practice.
+- [ ] Event, gala and premium receipts for payments over $75 carry the quid pro quo disclosure
+  with the good-faith value of what the donor received.
 - [ ] Retention, new-donor retention and LYBUNT/SYBUNT counts reconcile to the donor database for
   the same period, with at least 3 years of trend.
 - [ ] First-time donors route to the welcome sequence, not the routine renewal receipt.
