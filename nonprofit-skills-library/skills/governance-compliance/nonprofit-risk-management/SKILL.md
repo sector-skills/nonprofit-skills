@@ -1,12 +1,13 @@
 ---
 name: nonprofit-risk-management
-description: "Runs nonprofit risk assessment and mitigation: risk register, insurance coverage review (GL, D&O, E&O, abuse/molestation, cyber, property), safeguarding and incident policy for programs serving minors or vulnerable adults, crisis response and business continuity. Use when asked 'do a risk assessment for our organization,' 'are we covered for this under our insurance,' 'we run programs for kids, what safeguarding policy do we need,' or 'build a business continuity plan.' Not for financial controls or fraud prevention (use nonprofit-financial-controls), donor data privacy (use nonprofit-data-privacy), or volunteer recruitment and onboarding (use nonprofit-volunteer-management)."
+description: "Runs nonprofit risk assessment and mitigation: risk register, insurance coverage review (GL, D&O, EPL, E&O, abuse/molestation, cyber, crime, property), safeguarding and incident policy for programs serving minors or vulnerable adults, crisis response and business continuity. Use when asked 'do a risk assessment for our organization,' 'are we covered for this under our insurance,' 'we run programs for kids, what safeguarding policy do we need,' or 'build a business continuity plan.' Not for financial controls or fraud prevention (use nonprofit-financial-controls), donor data privacy (use nonprofit-data-privacy), or volunteer recruitment and onboarding (use nonprofit-volunteer-management)."
 license: MIT
 metadata:
   supervision: "review"
   supervision_note: "Insurance and risk decisions need an informed owner, not a filing authority."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-09"
 ---
 
 # Nonprofit Risk Management
@@ -53,6 +54,10 @@ type misses is where the gaps hide:
 - **Directors & Officers (D&O)** — governance claims (e.g., wrongful termination allegations against the ED,
   a removed board member suing); pairs with the bylaws indemnification clause (`nonprofit-bylaws-policy`) —
   indemnification without D&O insurance behind it is hollow if the organization lacks funds to cover a claim.
+- **Employment Practices Liability (EPL/EPLI)** — wrongful termination, discrimination, harassment and
+  retaliation claims, the most common claims against nonprofit D&O policies. Many nonprofit D&O policies
+  include EPL, but some do not, and EPL is also sold stand-alone; confirm whether EPL is included, whether it
+  shares the D&O limit or has its own limit, and whether wage-and-hour (FLSA) claims are excluded.
 - **Professional Liability / E&O** — claims from the service itself (clinical advice, legal-aid
   representation); essential for licensed or quasi-professional services, not covered by GL.
 - **Abuse/Molestation Coverage** — a distinct rider or policy, NOT automatically included in GL or even
@@ -62,10 +67,15 @@ type misses is where the gaps hide:
   `nonprofit-vendor-facilities` for lease-side obligations).
 - **Cyber liability** — breach response, ransomware, cyber business interruption (coordinate with
   `nonprofit-data-privacy` on the underlying data practices).
+- **Crime / employee dishonesty (fidelity)** — theft of money or property by staff or outsiders, forgery and
+  computer fraud; usually excluded from GL, property and D&O. Volunteers are often outside the definition of employee
+  unless added by endorsement. Notify the carrier promptly once theft is suspected; the controls themselves
+  belong in `nonprofit-financial-controls`.
 - **Umbrella/excess** — raises limits above GL/auto/D&O more cheaply than buying up each underlying limit.
 - **Volunteers and workers' comp** — confirm whether volunteers are covered under GL, a separate volunteer
-  accident policy, or excluded; paid staff need workers' compensation per state law regardless of
-  nonprofit status.
+  accident policy, or excluded. Most states require workers' compensation for paid staff regardless of
+  nonprofit status, but rules vary: Texas lets private employers opt out, and some states exempt employers
+  below a headcount or payroll threshold. Confirm the rule in each state where staff work.
 
 ### Insurance Review Checklist
 
