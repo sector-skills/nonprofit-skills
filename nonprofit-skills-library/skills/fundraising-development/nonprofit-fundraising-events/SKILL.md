@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Auctions and raffles are state-regulated and budgets commit real money."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-09"
 ---
 
 # Fundraising Events: Galas, Auctions & Benefits
@@ -17,6 +18,8 @@ metadata:
   resulting sponsorship revenue into this event's budget.
 - Walk/run/ride-style team fundraising: `nonprofit-peer-to-peer-fundraising`.
 - Acknowledgment and receipting of event gifts and auction payments: `nonprofit-donor-retention`.
+- Form 990 reporting of event and gaming revenue (Schedule G Parts II and III apply when either
+  total is more than $15,000): `nonprofit-form-990`.
 
 ## Event Budgeting & Net Revenue
 
@@ -36,9 +39,13 @@ metadata:
    figure that nets far less after expenses; always present both.
 5. Set ticket price using a cost-plus-philanthropy approach: cover the actual per-plate cost, then
    add a philanthropic premium explicitly communicated as tax-deductible above the fair-market-value
-   of goods/services received (coordinate the receipt language with
-   `nonprofit-donor-retention`'s acknowledgment guidance and the substantiation rules noted there;
-   verify current quid pro quo disclosure rules in IRS Publication 1771).
+   of goods/services received. The fair market value is a good-faith estimate of what the guest
+   receives (meal, drinks, entertainment, gifts), which can differ from the org's cost, for example
+   when the venue discounts the meal or wine is donated. Any payment over $75 that includes goods
+   or services needs a written disclosure of the deductible amount and the fair market value
+   estimate; the IRS penalty for missing it is $10 per contribution, up to $5,000 per event.
+   Coordinate the receipt language with `nonprofit-donor-retention`'s acknowledgment guidance and
+   verify current quid pro quo disclosure rules in IRS Publication 1771.
 
 ## Revenue Mix Planning
 
@@ -65,7 +72,12 @@ fund-a-need moment isn't relied upon to make the difference between profit and l
 5. **Fair market value disclosure**: every auction item must have a stated fair market value so
    winning bidders can correctly calculate the tax-deductible portion of their payment (bid amount
    minus FMV) — a compliance detail that is easy to skip and creates donor tax-receipt problems
-   afterward.
+   afterward. A winning bid at or below FMV has no deductible portion.
+6. **Raffles**: raffle ticket purchases are not deductible, so never describe them as gifts on
+   receipts. A prize may need a Form W-2G when the winnings minus the ticket price meet the
+   reporting threshold ($2,000 for prizes paid in 2026, indexed yearly) and are at least 300 times
+   the ticket price; federal withholding of 24% applies when winnings minus the ticket price are
+   more than $5,000. Collect the winner's taxpayer ID before paying out a large prize.
 
 ### Output template: event budget
 
@@ -140,6 +152,8 @@ Before tickets go on sale and again before print materials are final:
   IRS Publication 1771.
 - [ ] Any raffle, game of chance or auction is checked against the current rules of the state
   regulator (attorney general or gaming commission) where the event is held.
+- [ ] Raffle prizes are checked against the current Form W-2G reporting and withholding thresholds,
+  and raffle tickets are not receipted as deductible gifts.
 - [ ] Every run-of-show segment, including the fund-a-need ask, has a named owner, and checkout is
   staffed.
 
