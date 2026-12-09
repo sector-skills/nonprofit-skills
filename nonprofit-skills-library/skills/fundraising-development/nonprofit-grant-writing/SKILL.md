@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Proposals are binding representations to a funder about what you will deliver."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-09"
 ---
 
 # Grant Writing: LOIs, Proposals & Reports
@@ -78,6 +79,15 @@ program description:
   For Federal funds, ask finance to verify the legal authority for a conflicting cap; a pass-through's
   preference alone does not override the protections for negotiated or elected rates in
   [200.414(c)–(f)](https://www.law.cornell.edu/cfr/text/2/200.414).
+- Check the agency layer. HHS awards apply 2 CFR 200 through 2 CFR part 300, which adds limits
+  such as an 8% of MTDC rate on training grants
+  ([300.414](https://www.law.cornell.edu/cfr/text/2/300.414)). Other agencies have their own
+  2 CFR chapters. Read the NOFO and subaward terms for the rule that applies.
+- OMB published proposed revisions to 2 CFR 200 on May 29, 2026
+  ([Federal Register 2026-10817](https://www.federalregister.gov/documents/2026/05/29/2026-10817/regulation-for-federal-financial-assistance)).
+  As of December 9, 2026 they are not final, and the current
+  [eCFR text](https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200) still governs.
+  Do not draft to proposed rules; confirm the status at use.
 - Reconcile the requested amount against the total project budget — clearly show what other
   revenue sources cover the balance if this grant is partial funding.
 
@@ -128,6 +138,9 @@ Before submission:
   tracks.
 - [ ] Required attachments are in hand (commonly W-9, 501(c)(3) determination letter, board list,
   audited financials, org chart, plus any funder-specific items).
+- [ ] For a direct Federal application, the organization has an active SAM.gov registration
+  ([2 CFR 25.200](https://www.law.cornell.edu/cfr/text/2/25.200)) before it applies. A subrecipient needs a UEI but not full registration
+  ([25.300](https://www.law.cornell.edu/cfr/text/2/25.300)).
 - [ ] Program staff, finance, and the ED or board chair have signed off as described in step 8.
 
 ## Common Failure Modes
