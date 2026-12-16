@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Logic models set what the program promises to achieve."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-16"
 ---
 
 # Nonprofit Program Design
@@ -25,9 +26,14 @@ metadata:
 
 ### 1. Logic Model (linear, single-program)
 
-Default layout: Kellogg's five components (inputs, activities, outputs, outcomes, impact), shown as
-six columns because outcomes are split by time horizon, in the sequence funders (United Way, W.K.
-Kellogg Foundation, CDC) expect:
+Default layout: the five components in the W.K. Kellogg Foundation
+[Logic Model Development Guide](https://wkkf.issuelab.org/resource/logic-model-development-guide.html)
+(resources/inputs, activities, outputs, outcomes, impact), shown as six columns because outcomes are
+split by time horizon. Many funders use this sequence. The
+[CDC evaluation framework](https://www.cdc.gov/evaluation/php/evaluation-framework-action-guide/step-2-describe-the-program.html)
+treats activities and short-term, intermediate, and long-term outcomes as the core elements, with
+inputs, outputs, and contextual factors as optional additions. Match the funder's own labels when it
+gives them.
 
 | Inputs | Activities | Outputs | Short-Term Outcomes | Mid-Term Outcomes | Long-Term Outcomes / Impact |
 |---|---|---|---|---|---|
@@ -70,9 +76,9 @@ asks "what is your theory of change."
 
 ### 3. Related Frameworks
 
-- **Results-Based Accountability (RBA, "Turn the Curve")** — use its population-results vs.
+- **[Results-Based Accountability](https://clearimpact.com/results-based-accountability/) (RBA, "Turn the Curve")** — use its population-results vs.
   performance-measures split when the program is one contributor among many to a community outcome.
-- **Collective Impact** — when the program sits inside a multi-org initiative, show contribution to
+- **[Collective Impact](https://ssir.org/articles/entry/collective_impact)** — when the program sits inside a multi-org initiative, show contribution to
   the shared outcome, not sole attribution.
 - Default to the Kellogg layout above unless the funder specifies its own template.
 
@@ -96,7 +102,10 @@ asks "what is your theory of change."
 6. **Distinguish outputs from short-term outcomes** with a gut-check: "Is this a count of activity,
    or a change in a person/system?" Move miscategorized items.
 7. **Right-size the time horizons** to the program's actual cycle — short-term (0–1 yr), mid-term
-   (1–3 yr), long-term (3+ yr) is a default, not a rule; a 6-week intervention may compress these.
+   (1–3 yr), long-term (3+ yr) is this skill's default, not a rule; a 6-week intervention may compress
+   these. The Kellogg guide uses longer horizons (short-term 1–3 yr, long-term 4–6 yr, impact 7–10 yr)
+   for multi-year initiatives, so state which horizons the model uses and follow the funder's if it
+   specifies them.
 8. **Validate with the people closest to delivery** (program staff, participants/beneficiaries if
    possible) before finalizing — designs built only by leadership frequently encode assumptions frontline
    staff know to be false.
