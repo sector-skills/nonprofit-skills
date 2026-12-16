@@ -5,6 +5,7 @@ license: MIT
 metadata:
   supervision: "review"
   supervision_note: "At-donation receipts are tax documents for the donor."
+  last_reviewed: "2026-12-16"
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
 ---
@@ -15,7 +16,7 @@ metadata:
 
 - This skill covers the physical intake/sort/grade/triage workflow and the basic at-donation receipt
   (a dated acknowledgment of items received, no value stated).
-- Donor-side tax valuation, IRS Form 8283, the $500/$5,000 appraisal thresholds, qualified appraisals,
+- Donor-side tax valuation, IRS Form 8283 and its $500 and $5,000 thresholds, qualified appraisals,
   and gift acceptance for high-value or unusual in-kind gifts: `nonprofit-in-kind-gift-acceptance`.
 - Price and merchandising once an item is released to the floor: `nonprofit-retail-pricing-merchandising`.
 - Items routed to online sale: `nonprofit-online-resale`.
@@ -43,14 +44,22 @@ not a grading problem.
 
 ## Key Terms and Edge Cases
 
-- **Not-accepted items** commonly include mattresses without law tags, cribs pre-2011 standard, CRT
-  TVs, upholstered furniture with rips/stains, and recalled items.
+- **Not-accepted items** commonly include mattresses without law tags, CRT TVs, and upholstered
+  furniture with rips/stains. Two categories are illegal to resell under federal law: recalled products
+  (Consumer Product Safety Act section 19) and cribs that do not meet the CPSC crib standards in effect
+  since June 28, 2011 (16 CFR parts 1219 and 1220). CPSC tells resellers to destroy any crib made before
+  that date unless there is written proof it meets the standard, and to destroy every drop-side crib.
+  Do not accept these items at the door.
 - **Default grading tiers**: Premium/Boutique (like-new, name-brand, sets), Standard (sellable, normal
   wear), Value/As-Is (functional but heavily worn, flat low price or by-the-pound), and Reject (routed to
   salvage or discard).
 - **Diversion rate**: salvage (textile recyclers, scrap-metal buyers, bulk/auction liquidators) as a %
   of total intake; it demonstrates environmental-mission impact to funders and is often reportable
   separately from retail revenue.
+- **Donor deductibility questions at the door**: starting with tax year 2026, donors who do not
+  itemize can deduct up to $1,000 ($2,000 married filing jointly) of cash gifts only. Donated goods
+  are deductible only for donors who itemize. Staff can share this fact and refer other tax questions
+  to the donor's tax adviser; they should not advise on any donor's deduction.
 - **Bailment period**: the short window (commonly 24-72 hours) between drop-off and formal
   acceptance during which title has not yet transferred, used in some donation agreements to allow a
   final accept/decline decision after inspection — check state law and the org's own gift acceptance
@@ -79,7 +88,9 @@ not a grading problem.
 7. **Issue the at-donation receipt at the point of drop-off**: dated, lists the organization's name
    and EIN, a general description of item categories (not a per-item value — the donor is
    responsible for valuing their own non-cash gift for tax purposes), and a standard statement that
-   no goods or services were provided in exchange. Do not let receipt issuance become a bottleneck
+   no goods or services were provided in exchange. A donor claiming $250 or more for one contribution
+   needs a written acknowledgment with these elements: a description of the items but not
+   their value. Do not let receipt issuance become a bottleneck
    that discourages donors from completing drop-off.
 8. **Track discard rate and diversion rate monthly** and review with the intake team; if discard rate
    rises, the fix is almost always to the accepted-items list or donor communication, not to
@@ -100,8 +111,10 @@ Items received (general description, no values):
 
 No goods or services were provided in exchange for this donation.
 [Organization] does not assign a value to donated items; the donor is responsible
-for determining fair market value for tax purposes. Items over $500 or $5,000 in
-claimed value may require additional IRS forms (ask staff for gift acceptance contact).
+for determining fair market value for tax purposes. If your noncash gifts for the
+year total more than $500, IRS Form 8283 is required. An item or group of similar
+items claimed at more than $5,000 generally also needs a qualified appraisal.
+(Ask staff for the gift acceptance contact.)
 
 Received by (staff/volunteer initials): ____
 ```
@@ -132,8 +145,12 @@ Pair each tier with 2-3 photos on the laminated station card.
       only, states no value, and includes the no-goods-or-services statement.
 - [ ] Receipt wording on appraisal thresholds and Form 8283 matches `nonprofit-in-kind-gift-acceptance`;
       verify current IRS thresholds in IRS Publication 526 and Publication 561 before printing.
-- [ ] The accepted/not-accepted list matches current recall and product-safety rules (check CPSC
-      recalls) and any state mattress or electronics rules.
+- [ ] The receipt meets the IRS written-acknowledgment elements
+      (https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-contributions-written-acknowledgments).
+- [ ] The accepted/not-accepted list matches current recall and product-safety rules (check
+      https://www.cpsc.gov/Recalls and the CPSC Resellers Guide,
+      https://www.cpsc.gov/s3fs-public/Resellers-Guide-Updated-Final-3-3-21.pdf) and any state
+      mattress or electronics rules.
 - [ ] Discard and diversion rates are computed on the same basis (weight or unit) month to month, and
       tip/recycler fees are included in donation-processing cost.
 - [ ] Any bailment clause has been checked against state law and the gift acceptance policy.

@@ -11,7 +11,7 @@
         "Routes graded items to distinct lanes including sell-floor, sell-online, salvage/recycle and discard, with discard treated as the last resort",
         "Identifies the vague 'gently used' guidance and the lack of a written accepted/not-accepted items list as the main driver of the 40% discard rate, rather than blaming the graders",
         "Recommends tracking discard rate and diversion rate monthly, measured on the same basis (weight or unit) each month",
-        "Recommends adding hauling/tip/recycler fees into the true cost of donation processing",
+        "Puts recalled products and cribs that do not meet the CPSC crib standards in effect since June 28, 2011 (including any drop-side crib) on the not-accepted list, noting that reselling them is illegal",
         "Recommends a sort station physically separate from the sales floor and/or testing electrical items before they reach the floor"
       ]
     },
@@ -22,7 +22,7 @@
       "expected_output": "A concise clothing grading rubric with defined tiers (Premium/Boutique, Standard, Value/As-Is, Reject), clear criteria per tier, and the lane each tier routes to, formatted as a one-page station card with a note to add example photos.",
       "assertions": [
         "Provides a clothing rubric with distinct named tiers, including a top boutique/premium tier, a standard tier, a value/as-is tier and a reject tier",
-        "Gives observable criteria for each tier (e.g., stains, tears, odors, working zippers/buttons, wear level)",
+        "Gives observable criteria for each tier (e.g., stains, tears, odors, working zippers/buttons, wear level) and a flat low-price or by-the-pound value tier for wearable but worn items before anything goes to salvage",
         "Assigns each tier a destination lane, with rejects routed to a textile recycler/salvage rather than straight to the trash except for wet or contaminated items",
         "Recommends adding example photos for each tier on the laminated card to reduce disagreements between volunteers",
         "Suggests routing like-new or designer pieces to a designated reviewer or online review instead of the general rack"
@@ -34,9 +34,9 @@
       "prompt": "A regular donor dropped off six bags of clothes and a box of kitchen stuff at our Habitat-style resale store in Ohio and asked our volunteer to write '$650' on the receipt so she can deduct it. The volunteer did it. Also our current receipt is just a blank slip with a date. What should our at-donation receipt say, and what do we do about this one?",
       "expected_output": "A compliant at-donation receipt template (org name, EIN, date, category description, no value, no-goods-or-services statement) plus guidance that staff should never write a value; the $650 situation should be handed to the in-kind gift acceptance process because it crosses into donor tax valuation and Form 8283 territory.",
       "assertions": [
-        "Provides a receipt template including the organization's name, EIN and date received, with items described by general category only",
+        "Provides a receipt template including the organization's name, EIN and date received, items described by general category only, and a statement that no goods or services were provided in exchange",
         "States that the organization should not write a dollar value on the receipt and that the donor is responsible for valuing their own non-cash gift",
-        "Includes a statement that no goods or services were provided in exchange for the donation",
+        "States that Form 8283 applies when the donor's noncash gifts for the year total more than $500 (so a $650 claim triggers it) and that a qualified appraisal is generally needed only above $5,000 per item or group of similar items, and notes that donated goods are deductible only for donors who itemize (the 2026 non-itemizer deduction is cash only)",
         "Explains that writing a value at the donor's request turns her valuation into an apparent organizational appraisal and should be stopped through volunteer training",
         "Refers the $650 claim / Form 8283 question to the in-kind gift acceptance process (or nonprofit-in-kind-gift-acceptance) and tells the user to verify current IRS thresholds in IRS Publications 526 and 561",
         "Recommends that a qualified reviewer or the person responsible for gift acceptance check the receipt wording before it is printed, since it is a tax document for the donor"
