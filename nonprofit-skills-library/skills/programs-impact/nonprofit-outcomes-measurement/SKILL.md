@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Reported outcomes go to funders and the board as fact."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-16"
 ---
 
 # Nonprofit Outcomes Measurement
@@ -35,7 +36,10 @@ metadata:
 
 Screen every candidate indicator against SMART and, for indicator selection specifically, **CREAM**:
 Clear, Relevant, Economic (affordable to collect), Adequate (sufficiently captures the outcome),
-Monitorable (data is actually obtainable on a regular cycle).
+Monitorable (open to independent validation: the data source and calculation are documented so
+someone else can check the result). CREAM comes from Kusek and Rist, Ten Steps to a Results-Based
+Monitoring and Evaluation System (World Bank, 2004). Also confirm the data can be collected on a
+regular cycle.
 
 ### 3. Evaluation Design Types (name the design explicitly in any plan)
 
@@ -45,9 +49,11 @@ Monitorable (data is actually obtainable on a regular cycle).
   question, never a default.
 - **Single-group post-only** — weakest design (no baseline); acceptable only for pilot or
   output-level reporting, and say so explicitly if this is what a client is doing.
-- **Developmental/formative vs. summative** — formative improves a new or evolving program in real
-  time; summative judges whether a mature program achieved its outcomes. Naming the wrong one to a
-  funder is a routine credibility error.
+- **Formative, summative, or developmental purpose** — formative evaluation improves a program
+  model, usually in early implementation, and gets it stable enough for a summative evaluation;
+  summative judges whether a mature, stable program achieved its outcomes; developmental evaluation
+  (Patton) supports an innovation that is still changing in a complex setting and is not the same
+  as ongoing formative evaluation. Naming the wrong one to a funder is a routine credibility error.
 
 ### 4. Data Collection Method Menu (match method to indicator type)
 
@@ -55,7 +61,7 @@ Monitorable (data is actually obtainable on a regular cycle).
 |---|---|---|
 | Administrative/program data (attendance, case notes, enrollment) | Outputs, completion/retention rates | Only as good as staff data-entry discipline |
 | Pre/post surveys (self-report) | Knowledge, attitude, confidence shifts | Social desirability bias; use anonymous IDs where possible |
-| Validated scales (e.g., PHQ-9, Rosenberg Self-Esteem, WHO-5, Devereux protective factors scales) | Standardized psychosocial outcomes funders/researchers recognize | Licensing/permission requirements; must be used as validated, not edited |
+| Validated scales (e.g., PHQ-9, Rosenberg Self-Esteem, WHO-5, Devereux DECA or DESSA protective-factor assessments) | Standardized psychosocial outcomes funders/researchers recognize | Check each instrument's terms: PHQ-9, Rosenberg and WHO-5 are free to use (cite the source) (WHO-5 for non-commercial use under CC BY-NC-SA 3.0 IGO); Devereux DECA and DESSA are sold under license by their publishers. Must be used as validated, not edited |
 | Follow-up interviews/focus groups | Depth, unanticipated outcomes, qualitative context | Time-intensive; needs a coding plan, not just anecdotes |
 | Administrative record matching (school, employment, court records) | Objective long-term outcomes (graduation, employment, recidivism) | Data-sharing agreements, privacy/consent requirements |
 | Direct/skills-based assessment or observation | Skill acquisition (literacy, job skills) | Rater consistency; needs a rubric |

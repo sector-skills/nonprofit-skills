@@ -7,10 +7,10 @@
       "prompt": "I run Pathways Workforce Alliance in Tacoma, WA — a 16-week job training program for adults coming out of incarceration, about 120 enrollees a year, $1.4M budget. Our logic model outcomes are: (1) participants gain job-ready skills, (2) participants obtain employment, (3) participants retain employment and don't reoffend. The state Dept. of Commerce grant wants an evaluation plan with KPIs by January 15. What should it look like?",
       "expected_output": "An evaluation plan built from the three logic-model outcomes: an indicator table with baselines, targets, denominators, data sources and cadence; a named, realistic evaluation design; method choices; a collection calendar; a response-rate floor; and a reporting layer with limitations.",
       "assertions": [
-        "Produces an indicator table mapping each of the three outcomes to 1–3 indicators with baseline, target, data source, and cadence/owner columns",
+        "Produces an indicator table mapping each of the three outcomes to 1–3 indicators with baseline, target, data source, and cadence/owner columns, and screens indicators against CREAM (clear, relevant, economic, adequate, monitorable), dropping any that map to no stated outcome",
         "States the denominator for each rate indicator (e.g., all enrolled vs. completers vs. those with follow-up data)",
         "Explicitly names the evaluation design (e.g., pre/post) and cautions against recommending a comparison-group or RCT design without budget, sample size and a research partner",
-        "Matches data collection methods to indicators, e.g., skills assessment with a rubric for skills, follow-up calls/employer verification for employment, and notes data-sharing agreements and consent for any recidivism record matching",
+        "Specifies the reporting layer: a one-page board scorecard (indicator, target, actual, trend) and a funder results narrative that states the evaluation design, sample size, response rate and limitations next to the results",
         "Sets a follow-up response-rate floor in advance and builds a collection calendar (intake, exit, follow-up) with owners",
         "Keeps output counts (enrollments, sessions delivered) separate from outcome indicators"
       ]
@@ -21,7 +21,7 @@
       "prompt": "our ED wants to tell the board our 'completion rate is 82%' but i only counted people who made it past week 4. is that ok?? how should i calc it",
       "expected_output": "Explains that narrowing the denominator inflates the rate, shows how to define and report completion rate with an explicit denominator consistently across periods, and suggests reporting alternatives honestly.",
       "assertions": [
-        "Identifies the practice as narrowing the denominator (denominator-shopping) and explains why it inflates the rate",
+        "Identifies the practice as narrowing the denominator (denominator-shopping), explains why it inflates the rate, and says both rates should reconcile to the source data (enrollment roster or CRM export) before going to the board",
         "Recommends defining the denominator explicitly (e.g., all enrolled) and stating that definition every time the rate is reported",
         "Advises keeping the definition consistent with prior reporting periods, or disclosing any change",
         "Suggests it is acceptable to report a second rate (e.g., completion among those past week 4) only if clearly labeled alongside the full-enrollment rate"
@@ -34,10 +34,10 @@
       "expected_output": "Pushes back on an RCT given budget, sample and no research partner, recommends a well-documented pre/post design with named limitations, and flags that a logic model should be built first via program design.",
       "assertions": [
         "Advises against launching an RCT without budget, adequate sample size, timeline and a research partner, framing an RCT as a research-partnership question rather than a default",
-        "Recommends a well-documented pre/post design with limitations stated explicitly as the realistic alternative",
+        "Recommends a well-documented pre/post design with limitations stated explicitly, names it as such in the plan, and warns that a single-group post-only design (no baseline) is the weakest option and fit only for pilot or output-level reporting",
         "Flags that there is no outcomes chain to measure against and recommends building a logic model first (program design) before selecting indicators",
         "Suggests checking for existing validated literacy assessments or instruments before building a custom one, used as validated",
-        "Cautions that causal/attribution claims in reports must match what the design can support"
+        "Frames target-setting and the choice of design as a decision the board chair and ED own, since a missed target becomes a board or funder conversation, and cautions that causal claims must match what the design supports"
       ]
     }
   ],
