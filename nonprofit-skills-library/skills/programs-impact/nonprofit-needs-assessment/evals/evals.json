@@ -8,7 +8,7 @@
       "expected_output": "A scoped needs assessment plan that defines population and geography, starts with secondary data, adds primary quantitative and qualitative collection to fill specific gaps, runs a provider/asset scan, and ends in a gap analysis with an organizational implication and report structure.",
       "assertions": [
         "Recommends all three data types: secondary data, primary quantitative (e.g., surveys), and primary qualitative (e.g., interviews, focus groups, listening sessions), warning against relying on secondary data alone",
-        "Names concrete secondary sources to check first, such as Census/ACS, county health department, school district data, 211 data, or existing hospital/United Way/community foundation assessments",
+        "Notes that zip-code-level ACS data for 45402, 45405 and 45417 comes only from the 5-year estimates (1-year estimates cover areas of 65,000+) and that the release years and margins of error should be reported",
         "Includes a landscape/asset scan inventorying other providers of youth mentoring or after-school services in those zip codes (capacity, eligibility, waitlists, access barriers) and community assets, not just deficits",
         "Structures findings as need → current capacity → gap → implication for the organization (fill, partner/refer, or stand down)",
         "Addresses representative recruitment (not just families already served) and participant accessibility, consent, or compensation for focus groups",
@@ -23,7 +23,7 @@
       "assertions": [
         "Reframes the question as an explicit sunset / continue / redesign decision with 2–3 concrete options for the board",
         "Distinguishes declining attendance from declining need, proposing primary input from seniors not currently attending (e.g., interviews or listening sessions) to learn barriers like transportation, hours or location",
-        "Recommends mapping other meal providers serving Fairview seniors (e.g., home-delivered meals, other sites) to check for duplication or a capacity/access gap",
+        "Recommends mapping other meal providers serving Fairview seniors and naming the specific gap type (capacity, eligibility, hours/location/language access, or transportation), flagging duplication of an existing underused service as a risk",
         "Warns that surveying only current attendees would bias the findings and miss the unserved population",
         "Hands off to program design if the finding is to continue and redesign"
       ]
@@ -35,7 +35,7 @@
       "expected_output": "Flags that a secondary-data-only, dated assessment is the most common shortfall funders probe, explains what it can't show, and proposes a lightweight primary-data add plus a provider scan and gap statement, while noting proposal prose belongs to grant writing.",
       "assertions": [
         "Flags that relying on secondary data alone is a common quality shortfall because it doesn't show that this specific population in this service area experiences the need in a way the org can address",
-        "Notes the data may be stale and that figures should be pulled from the current release at the source agency with source and year cited",
+        "Notes the 2021 data is likely stale: hospital CHNAs are redone every three years under IRC 501(r)(3), so a newer local CHNA probably exists, and figures should be pulled from the current release at the source agency with source and year cited",
         "Proposes a minimal, time-boxed primary data component (e.g., a few key informant interviews or a short survey or listening session) to capture lived experience and barriers",
         "Recommends a landscape scan of existing food providers (pantries, SNAP outreach, etc.) so the need section states a specific gap rather than only that a problem exists",
         "Notes that writing the funder-facing narrative itself is a grant-writing task, or keeps the output to a gap-analysis summary to feed it"
