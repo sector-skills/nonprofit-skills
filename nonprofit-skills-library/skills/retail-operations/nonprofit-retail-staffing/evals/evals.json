@@ -10,7 +10,7 @@
         "Sets an explicit rule that every shift has at least one paid, vetted keyholder, and never assigns a volunteer as keyholder",
         "Provides a floor role matrix by day-part listing required roles (keyholder, shift lead, certified cashier, sorter, floor) and treats Saturday as needing heavier coverage",
         "Schedules by role qualification rather than headcount alone, e.g., checking that a cashier-certified person is on each shift",
-        "Recommends cross-training (cashier, sorter, floor) so one no-show doesn't break minimum coverage",
+        "Assigns a shift lead to every shift, distinct from the store manager, and states that a volunteer shift lead does not replace the paid keyholder",
         "Hands volunteer-hour gaps to volunteer management/recruitment and paid-hire gaps to HR (or names nonprofit-volunteer-management and nonprofit-hr) rather than designing recruiting or pay itself",
         "Notes that three paid staff over six days may not cover a keyholder on every shift, and flags that a paid hire or schedule change may be needed"
       ]
@@ -21,7 +21,7 @@
       "prompt": "need a training checklist for new register volunteers at our hospital auxiliary gift & thrift shop. they get the general volunteer orientation from HR already. what else?",
       "expected_output": "A retail-specific onboarding track separate from general orientation: shadow shift, register/POS certification checkpoint, grading basics, customer service, safety/loss-prevention briefing, recorded sign-offs, and a defined clearance point for unsupervised shifts.",
       "assertions": [
-        "Distinguishes retail onboarding from the general volunteer orientation rather than repeating mission/policy content",
+        "Ties register certification to scheduling: a volunteer is not counted as the certified cashier on any shift until the sign-off is recorded",
         "Includes a shadow shift and a register/POS certification checkpoint before the volunteer works the register alone",
         "Includes grading basics and a safety/loss-prevention briefing",
         "Requires recorded sign-offs and a defined point at which the volunteer is cleared for unsupervised shifts"
@@ -34,7 +34,7 @@
       "expected_output": "Flags both arrangements as blurring paid and volunteer work with wage-and-hour exposure, advises not to schedule them, and routes the question to HR and, where unclear, employment counsel. It also notes that volunteers can't take the cash-accountable/keyholder role.",
       "assertions": [
         "Warns that a paid employee doing her regular store duties as unpaid 'volunteer' hours creates wage-and-hour exposure",
-        "Warns that filling a vacated paid role with volunteers doing the same job also creates wage-and-hour risk",
+        "Warns that filling a vacated paid role with volunteers displaces a paid worker, and notes DOL guidance that volunteers generally may not work in a nonprofit's commercial activities such as a gift or thrift shop",
         "Recommends routing both arrangements through HR (or nonprofit-hr) and employment counsel before scheduling them",
         "Notes that volunteers covering the cashier's shifts should not be placed in keyholder or cash-accountable roles, so a paid keyholder is still required on those shifts",
         "Does not give a definitive legal ruling and instead defers classification questions to HR or counsel"

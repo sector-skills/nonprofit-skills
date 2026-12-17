@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Mixed paid/volunteer scheduling touches wage-and-hour boundaries."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-16"
 ---
 
 # Nonprofit Retail Staffing
@@ -18,6 +19,17 @@ metadata:
 - Volunteer recruitment, screening, general orientation, recognition, and retention:
   `nonprofit-volunteer-management`. This skill schedules and trains volunteers once they're in the door.
 - Cash-handling, key-access, and opening/closing controls: `nonprofit-retail-store-operations`.
+
+## Volunteers in a store: check the wage-and-hour question first
+
+A resale store is a commercial activity under federal wage-and-hour rules. The U.S. Department of
+Labor's [Fact Sheet #14A](https://www.dol.gov/agencies/whd/fact-sheets/14a-flsa-non-profits) says
+individuals "generally may not" volunteer in commercial activities run by a nonprofit, such as a gift
+shop, and that volunteers should not displace regular employees. Many charity stores do use
+volunteers, but whether a given store's volunteers are true volunteers depends on the facts and on
+state law. Before building a schedule that relies on volunteer shift-hours, confirm with
+`nonprofit-hr` and employment counsel that the store's volunteer use is defensible. This skill
+designs the schedule; it does not decide that question.
 
 ## Core Framework: The Blended Staffing Model
 
@@ -44,8 +56,8 @@ retail-staffing failure in thrift operations.
   shift. A volunteer shift lead does not replace the paid keyholder.
 - **Retail onboarding track**: register, grading basics, customer service, and safety — distinct from
   general volunteer orientation, which covers organizational mission/policy.
-- **Paid-to-volunteer ratio**: the store's staffing-model target (e.g., 1 paid staff per 4-6 volunteer
-  shift-hours) used to plan hiring and recruitment targets jointly with `nonprofit-hr` and
+- **Paid-to-volunteer ratio**: the store's staffing-model target (e.g., 1 paid staff-hour for every 4-6
+  volunteer shift-hours) used to plan hiring and recruitment targets jointly with `nonprofit-hr` and
   `nonprofit-volunteer-management`.
 
 ## Step-by-Step: Building the Retail Staffing System
@@ -103,6 +115,8 @@ hold keyholder and shift lead together.
 - [ ] No volunteer is scheduled into a keyholder or cash-accountable role.
 - [ ] No paid employee is scheduled for unpaid "volunteer" hours at the store; any paid/volunteer
       overlap has been checked with `nonprofit-hr` and, where unclear, employment counsel.
+- [ ] The store's use of volunteers at all (a commercial activity under DOL guidance) has been
+      confirmed with `nonprofit-hr` and employment counsel, including state law.
 - [ ] Onboarding sign-offs (register certification, safety briefing) are recorded before a person is
       scheduled for an unsupervised shift.
 - [ ] Hiring or recruitment gaps from the ratio review were handed to `nonprofit-hr` and
@@ -125,6 +139,10 @@ hold keyholder and shift lead together.
 - **Blurring paid and volunteer work**: letting paid staff "volunteer" extra unpaid hours doing their
   regular store duties, or filling a vacated paid role with volunteers doing the same job. Both create
   wage-and-hour exposure; route any such arrangement through `nonprofit-hr` before scheduling it.
+  DOL [Opinion Letter FLSA2026-12](https://www.dol.gov/sites/dolgov/files/WHD/opinion-letters/FLSA/FLSA2026-12.pdf)
+  (September 7, 2026) restates the test: a nonprofit's employee may volunteer for the employer only
+  freely, with no expectation of pay, and for work that is not the same as or similar to the paid job.
+  The test applies to exempt and non-exempt staff alike.
 
 ## For advisors
 
