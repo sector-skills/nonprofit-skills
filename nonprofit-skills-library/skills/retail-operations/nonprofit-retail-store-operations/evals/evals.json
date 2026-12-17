@@ -10,9 +10,9 @@
         "Requires dual-count verification with two sets of initials at open, close and deposit, replacing the single-person count",
         "Provides a daily over/short template where expected cash equals float plus POS cash sales less receipted paid-outs",
         "Says over/short thresholds and the escalation path should come from the organization's board-adopted financial controls policy rather than being invented at store level",
-        "Recommends banking deposits the same or next business day instead of weekly batching",
+        "Recommends banking deposits the same or next business day instead of weekly batching, and checks daily that the POS close, the counted deposit and the bank deposit all agree, with any variance documented",
         "Requires that the person reconciling the deposit slip to the POS close is not the person who counted the till",
-        "Recommends related controls such as a working-till cash cap with drop-safe sweeps, a receipt for every sale, or rotating dual-count pairings and unannounced till audits"
+        "Recommends rotating which staff or volunteers are paired for dual counts and running unannounced till audits, so no single pairing becomes a long-term blind spot"
       ]
     },
     {
@@ -24,7 +24,7 @@
         "Recommends tracking shrink rate monthly as a percentage of retail sales and investigating month-over-month jumps right away",
         "Recommends comparing POS-recorded movement against physical spot counts in high-value categories like electronics and boutique",
         "Notes that measurement needs a POS that tracks sales by category (not necessarily full SKU-level), since donated goods have no invoice trail",
-        "Suggests physical/procedural controls such as fitting-room item tags, monitoring blind spots, a locked backroom for unsorted stock, and mandatory receipts",
+        "Recommends locking the backroom or donation-holding area so unsorted or unpriced stock cannot be reached by shoppers or unsupervised staff, since that stock has no price or record to check against",
         "Flags register-set pricing as a sweethearting risk and recommends category price codes or pre-tagged prices plus review of manual-price and discount overrides"
       ]
     },
@@ -38,7 +38,7 @@
         "Notes that a floor-level rule contradicting board policy can create an audit finding even if it solves the immediate complaint",
         "Recommends sending any request for a retail-specific threshold to whoever owns org-wide financial controls (or the nonprofit-financial-controls process) for formal adoption",
         "Recommends documenting every over/short daily with an explanation and reviewer, and reviewing variances the same day, rather than letting small amounts go unrecorded",
-        "Recommends that the finance/controls owner or board review the procedure before it's adopted"
+        "Offers a store procedure that logs every variance on the daily over/short template (expected cash, counted cash, over/short, above-threshold flag, explanation and reviewer) so repeated small shortages show up as a pattern"
       ]
     }
   ],

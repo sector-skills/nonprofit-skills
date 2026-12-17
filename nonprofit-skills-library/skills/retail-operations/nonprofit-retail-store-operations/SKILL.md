@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Cash handling, reconciliation and loss prevention are financial controls."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-16"
 ---
 
 # Nonprofit Retail Store Operations
