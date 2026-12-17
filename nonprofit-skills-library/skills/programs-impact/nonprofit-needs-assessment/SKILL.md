@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Primary data collection involves human participants and consent."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-16"
 ---
 
 # Nonprofit Needs Assessment
@@ -18,6 +19,8 @@ metadata:
 - Tracking whether a running program achieves outcomes is `nonprofit-outcomes-measurement`; a needs
   assessment is a point-in-time (or periodic, e.g., every 3–5 years) study, not ongoing monitoring.
 - Assessing a funder's or partner's fit rather than a community's need is `nonprofit-grant-research`.
+- Writing the funder-facing "statement of need" section of a proposal is `nonprofit-grant-writing`;
+  this skill supplies the documented need and gap analysis that section draws on.
 
 ## Core Frameworks
 
@@ -29,6 +32,12 @@ Credible needs assessments triangulate three data types — do not rely on only 
    and state health department data, school district data, 211 call data, and existing needs
    assessments from hospitals/United Ways/community foundations that may already cover the geography;
    add domain sources such as HUD point-in-time counts as relevant).
+   - For zip codes, census tracts, and other areas under 65,000 people, ACS figures come only from
+     the 5-year estimates (1-year estimates cover areas of 65,000+). Name the release and its five
+     data years, and report the margin of error; small-area estimates can be wide.
+   - Tax-exempt hospitals must conduct a community health needs assessment (CHNA) every three years
+     under IRC section 501(r)(3), and it must take into account input from the community. Check for
+     the most recent local hospital CHNA before treating an older one as current.
 2. **Primary quantitative data**: surveys of the target population or service providers, structured
    to produce comparable numbers (Likert-scale need ratings, service utilization/barriers surveys).
 3. **Primary qualitative data**: key informant interviews (service providers, government officials,
