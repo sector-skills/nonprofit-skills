@@ -12,7 +12,7 @@
         "Sequences communications: senior team/board chair, full board, directly affected staff individually before any group announcement, all staff live with FAQ, key funders proactively, clients/partners, then public if warranted",
         "Addresses emotional transition explicitly (e.g., naming loss of the Eastside name, listening sessions, neutral-zone dip) and avoids corporate vocabulary like 'synergies' in favor of mission-anchored language",
         "Includes a guiding coalition across levels, 60–90 day short-term wins, reinforcement owners (job descriptions, org chart), and a 3–6 month debrief",
-        "Recommends employment counsel or HR review of the layoff steps and hands CEO-voice drafts to the executive communications skill"
+        "Hands CEO-voice drafts to the executive communications skill and has counsel or HR confirm notice rules before dates are set: federal WARN (100+ employees, 60 days' notice to workers, the state dislocated worker unit and local government), any state notice law, and severance release periods for staff 40+ (21 or 45 days to consider, 7 to revoke)"
       ]
     },
     {
@@ -22,7 +22,7 @@
       "expected_output": "Explains the expected neutral-zone dip using Bridges, diagnoses stuck individuals with ADKAR, and recommends short-term wins, listening sessions and reinforcement rather than declaring failure.",
       "assertions": [
         "Explains the post-announcement dip as the expected 'neutral zone' (Bridges) rather than evidence the change failed, provided there's a plan to move through it",
-        "Suggests using ADKAR to diagnose which element (awareness, desire, knowledge, ability, reinforcement) individuals or teams are missing, with different interventions for each",
+        "Uses ADKAR to find the first missing element in sequence (Prosci's barrier point) for stuck people or teams and works there first, e.g. a Desire gap is met by addressing personal loss, a Knowledge gap by training",
         "Recommends generating and publicizing short-term wins within the first 60–90 days",
         "Recommends holding space for loss (e.g., listening session) rather than only forward-looking messaging",
         "Checks that reinforcement items (job descriptions, org chart, review criteria) have owners so the change doesn't revert"
@@ -37,7 +37,7 @@
         "Advises that affected staff must receive individual notice before any group announcement and never learn of job loss in a group setting or by email",
         "Lays out a corrected sequence (board, affected individuals, then live all-staff with FAQ and named contact, then funders)",
         "Hands drafting of the all-staff announcement and 1:1 layoff talking track to the executive communications skill, providing the core narrative and sequence",
-        "Recommends employment counsel or HR review of the layoff steps before announcing",
+        "Recommends employment counsel or HR review before Monday, including the review and revocation periods for any severance release offered to staff 40+ (at least 21 days to consider, 7 to revoke) and whether a state notice law applies",
         "Suggests the advisor/ED say the hard thing to the board chair about the timeline rather than just executing it"
       ]
     }

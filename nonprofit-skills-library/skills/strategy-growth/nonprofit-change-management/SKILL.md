@@ -5,6 +5,7 @@ license: MIT
 metadata:
   supervision: "review"
   supervision_note: "Restructures and layoffs affect real people and morale."
+  last_reviewed: "2026-12-16"
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
 ---
@@ -34,9 +35,11 @@ communication sequence and calendar, emotional transition, and reinforcement.
 ## Change Models: Default and Supplements
 
 - **Default — Kotter's 8 steps** to sequence the overall action plan (the process below follows it).
-- **ADKAR (Prosci)** when a specific person or team is stuck: diagnose which element is missing.
-  Staff who have Awareness and Knowledge but no Desire need a different intervention (addressing
-  what they personally lose) than staff who lack Knowledge (need training).
+- **ADKAR (Prosci)** when a specific person or team is stuck: find the first missing element in
+  the sequence (Awareness, Desire, Knowledge, Ability, Reinforcement), which Prosci calls the
+  barrier point, and work there first. Staff who understand why the change is happening but have
+  no Desire need a different intervention (addressing what they personally lose) than staff who
+  lack Knowledge (need training).
 - **Bridges' transition model** when morale or productivity drops after a well-planned
   announcement: the "neutral zone" dip is expected, not a sign the change is failing, provided
   there is a plan to move people through it.
@@ -78,6 +81,13 @@ improves efficiency").
      experience of services)
    - Public/media if warranted (press release or statement, coordinate with `nonprofit-media-relations`
      if the change is newsworthy)
+
+   Legal notice can set the calendar. The federal WARN Act covers nonprofit employers with 100 or
+   more full-time employees and requires 60 calendar days' written notice of a plant closing or mass
+   layoff, sent to affected workers, the state dislocated worker unit, and local government. Several
+   states have their own notice laws with lower thresholds or longer notice. Severance releases for
+   staff aged 40 or older must give at least 21 days to consider (45 days in a group layoff) and 7
+   days to revoke. Have counsel or HR confirm which rules apply before setting dates.
 
    Hand the CEO-voice drafts for each step (announcement, manager talking points, FAQ, funder
    letters) to `nonprofit-executive-communications`, with the core narrative and this sequence.
@@ -138,7 +148,8 @@ Before the first announcement goes out:
       could hear secondhand.
 - [ ] Every message traces to the core narrative, including the "not yet decided" items.
 - [ ] Layoff or restructure steps have been reviewed by employment counsel or HR (see
-      `nonprofit-hr`).
+      `nonprofit-hr`), including whether federal WARN or a state notice law applies and the
+      review and revocation periods for any severance release.
 - [ ] Reinforcement owners and dates (job descriptions, org chart, review criteria) are on the calendar.
 
 ## Common Failure Modes
