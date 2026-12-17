@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Replication decisions commit multi-site budgets and staff."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-16"
 ---
 
 # Nonprofit Program Scaling
@@ -74,8 +75,9 @@ outcome) vs. adaptation (fitting a new context's culture, resources, population,
   Highest fidelity control, highest capital and management burden.
 - **Affiliate/licensing model**: independent local organizations run the program under a license,
   using a shared brand, standards, and training, with a central "hub" providing training, quality
-  monitoring, and sometimes a licensing fee (e.g., Boys & Girls Clubs, Habitat for Humanity
-  affiliate structures). Lower capital burden for the originator, harder fidelity control.
+  monitoring, and sometimes a fee paid by each affiliate (e.g., Boys & Girls Clubs member
+  organizations pay annual dues to BGCA; Habitat for Humanity affiliates sign a covenant and tithe
+  to Habitat for Humanity International). Lower capital burden for the originator, harder fidelity control.
 - **Open-source / toolkit dissemination**: publishing curriculum, training materials, and
   implementation guides for any organization to adopt with light or no central oversight. Fastest,
   cheapest reach; weakest fidelity guarantee and weakest ability to track aggregate outcomes.

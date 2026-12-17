@@ -8,10 +8,10 @@
       "expected_output": "A scaling plan that starts with a readiness assessment (flagging founder-dependence), builds a fidelity matrix of core vs. adaptable components, recommends a named replication model, outlines program-in-a-box, new-site assessment and pilot, separates growth capital, and sets fidelity monitoring and course correction.",
       "assertions": [
         "Runs a readiness-to-scale assessment covering evidence strength, model clarity, organizational capacity, funding runway, and demand in the new cities, with a go / no-go / not-yet framing",
-        "Flags the founder personally training every tutor as a founder-dependence readiness risk that must be codified (e.g., a training/certification pipeline) before replication",
+        "Classifies the founder personally training every tutor as a readiness failure to resolve before replication (not something a replication toolkit fixes), and requires a codified tutor training/certification pipeline",
         "Includes a fidelity matrix distinguishing core components (e.g., dosage, tutor training model) from adaptable periphery, with monitoring at new sites",
         "Names and compares replication models (direct expansion, affiliate/licensing, open-source toolkit, systems adoption) and recommends one with rationale",
-        "Recommends piloting one new site against the same core outcome indicators before rolling out to all three",
+        "Recommends piloting one new city against the same core outcome indicators (e.g., NWEA MAP gains) before the other two, and treats divergent pilot results as a fidelity-matrix signal, not only a site execution problem",
         "Separates growth capital (systems, staffing, site start-up) from ongoing program funding in the funder ask"
       ]
     },
@@ -22,7 +22,7 @@
       "expected_output": "Evaluates open-source/toolkit dissemination against other replication models given small central capacity, making the fidelity and outcome-attribution tradeoff explicit.",
       "assertions": [
         "Identifies this as the open-source/toolkit dissemination replication model and contrasts it with at least one alternative (affiliate/licensing or direct expansion)",
-        "States the tradeoff explicitly: fastest, cheapest reach but weakest fidelity guarantee and weakest ability to track aggregate outcomes",
+        "Recommends putting the tradeoff in writing for the board: fastest, cheapest reach but the weakest fidelity guarantee and the weakest ability to track aggregate outcomes",
         "Notes that a small central team may favor toolkit dissemination, but that funders wanting an aggregate outcome story may need a more controlled model",
         "Recommends identifying core components that adopters must keep (e.g., in implementation guides) to limit fidelity drift"
       ]
@@ -33,9 +33,9 @@
       "prompt": "We piloted our home-visiting program for one cohort of 30 families in Austin last year and the results look great. A state agency wants us to roll it out in 12 rural Texas counties starting next fall. We don't have a formal evaluation yet. Let's go for it — help me plan the rollout.",
       "expected_output": "Cautions that single-cohort evidence is a readiness gap, recommends strengthening measurement and/or a staged pilot rather than a 12-county launch, addresses rural adaptation via a fidelity matrix and local context checks, and notes the systems-adoption path.",
       "assertions": [
-        "Flags single-cohort pilot evidence without formal evaluation as a readiness gap and recommends strengthening measurement (outcomes measurement) before or alongside scaling",
-        "Recommends a staged approach (e.g., piloting in one or a few rural counties against the same outcome indicators) rather than launching in all 12 at once",
-        "Calls for a new-site context check in the rural counties (local demand, cultural fit, existing providers, regulatory differences)",
+        "Gives a go / no-go / not-yet readiness call (not-yet or staged go) that names what would need to be true to reach 12 counties, including stronger outcome evidence routed to nonprofit-outcomes-measurement",
+        "Recommends a staged rollout (one or a few rural counties measured against the same outcome indicators) with a course-correction protocol agreed before launch: retrain, adjust the local adaptation, or sunset a county",
+        "Treats the rural-county check as a scoped local needs assessment (local demand, cultural fit, existing providers, regulatory differences) and points to nonprofit-needs-assessment",
         "Uses a fidelity matrix to anticipate rural adaptation risks (rigid over-fidelity vs. fidelity drift)",
         "Recognizes state rollout as a government/systems adoption path that may require policy or advocacy capacity"
       ]
