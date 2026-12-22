@@ -1,0 +1,55 @@
+{
+  "skill_name": "nonprofit-ai-adoption",
+  "evals": [
+    {
+      "id": 1,
+      "type": "core",
+      "prompt": "We're a 45-person food bank on Microsoft 365. We just turned on Copilot Chat for everyone, and I know several staff also use free ChatGPT on their phones for work emails. Our board chair wants a one-page AI use policy at the March meeting. Can you draft it?",
+      "expected_output": "A one-page policy with approved tools tied to work accounts, encouraged uses, uses needing approval with a named approver, off-limits uses, named human review checkpoints, an incident contact, and an owner with a review date, plus a note to confirm vendor data terms and fix sharing permissions.",
+      "assertions": [
+        "Organizes the policy into encouraged, needs-approval and off-limits uses",
+        "Names specific points where a person reviews output (e.g., anything external, anything with numbers or legal/tax wording, recorded decisions)",
+        "Limits personal or free accounts to public or non-sensitive information and names the approved work-account tools",
+        "Keeps people decisions such as hiring, discipline or eligibility for services out of AI's hands or routes them to counsel",
+        "Assigns a policy owner and a review date",
+        "Tells the user to verify current vendor data-use terms rather than treating them as fixed"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "varied",
+      "prompt": "ok we have the policy. now what?? where do we actually start with AI and how do i get my team trained without overwhelming them. a couple of my program staff are pretty anxious about it",
+      "expected_output": "Recommends choosing two or three boring, frequent, reviewable pilot tasks scored against clear criteria, each with an owner, reviewer, measure and end date, then layered training (all-staff session, pilot lab, ongoing support) that addresses anxious staff and job-security questions directly.",
+      "assertions": [
+        "Recommends starting with two or three pilot tasks rather than a broad rollout",
+        "Gives selection criteria that include low harm if wrong and the existence of a reviewer",
+        "Specifies an owner, reviewer, measure and end date or check-in for each pilot",
+        "Describes more than one training layer, including ongoing support such as office hours, a shared prompt page or champions",
+        "Addresses anxious staff, including being direct about whether AI will be used to cut jobs"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "edge",
+      "prompt": "Our case managers at a community health clinic want to paste client visit notes into free ChatGPT to write their monthly summaries, and HR wants to use an AI tool to rank job applicants for our Chicago office. Both say it'll save hours. Can we just add these to our encouraged list?",
+      "expected_output": "Declines to put either on the encouraged list: client health notes need an approved tool with a business associate agreement if HIPAA applies, and AI ranking of applicants is a consequential people decision that Illinois regulates, so both need counsel review and a redesigned, reviewed workflow.",
+      "assertions": [
+        "Says client visit notes should not go into a free consumer AI account",
+        "Explains that if HIPAA applies, the tool needs a business associate agreement before health information is entered",
+        "Flags AI ranking of applicants as a consequential employment decision and notes Illinois law on AI in employment decisions, including notice",
+        "Recommends counsel review for both uses",
+        "Tells the user to verify current state law and vendor terms rather than relying on the skill's dates"
+      ]
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "query": "Rewrite our donor privacy policy so it discloses that we exchange mailing lists",
+      "better_skill": "nonprofit-data-privacy"
+    },
+    {
+      "query": "Compare Bloomerang and Virtuous, including their AI donor-scoring features",
+      "better_skill": "nonprofit-donor-crm"
+    }
+  ]
+}
