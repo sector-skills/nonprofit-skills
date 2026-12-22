@@ -6,6 +6,7 @@ metadata:
   supervision: "review"
   supervision_note: "An AI use policy is adopted internal policy that sets data-handling and review rules for all staff; a knowledgeable staff member must review it, and uses touching employment decisions, health information or client records need counsel."
   date_added: "2026-12-21"
+  date_added_source: "git:ec8d14547e8de2d593f39906fcb1bd24709c22f3"
 ---
 
 # Nonprofit AI Adoption
