@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Pricing and floor layout for donated goods; adjust and move on."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-23"
 ---
 
 # Nonprofit Retail Pricing & Merchandising
@@ -30,8 +31,8 @@ and the need to keep inventory moving. Anchor decisions to three named levers:
    pricing is consistent across volunteers/staff and shifts, not improvised item-by-item.
 2. **Boutique/premium tier** — a designated higher-margin section for name-brand, vintage, or
    like-new items identified during grading, priced individually rather than by the standard band;
-   this is where most of a thrift store's blended margin actually comes from, since the bulk of
-   floor inventory sells near cost-of-handling.
+   most floor inventory sells close to its handling cost, so this tier often carries a large share
+   of revenue per item handled. Check your own sales data for the actual split.
 3. **Markdown/aging cadence** — a systematic, date-stamped markdown schedule (commonly a color-tag
    system: each week's new stock gets a color, and tags age through markdown percentages on a fixed
    calendar) that forces stale inventory to clear rather than accumulating.
@@ -60,7 +61,7 @@ not judged case-by-case. Measure sell-through by category over a fixed window (c
    price broadly.
 6. **Design the floor plan** with clear category zones and a boutique section positioned to be
    discovered, not hidden in a back corner; stage furniture and housewares as room vignettes, which
-   materially increases sell-through and price realization on big-ticket floor items.
+   helps shoppers picture big-ticket floor items in use; track sell-through before and after.
 7. **Plan seasonal rotation on a calendar** (e.g., swap in back-to-school and fall clothing 6-8 weeks
    ahead of season, rotate holiday decor/costumes ahead of the relevant weeks) and stage the
    changeover in backstock so the floor swap happens in a single push, not gradually.
@@ -97,6 +98,11 @@ Below the matrix: color-tag calendar (color, start week, markdown at each age) a
 - [ ] The online-review threshold matches the one set in `nonprofit-online-resale`.
 - [ ] Price bands were benchmarked against local resale competitors or sold comps within the last year.
 - [ ] The color-tag calendar has no two active colors that collide and states each markdown step.
+- [ ] Children's products, baby gear, toys, small appliances and holiday lights already on the floor
+      or in seasonal backstock were checked against current CPSC recalls (https://www.cpsc.gov/Recalls,
+      updated weekly) at each seasonal changeover. Federal law bars selling or offering for sale a
+      recalled product (Consumer Product Safety Act section 19, 15 U.S.C. 2068(a)(2)(B)); pull any
+      match and route it per `nonprofit-donation-intake-grading`. Do not mark it down.
 - [ ] Any band change is reflected in the POS item codes before the floor is retagged
       (`nonprofit-retail-store-operations`).
 
@@ -114,6 +120,8 @@ Below the matrix: color-tag calendar (color, start week, markdown at each age) a
   holiday, or costume categories.
 - **Price bands never revisited**, systematically underpricing against a rising secondhand/vintage
   market.
+- **Seasonal backstock pulled to the floor without a recall check**, so a product recalled after
+  intake goes on sale months later.
 - **Boutique items run through the standard color-tag markdown**, clearing premium stock at band
   prices; give the boutique section its own, slower markdown rule or a pull-to-online step.
 
