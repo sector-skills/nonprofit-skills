@@ -7,6 +7,7 @@ metadata:
   supervision_note: "CRM selection and data hygiene decide where constituent data lives for years."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-23"
 ---
 
 # Nonprofit Donor CRM
@@ -32,16 +33,24 @@ Budget bands, product names, and vendor ownership below change often; verify the
 lineup, pricing, and ownership on vendor sites before recommending.
 
 - **Entry tier** (under ~$1.5M budget, 1-3 fundraising staff): Little Green Light, Bloomerang,
-  DonorPerfect Online. Optimized for low administrative overhead and fast time-to-value.
+  DonorPerfect (CORE plan). Optimized for low administrative overhead and fast time-to-value.
 - **Mid tier** (growing shop, multiple fundraisers, program + development need shared records):
-  Neon CRM, Virtuous, Kindful (now part of Bloomerang), DonorPerfect (advanced tier).
+  Neon CRM, Virtuous, DonorPerfect (PLUS or PRO plan). Kindful is now a Bloomerang product and
+  is not a new-purchase option; an org already on Kindful should plan its move (Bloomerang's
+  upgrade path or another CRM) and export a full backup first.
   Add-ons for volunteer management, event ticketing, or peer-to-peer often matter here.
   Distinguish this decision (which CRM) from picking the *donation page/payment tool* that plugs
   into it — that comparison belongs to `nonprofit-digital-fundraising-tools`.
 - **Enterprise tier** (multi-program, multi-site, complex reporting, often $5M+ budget or a
-  dedicated database admin): Salesforce Nonprofit Cloud (built on NPSP or the newer Nonprofit
-  Cloud data model), Blackbaud Raiser's Edge NXT. Higher implementation cost and staff time; needs
+  dedicated database admin): Salesforce Agentforce Nonprofit (formerly Nonprofit Cloud),
+  Blackbaud Raiser's Edge NXT. Higher implementation cost and staff time; needs
   a systems admin role, not just a database user.
+  - Salesforce has two nonprofit data models. Agentforce Nonprofit is the current product and
+    the one Salesforce recommends for new customers. The older Nonprofit Success Pack (NPSP)
+    is still supported but gets no new features, and since December 2025 it is not
+    preconfigured in new orgs. Moving from NPSP to Agentforce Nonprofit is a new
+    implementation with a data migration, not an in-place upgrade. New buyers should not
+    start on NPSP without a stated reason.
 
 ### 2. Run a structured RFP/comparison, not a demo tour
 
@@ -99,13 +108,15 @@ migration:
 ### 4. Data hygiene: ongoing, not one-time
 
 - **Deduplication cadence**: run an automated or manual dedup pass at least quarterly; most CRMs
-  (Bloomerang, DonorPerfect, Salesforce with NPSP) have a native or app-exchange dedup tool — use
+  (Bloomerang, DonorPerfect, Salesforce) have a native or AppExchange dedup tool — use
   it rather than building one from scratch.
 - **Data entry policy** (standard deliverable, usually 1-2 pages): required fields for every new
   constituent, naming conventions ("Jane Smith" not "jane smith" / "J. Smith"), how to record
   anonymous or in-honor-of gifts, and who has edit vs. view-only permissions.
-- **National Change of Address (NCOA)** or mail-service address updates run before every major
-  mailing to cut bounce-back costs.
+- **National Change of Address (NCOALink)** or another USPS Move Update method before every
+  major mailing to cut returned-mail costs. USPS requires addresses on USPS Marketing Mail
+  (including nonprofit prices) and presorted or automation First-Class Mail to be updated
+  within 95 days before the mailing date. Record the NCOA run date in the CRM.
 - **Common failure mode**: no designated database owner. Assign one staff member as the CRM
   steward responsible for hygiene standards, even in a one-person development shop.
 
