@@ -1,12 +1,13 @@
 ---
 name: nonprofit-online-resale
-description: "Runs online resale of high-value donated items through marketplaces (ShopGoodwill, eBay-style auctions, an own storefront): identifying online-worthy items, sold-comp research, photography, listings with condition disclosure, shipping and online customer service. Use for 'we found a valuable item, should we list it online,' 'list this on ShopGoodwill,' 'set up our eBay auction workflow,' or 'handle online resale shipping.' Not for floor pricing (use nonprofit-retail-pricing-merchandising), intake grading (use nonprofit-donation-intake-grading), or donor tax valuation (use nonprofit-in-kind-gift-acceptance)."
+description: "Runs online resale of high-value donated items through marketplaces (eBay, ShopGoodwill for Goodwill member organizations, an own storefront): identifying online-worthy items, sold-comp research, photography, listings with condition disclosure, shipping and online customer service. Use for 'we found a valuable item, should we list it online,' 'list this on ShopGoodwill,' 'set up our eBay auction workflow,' or 'handle online resale shipping.' Not for floor pricing (use nonprofit-retail-pricing-merchandising), intake grading (use nonprofit-donation-intake-grading), or donor tax valuation (use nonprofit-in-kind-gift-acceptance)."
 license: MIT
 metadata:
   supervision: "unsupervised"
   supervision_note: "Marketplace listings and photos; mistakes are relisted."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-23"
 ---
 
 # Nonprofit Online Resale
@@ -18,7 +19,23 @@ metadata:
 - Floor-facing pricing and display of everything else: `nonprofit-retail-pricing-merchandising`.
 - Register/POS operations and in-store cash handling: `nonprofit-retail-store-operations`.
 - Formal donor tax-valuation documentation (Form 8283, qualified appraisal): `nonprofit-in-kind-gift-acceptance`,
-  handled in parallel with, not instead of, the listing decision.
+  handled in parallel with, not instead of, the listing decision. If the donor reported the item on
+  Form 8283 Section B (claimed over $5,000) and it sells within 3 years of the gift, the organization
+  must file Form 8282; route the sale record to that skill.
+
+## Platform access and rules
+
+- **ShopGoodwill** sells only for nonprofit Goodwill organizations that are members of Goodwill
+  Industries International. Other charities, church shops and hospice thrifts cannot open a seller
+  account there; use eBay or an own storefront instead.
+- **eBay Authenticity Guarantee**: eligible handbags, watches, sneakers, streetwear, jewelry and
+  trading cards above eBay's price thresholds (for handbags of listed brands, $500 or more) are sent to
+  an eBay authenticator after the sale. If the item fails, the buyer is refunded and the item comes back
+  to you. This does not replace your own authenticity check before listing.
+- **Sales tax**: on eBay, the marketplace collects and remits sales tax for buyers in states with
+  marketplace facilitator laws. On an own storefront, the organization is responsible for collecting
+  sales tax where it is required to; check your state revenue department's rules for charity resale
+  before launching.
 
 ## Core Framework: The Online Resale Pipeline
 
@@ -108,8 +125,13 @@ Listed by / date: ____
 - [ ] Every visible flaw in the photos is named in the listing text, and the condition grade matches.
 - [ ] Packed weight and box size were measured, not estimated, before setting the shipping charge.
 - [ ] The item is not recalled or restricted on the target platform (check the platform's prohibited
-      items policy and CPSC recalls).
-- [ ] Brand-name or designer items have been checked for authenticity before listing under the brand.
+      items policy and cpsc.gov/recalls). Selling or offering a recalled product is illegal under
+      federal law, for thrift stores and online resellers alike. Do not sell durable infant products
+      (walkers, play yards, bath seats) that are missing parts or wobbly, even if not recalled.
+- [ ] Brand-name or designer items have been checked for authenticity before listing. If you are not
+      certain an item is authentic, do not list it; eBay's counterfeit policy says the same.
+- [ ] Items reported by the donor on Form 8283 Section B are flagged so the Form 8282 filing is made
+      if the item sells within 3 years.
 
 ## Common Failure Modes
 
@@ -124,8 +146,9 @@ Listed by / date: ____
   visibility over time.
 - **Shipping cost absorbed silently**, eroding the margin advantage this channel is supposed to
   capture over floor sale.
-- **Listing a suspected counterfeit under the brand name**; marketplaces can remove listings or
-  restrict the account. List as "unbranded" or route to the floor when authenticity is unclear.
+- **Listing a suspected counterfeit**; marketplaces can remove listings or restrict the account.
+  Calling an item with a copied logo "unbranded" does not make it legal to sell. When authenticity is
+  unclear, keep it off the online channel and handle it under the store's counterfeit policy.
 - **Listing recalled or platform-restricted items** that slipped past intake, which risks takedowns
   and account penalties on top of buyer safety issues.
 
