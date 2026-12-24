@@ -1,12 +1,13 @@
 ---
 name: nonprofit-grant-research
-description: "Finds and vets foundation, government and corporate grant funders: prospect research and fit scoring, 990-PF giving checks, funder database searches (Candid/Foundation Directory, grants.gov, state portals), RFP/NOFO tracking, and a grant calendar of deadlines and renewals. Use when a user says 'find foundations that fund our program', 'is this funder a good fit?', 'build us a grants calendar' or 'which funders are due for renewal?'. Not for writing the LOI or proposal (use nonprofit-grant-writing) or corporate sponsorship and cause marketing (use nonprofit-corporate-sponsorships)."
+description: "Finds and vets foundation, government and corporate grant funders: prospect research and fit scoring, 990-PF giving checks, funder database searches (Candid search, Grants.gov, state portals), RFP/NOFO tracking, and a grant calendar of deadlines and renewals. Use when a user says 'find foundations that fund our program', 'is this funder a good fit?', 'build us a grants calendar' or 'which funders are due for renewal?'. Not for writing the LOI or proposal (use nonprofit-grant-writing) or corporate sponsorship and cause marketing (use nonprofit-corporate-sponsorships)."
 license: MIT
 metadata:
   supervision: "unsupervised"
   supervision_note: "Prospect research and calendars; a wrong entry costs a look."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-23"
 ---
 
 # Grant Prospect Research & Pipeline Tracking
@@ -19,21 +20,29 @@ metadata:
 
 ## Funder Types & Sources
 
-- **Private/family foundations** — search via Candid's Foundation Directory Online (FDO), the
+- **Private/family foundations** — search via Candid search (the platform that replaced
+  Foundation Directory Online and GuideStar in 2026; many public libraries offer free access), the
   foundation's own 990-PF (public on ProPublica's Nonprofit Explorer or Candid), and its published
-  guidelines/annual report. 990-PFs disclose actual grants made in the prior year — the single best
-  source for confirming true grant size and true funding priorities versus stated ones.
+  guidelines/annual report. The 990-PF lists grants paid during the tax year and grants approved
+  for future payment — the single best source for confirming true grant size and true funding
+  priorities versus stated ones. The latest return on file is often one to two years old, so check
+  the funder's site for newer changes.
 - **Community foundations** — often regionally restricted; check geographic eligibility first, a
-  common instant disqualifier.
+  common instant disqualifier. Community foundations and other public-charity grantmakers file
+  Form 990, not 990-PF. Their grants of more than $5,000 to a domestic organization appear on
+  Schedule I.
 - **Corporate foundations/giving programs** — check both the corporate foundation (often has its
   own 990) and separate corporate giving/CSR programs, which may have different eligibility rules;
   cause-marketing/sponsorship engagement is a different track (`nonprofit-corporate-sponsorships`)
   from a corporate foundation's grant program.
-- **Government grants** — federal via grants.gov (search by CFDA/Assistance Listing number) and
-  agency-specific NOFOs; state/local via each state's grants portal; these carry compliance
+- **Government grants** — federal via Grants.gov (search by Assistance Listing number, formerly
+  the CFDA number; program descriptions are on SAM.gov) and agency-specific NOFOs; state/local via each state's grants portal; these carry compliance
   obligations (2 CFR 200 Uniform Guidance, indirect cost rate rules) heavier than most private
   funders — flag this distinction for the writing/finance team early, and confirm the current
-  text of 2 CFR 200 at eCFR rather than relying on a remembered version.
+  text of 2 CFR 200 at eCFR rather than relying on a remembered version. OMB proposed broad
+  revisions to 2 CFR 200 on May 29, 2026. They are not final, and a December 2026 continuing
+  resolution bars OMB from finalizing them before March 19, 2027. Research against the current
+  eCFR text and recheck the rule's status before any application goes out.
 - **Donor-advised fund and giving-circle referrals** — often sourced through board/staff
   relationships rather than databases; log these in the same pipeline even though discovery method
   differs.
@@ -46,8 +55,8 @@ Score each candidate funder on a simple weighted rubric before adding to the act
    your program, not just adjacent language?
 2. **Geographic eligibility** — confirm service area match; this is the most common instant
    disqualifier and should be checked first to avoid wasted research time.
-3. **Grant size fit** — compare the funder's typical/median grant size (from 990-PF history or FDO
-   data) to what you'd realistically request; a funder whose median gift is $5K is a poor target
+3. **Grant size fit** — compare the funder's typical/median grant size (from 990-PF or Schedule I history,
+   or Candid data) to what you'd realistically request; a funder whose median gift is $5K is a poor target
    for a $100K ask.
 4. **Applicant eligibility** — org type, budget size floor/ceiling, years of operation, prior
    relationship requirements (some funders are invitation-only or require a prior LOI relationship).
@@ -75,7 +84,7 @@ Example row (illustrative funder, not real data):
    and currently funded) — this is the shared planning tool that keeps writing capacity from being
    blindsided by clustered deadlines.
 3. **Funder profile brief** — for a shortlisted funder: giving history (last 3 years of actual
-   grants from 990-PF/FDO), current priorities and any recent strategy shifts, key contacts
+   grants from 990-PF, Schedule I or Candid), current priorities and any recent strategy shifts, key contacts
    (program officer, trustees), application requirements, and a fit-score rationale.
 4. **Renewal tracker** — currently funded relationships with renewal eligibility date, whether a
    report is required before reapplication, and historical grant size trend per funder.
@@ -84,10 +93,10 @@ Example row (illustrative funder, not real data):
 
 1. Define the search brief: program area, requested amount range, geography, and eligibility
    constraints (budget size, years incorporated, 501(c)(3) status).
-2. Search Candid/FDO, grants.gov/state portals, and 990-PF filings for candidates matching the
+2. Search Candid search, Grants.gov/state portals, and 990-PF and Form 990 Schedule I filings for candidates matching the
    brief; also mine peer organizations' publicly listed funders (often on their own annual reports
    or websites) as leads.
-3. Pull each candidate's actual grant history (990-PF or annual report) to verify stated priorities
+3. Pull each candidate's actual grant history (990-PF, Schedule I or annual report) to verify stated priorities
    against actual giving — funders often fund more narrowly in practice than their website implies.
 4. Score each candidate on the fit rubric; drop anything below threshold before investing further
    research time.
@@ -104,7 +113,7 @@ Example row (illustrative funder, not real data):
 ## Common Failure Modes
 
 - **Priority-matching on website language alone**: funders' public priority statements often lag
-  or overstate actual giving patterns; always cross-check the 990-PF grant list.
+  or overstate actual giving patterns; always cross-check the 990-PF or Schedule I grant list.
 - **Ignoring geographic/eligibility gates**: wastes research and writing time on ineligible
   funders — screen this first, always.
 - **No shared calendar**: deadlines living only in one researcher's head or inbox, causing missed

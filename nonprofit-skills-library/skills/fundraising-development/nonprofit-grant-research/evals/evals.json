@@ -5,13 +5,13 @@
       "id": 1,
       "type": "core",
       "prompt": "I'm the only grants person at Valley Roots Farmworker Health, a 501(c)(3) in Yakima County, Washington (budget about $2.3M, founded 2011). We need to fund a new mobile clinic program, roughly $180K/year starting July 2027, and we'd like 3-4 grants of $25K-$75K each. Can you lay out how to find and vet foundation and government prospects, and give me a fit-scoring rubric and prospect list format I can use? We currently have renewals with two local funders and don't know when they're eligible again.",
-      "expected_output": "A search brief and source plan (Candid/FDO, 990-PFs, grants.gov and the state portal, peer funders), plus a weighted fit rubric that screens geography first with a minimum threshold and a prospect-list format. It also covers a 12-18 month grant calendar and a renewal tracker, notes the heavier compliance of government grants, and ends with a hand-off to grant writing.",
+      "expected_output": "A search brief and source plan (Candid search, 990-PFs and Form 990 Schedule I for community foundations, Grants.gov by Assistance Listing number and the state portal, peer funders), plus a weighted fit rubric that screens geography first with a minimum threshold and a prospect-list format. It also covers a 12-18 month grant calendar and a renewal tracker, notes the heavier compliance of government grants and the unfinished 2026 OMB proposal, and ends with a hand-off to grant writing.",
       "assertions": [
-        "Starts with a search brief (program area, ask range, geography, eligibility constraints) and names sources including Candid/Foundation Directory, 990-PF filings, grants.gov or the state grants portal, and peer organizations' listed funders",
+        "Starts with a search brief (program area, ask range, geography, eligibility constraints) and names Candid search (not the retired Foundation Directory Online), 990-PF filings, Grants.gov searched by Assistance Listing number or the state grants portal, and peer organizations' listed funders",
         "Provides a fit rubric covering mission alignment, geographic eligibility, grant size fit, applicant eligibility, cycle timing and relationship strength, scored with a minimum threshold, and says to check geography first",
-        "Tells the user to verify stated priorities and typical grant size against the funder's actual 990-PF grant history, not website language",
+        "Tells the user to verify stated priorities and grant size against actual grant history, and notes that local community foundations file Form 990, so their grants of more than $5,000 appear on Schedule I, not a 990-PF",
         "Includes a rolling 12-18 month grant calendar (LOI, proposal, decision and report dates) and a renewal tracker, and advises reviewing the two existing renewals before cold prospecting",
-        "Notes that government grants carry heavier compliance (e.g., 2 CFR 200 Uniform Guidance, indirect rate rules) and says to confirm current rules at the source",
+        "Notes that government grants carry heavier compliance (e.g., 2 CFR 200 Uniform Guidance, indirect rate rules), says to work from the current eCFR text, and notes that OMB's May 2026 proposed revisions are not final and cannot be finalized before March 19, 2027",
         "Ends at the 'apply to this funder by this date' point and hands off drafting to nonprofit-grant-writing with a funder profile brief"
       ]
     },
@@ -21,11 +21,11 @@
       "prompt": "is the Hollis Family Foundation worth applying to? their site says they fund 'youth development nationally.' we're a $400k after-school robotics program in Dayton OH and want $50k. how do I tell quickly if it's a good fit",
       "expected_output": "A quick fit check: pull the 990-PF to see actual grants (size, geography, recipients), run the scoring rubric, and decide against a threshold, with specific warnings about website language and median grant size.",
       "assertions": [
-        "Recommends pulling the foundation's 990-PF (e.g., via ProPublica Nonprofit Explorer or Candid) to see actual grants made, recipient geography and typical grant size",
-        "Warns that 'youth development nationally' website language may not match actual giving, which is often narrower in practice",
+        "Recommends pulling the foundation's 990-PF (e.g., via ProPublica Nonprofit Explorer or Candid) and reading its list of grants paid during the year and approved for future payment for recipient geography and typical size, and notes the latest return may be one to two years old",
+        "Treats 'youth development nationally' as unverified until the 990-PF recipient list shows grants outside the foundation's home region, including Ohio or the Midwest, since giving is often narrower in practice",
         "Compares the foundation's median or typical grant to the $50K ask and suggests a smaller first request if the median is much lower",
         "Applies the fit rubric (mission, geography, size, eligibility, timing, relationship) with a go/no-go threshold, and checks for invitation-only or LOI-gated processes",
-        "Asks about or credits any board or staff connection to a trustee or program officer as raising win probability"
+        "Scores board or staff connection to a trustee or program officer as a rubric factor and asks whether one exists before a cold application"
       ]
     },
     {
@@ -36,7 +36,7 @@
       "assertions": [
         "Names 'chasing prestige over fit' as a failure mode and recommends scoring the big foundations on the fit rubric (geography, size fit, eligibility, invitation-only processes) before investing time",
         "Recommends reviewing renewals and lapsed good-fit funders and lower-profile regional or community funders before cold prospecting national names",
-        "Flags three proposals in the same week as a capacity conflict to escalate to the development lead or ED to sequence or reassign drafting",
+        "Flags three proposals in the same week as a capacity conflict to escalate to the development lead or ED, and proposes ranking them by fit score to decide which to drop, defer to a later cycle or reassign",
         "Recommends a shared grant calendar and a writing-capacity plan (how many LOIs or proposals per month staff time supports)",
         "Does not assert specific current priorities or eligibility rules for Gates or RWJF as fact; frames them as things to verify"
       ]
