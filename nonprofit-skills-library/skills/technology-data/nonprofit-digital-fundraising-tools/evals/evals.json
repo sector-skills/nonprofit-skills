@@ -12,7 +12,7 @@
         "Models net dollars to mission using the org's volume and an explicit donor-covered-fee opt-in rate below 100%",
         "Weights recurring features: card updater, dunning and payment-token portability",
         "Addresses migrating existing recurring PayPal donors (token migration vs. re-enrollment attrition)",
-        "Tells the user to verify current published pricing on vendor sites"
+        "Notes that Classy is now GoFundMe Pro with quote-only pricing, and models Stripe or PayPal nonprofit rates only after confirming the org is enrolled (Stripe requires 80% donation volume)"
       ]
     },
     {
@@ -22,10 +22,10 @@
       "expected_output": "A pre-launch technical checklist centered on testing the full donor path, receipts, thank-you flow and source tracking into the CRM.",
       "assertions": [
         "Recommends testing the full donor path including a new card, recurring setup, wallet payment and a failed-card scenario",
-        "Checks the automatic receipt includes IRS substantiation language (no goods/services or their fair market value)",
+        "Checks the automatic receipt meets IRS Publication 1771: written acknowledgment for gifts of $250 or more with a no-goods/services statement or good-faith value estimate",
         "Checks a custom thank-you page and confirmation email rather than a generic processor screen",
         "Checks source tracking on campaign links carries through to the CRM gift record",
-        "Recommends mobile-responsive checkout with Apple Pay/Google Pay enabled"
+        "Checks that any gift over $75 bundled with goods or services (ticket, premium) carries a quid pro quo disclosure"
       ]
     },
     {
@@ -35,7 +35,7 @@
       "expected_output": "Checks for a technical cause of recurring attrition (card updater and dunning) and recommends tracking recurring churn separately before assuming a stewardship problem.",
       "assertions": [
         "Raises that missing card-updater or dunning setup can cause silent recurring attrition that looks like a retention problem",
-        "Recommends enabling account updater services for expiring or reissued cards",
+        "Asks whether the drop followed a processor or platform switch that forced recurring donors to re-enroll instead of migrating payment tokens",
         "Recommends dunning with automatic retries, donor notification and a grace period before cancellation",
         "Recommends tracking a recurring-gift churn rate separate from overall donor retention"
       ]

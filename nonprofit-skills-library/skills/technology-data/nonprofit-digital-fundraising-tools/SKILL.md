@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Payment and gateway choices move donor money."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-23"
 ---
 
 # Nonprofit Digital Fundraising Tools
@@ -29,9 +30,11 @@ stores donor history or the words on the page. Hand off instead of answering her
 
 ### 1. Separate three decisions that get conflated
 
-1. **Giving platform** (the donation page/checkout experience and campaign tools): Classy,
-   Donorbox, GiveButter, Qgiv, Network for Good, Bloomerang Giving Tools, Kindful. Product names and
-   ownership change often; verify the current lineup on vendor sites before naming options.
+1. **Giving platform** (the donation page/checkout experience and campaign tools): GoFundMe Pro
+   (formerly Classy, renamed in 2025), Donorbox, Givebutter, Qgiv and Bloomerang giving tools
+   (Bloomerang owns Qgiv and Kindful; Kindful now presents as a Bloomerang product), Bonterra Guided
+   Fundraising (formerly Network for Good software). Product names and ownership change often; verify
+   the current lineup on vendor sites before naming options.
 2. **Payment processor/gateway** (who actually moves the money): Stripe, PayPal, Authorize.Net,
    often bundled inside the giving platform's contract but sometimes a separate merchant account.
 3. **CRM/system of record** (`nonprofit-donor-crm`): where the gift and constituent history live
@@ -55,15 +58,24 @@ CRM (real-time API, nightly batch, or manual CSV export) before assuming integra
 Standard deliverable: a **fee and feature comparison table** covering:
 
 - **Platform fee**: flat monthly/annual SaaS fee vs. percentage-of-transaction vs. "free" platform
-  monetized through an optional donor-paid tip/cover-fee prompt (Classy, GiveButter, and Donorbox
-  all use variants of this "donor covers fees" model).
-- **Payment processing fee**: typically 2.2%-2.9% + $0.30/transaction for card payments; ACH/bank
-  transfer is usually cheaper (often under 1%) and worth offering for larger gifts. Verify current
-  published pricing on each vendor's nonprofit pricing page before quoting any fee.
+  monetized through an optional donor tip. Examples as of December 2026: Givebutter waives its
+  platform fee when donor tips are on and charges 3% when tips are off; Donorbox charges a percentage
+  platform fee by plan (2.95% on Standard for donation forms) and lets donors opt to cover fees;
+  GoFundMe Pro quotes custom pricing (annual subscription plus a per-donation transaction fee).
+  Model the donor tip (paid to the platform) separately from donor-covered processing fees (which
+  offset the org's processing cost).
+- **Payment processing fee**: card rates usually run about 2%-2.9% plus a fixed $0.30-$0.49 per
+  transaction (Stripe standard 2.9% + $0.30; PayPal confirmed charities 1.99% + $0.49). ACH/bank
+  transfer is usually cheaper (Stripe ACH Direct Debit is 0.8% capped at $5) and worth offering for
+  larger gifts. Verify current published pricing on each vendor's nonprofit pricing page before
+  quoting any fee.
 - **Peer-to-peer/event fees**: often a separate, higher fee tier layered on top of standard giving
   fees.
 - **Nonprofit discount rates**: PayPal, Stripe, and several platforms offer reduced nonprofit
-  pricing — confirm the org is registered for it (usually requires 501(c)(3) verification).
+  pricing. It is not automatic: PayPal requires charity confirmation, and Stripe requires an
+  application through support and at least 80% of Stripe volume from tax-deductible donations
+  (ticket, membership and registration revenue does not count). Confirm the org is enrolled before
+  modeling the discounted rate.
 - **True effective cost**: model total fees against actual gift volume and average gift size, not
   the advertised headline rate — a platform with a higher percentage but donor-covered fees can
   net the org more than a "cheaper" one where the org absorbs all fees.
@@ -99,10 +111,10 @@ Configure recurring giving deliberately:
 
 ### 4. Peer-to-peer and crowdfunding platform setup
 
-- Common platforms: Classy, GiveButter, Qgiv, RunSignUp (endurance events), Funraise. Evaluate on:
-  team/individual page customization, leaderboard and gamification features, participant
-  fundraising minimums enforcement, and registration-plus-fundraising combined checkout (for
-  walk/run events with a registration fee *and* a fundraising ask).
+- Common platforms: GoFundMe Pro (formerly Classy), Givebutter, Qgiv, RunSignUp (endurance
+  events), Funraise. Evaluate on: team/individual page customization, leaderboard and
+  gamification features, participant fundraising minimums enforcement, and
+  registration-plus-fundraising combined checkout (for walk/run events with a registration fee *and* a fundraising ask).
 - Configure the **default page template** participants receive so a majority of fundraising pages
   aren't blank — blank personal pages are the top driver of low participant fundraising totals.
 - Confirm how participant-raised funds and any registration fees reconcile back to the CRM as
@@ -113,8 +125,11 @@ Configure recurring giving deliberately:
 
 1. Mobile-responsive checkout with Apple Pay/Google Pay enabled; wallet payment options reduce
    checkout abandonment.
-2. Automatic tax-receipt email on completion, correctly formatted per IRS substantiation rules for
-   gifts (statement that no goods/services were provided, or fair market value of any provided).
+2. Automatic tax-receipt email on completion, correctly formatted per IRS substantiation rules
+   (IRS Publication 1771): gifts of $250 or more need a contemporaneous written acknowledgment with
+   the amount and a statement that no goods/services were provided, or a good-faith estimate of their
+   value; payments over $75 that include goods or services (event tickets, premiums) need a quid pro
+   quo disclosure. Have staff confirm the receipt template with the org's CPA.
 3. Redirect/thank-you page and confirmation email configured — don't leave donors on a generic
    processor confirmation screen.
 4. Source tracking on campaign links so gifts tie back to the specific appeal, and confirm the source
