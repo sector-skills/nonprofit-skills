@@ -7,6 +7,7 @@ metadata:
   supervision_note: "A board-adopted 3-5 year plan that allocates everything."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-23"
 ---
 
 # Nonprofit Strategic Planning
@@ -44,9 +45,10 @@ or Phase 5 (plan approved, then shelved and never referenced again).
    senior leadership should have an input channel but rarely sit on the committee itself.
 3. Decide whether to engage an **outside facilitator**. Rule of thumb: use one when (a) the ED/board
    chair relationship is a topic the plan needs to address, (b) the last plan failed to get
-   traction, or (c) budget allows (one rough range is $3,000-$25,000+ depending on org size and
-   process depth; get current local quotes before budgeting). Small
-   orgs with healthy dynamics can self-facilitate using this skill's agendas.
+   traction, or (c) budget allows. Published 2026 consultant ranges run about $2,500-$7,500 to
+   facilitate a single retreat and about $10,000-$50,000 for a full process at a small or mid-size
+   org, with larger or longer engagements higher. Get current local quotes before budgeting. Small
+   orgs with healthy dynamics can self-facilitate using this skill's phases and retreat steps.
 4. Set a **timeline**: typical cycle is 4-6 months from kickoff to board adoption. Compress to
    6-8 weeks only for bridge plans.
 5. Build a **communication plan** for staff/stakeholders so the process doesn't feel like a black
