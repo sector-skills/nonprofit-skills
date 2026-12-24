@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Participant toolkits and prompts; low stakes and easily corrected."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-23"
 ---
 
 # Peer-to-Peer & Team Fundraising
@@ -17,6 +18,12 @@ metadata:
 - Venue and day-of logistics: `nonprofit-fundraising-events`.
 - Direct org-to-donor mass appeals: `nonprofit-annual-appeals`.
 - Acknowledgment of donors new to the org's file: `nonprofit-donor-retention`.
+- Receipt and disclosure language for registration fees: `nonprofit-fundraising-events`. A
+  registration fee that buys event entry, a shirt or a meal is a quid pro quo payment. Only the part
+  above the fair market value of what the participant gets is deductible, and a payment over $75
+  needs a written disclosure with a good-faith estimate of that value (IRS Publication 1771). Gifts
+  donors make on a participant's page, with nothing given back, are ordinary contributions. Do not
+  tell participants their registration fee is fully deductible.
 
 ## Core Model
 
