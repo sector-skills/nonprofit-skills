@@ -7,7 +7,7 @@
       "prompt": "Maple Valley Hospice Foundation ($2.3M, Vermont) has two fundraisers and a part-time data person. Donor data lives in Excel, an old DonorPerfect instance nobody fully trusts, and Mailchimp. Several board members want us to 'just buy Salesforce.' Help us pick a new CRM.",
       "expected_output": "Frames the decision by tier fit, provides a weighted comparison matrix staff complete themselves with 3-year TCO and export rights, and runs discovery with development staff, verifying vendor details.",
       "assertions": [
-        "Matches the organization to a CRM tier based on size and staffing before comparing features, addressing whether an enterprise system needing an admin fits",
+        "Matches the organization to a CRM tier based on size and staffing before comparing features, and if Salesforce stays on the list names Agentforce Nonprofit (formerly Nonprofit Cloud) as the current product, with NPSP supported but no longer getting new features",
         "Provides a weighted comparison matrix that staff score themselves",
         "Includes 3-year total cost of ownership covering license, implementation, migration and training",
         "Includes data ownership and full export rights as a criterion",
@@ -21,7 +21,7 @@
       "prompt": "migrating ~9k records next month from spreadsheets + old system. spouses are separate rows, matching gifts were entered as regular gifts. how do i not screw this up",
       "expected_output": "A pre-migration plan: record standard with households, field map, explicit soft-credit logic, and an audited test migration.",
       "assertions": [
-        "Defines a constituent record standard including households (one record per person, not per gift)",
+        "Defines a constituent record standard (individual, organization, household) that keeps one record per person, with spouses linked in a household, not merged into one record or one record per gift",
         "Builds a field map and parks unmapped fields in custom fields rather than dropping data",
         "Sets explicit soft-credit logic so spouse and matching gifts are not posted as duplicate hard credits",
         "Recommends a test migration on a subset audited by two staff against source records",
@@ -35,9 +35,9 @@
       "expected_output": "Sets up ongoing dedup, a data entry policy, a named CRM steward and NCOA, and hands the appeal copy and ask strings to the annual appeals skill.",
       "assertions": [
         "Recommends a dedup pass at least quarterly using the CRM's native or marketplace dedup tool",
-        "Recommends a written data entry policy with required fields and naming conventions",
+        "Recommends a written data entry policy that also sets edit vs. view-only permissions and how to record anonymous and in-honor-of gifts",
         "Recommends assigning a named CRM steward responsible for hygiene",
-        "Recommends NCOA or address updates before major mailings",
+        "Recommends NCOA or another USPS Move Update method within 95 days before major or discounted mailings",
         "Hands the appeal copy and ask strings to nonprofit-annual-appeals"
       ]
     }
