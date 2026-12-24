@@ -7,6 +7,7 @@ metadata:
   supervision_note: "An operating system the whole staff is asked to follow."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-23"
 ---
 
 # Nonprofit EOS/Traction Operating System
@@ -15,8 +16,9 @@ metadata:
 
 An *execution and meeting-rhythm* system for the staff leadership team, not a strategy-setting
 process. EOS terminology (Rocks, L10, Integrator/Visionary) comes from a trademarked methodology
-(EOS Worldwide): internal use is fine, but a certified rollout with full materials is a separate,
-paid path through a licensed EOS Implementer.
+(EOS Worldwide): internal use is fine. EOS Worldwide describes three paths: self-implement with
+the book *Traction* and its free tools, use EOS Academy (free and paid tiers), or hire a
+Professional EOS Implementer for the full EOS Process (a separate, paid path).
 
 - 3-5 year strategic priorities and environmental scan: `nonprofit-strategic-planning`. EOS takes
   those priorities as given. With no plan yet, run that skill first (or use the V/TO's 3-Year
@@ -33,18 +35,20 @@ paid path through a licensed EOS Implementer.
 1. **V/TO** — reframe the 10-year target as a bold long-range mission milestone (not a revenue
    number) and marketing strategy as constituent/beneficiary strategy. Feed the 3-Year Picture and
    1-Year Plan from the strategic plan rather than generating them inside EOS.
-2. **Core Values** — 3-5 observable behaviors the org hires, fires, reviews, and recognizes
-   against. Nonprofit failure mode: aspirational mission language ("we care about equity") instead
-   of behaviors ("we assume positive intent," "we finish what we start"). If a value can't be used
-   in a hiring interview or performance conversation, rewrite it.
+2. **Core Values** — 3-5 observable behaviors (EOS allows 3-7; fewer is easier to use) the org
+   hires, fires, reviews, and recognizes against. Nonprofit failure mode: aspirational mission
+   language ("we care about equity") instead of behaviors ("we assume positive intent," "we finish
+   what we start"). If a value can't be used in a hiring interview or performance conversation,
+   rewrite it.
 3. **Accountability Chart** — 3-7 functional Seats (e.g., Programs, Development, Finance & Ops,
-   Communications), one name per Seat, 3-5 key outcomes each. Map the ED into the Integrator seat;
-   if a founder or long-tenured ED functions as external face, fundraiser, and vision-holder, name
+   Communications), one name per Seat, and no more than 5 major roles each (the EOS maximum). Map
+   the ED into the Integrator seat; if a founder or long-tenured ED functions as external face, fundraiser, and vision-holder, name
    that the Visionary seat. Many nonprofit EDs are Visionary-Integrator hybrids — a capacity strain
    worth addressing with a COO/Director of Operations hire once budget allows.
-4. **Rocks** — 3-5 per person or team per 90-day quarter (EOS allows up to 7; start at 3-5), each
-   with a single owner and a binary done/not-done definition. Company Rocks roll up from the
-   1-Year Plan.
+4. **Rocks** — 3-7 company Rocks per 90-day quarter and 3-5 per leadership team member (EOS
+   allows up to 7; start at 3-5). Staff outside the leadership team usually hold 1-3. Each Rock has
+   a single owner and a binary done/not-done definition. Company Rocks roll up from the 1-Year
+   Plan.
 5. **Scorecard** — 5-15 weekly leading-indicator numbers with a target per line, reviewed every
    L10. Annual lagging metrics (total revenue, annual outcomes) belong in board reporting, not the
    weekly pulse. Example format (targets are placeholders to set locally):
@@ -77,11 +81,16 @@ paid path through a licensed EOS Implementer.
 4. **Design the Scorecard jointly with the finance/data lead** so metrics are ones the org can
    actually pull weekly without a manual scramble — an unsustainable reporting burden is the most
    common reason nonprofit Scorecards die within two quarters.
-5. **Run a Quarterly Pulse Session** (2-4 hours) to review the prior quarter's Rocks, reset new
-   Rocks, and revisit the Issues list at a strategic level; run a lightweight **Annual Planning
-   Session** (1-2 days) to refresh the V/TO in full.
-6. **Train an Integrator/EOS Implementer internally** (or bring in a licensed EOS Implementer) —
-   the system depends on someone besides the ED holding the meeting discipline; if the ED runs
+5. **Run a quarterly session every 90 days** (EOS calls this Quarterly Pulsing; the EOS standard
+   is one full day, about 8 hours, off-site) to review the prior quarter's Rocks, review the V/TO,
+   set new Rocks, and solve the top issues. Once a year, replace it with a two-day **Annual
+   Planning** session that refreshes the V/TO and sets the 1-Year Plan and the next quarter's
+   Rocks. A small team that shortens these sessions should still cover each agenda item and tell
+   staff it is running an adapted version.
+6. **Name an internal EOS lead** (often the Integrator or a COO) who learns the tools from
+   *Traction*, the free EOS Worldwide tools, or EOS Academy, or hire a Professional EOS Implementer.
+   "EOS Implementer" is a licensed EOS Worldwide role, so do not give that title to a staff member.
+   The system depends on someone besides the ED holding the meeting discipline; if the ED runs
    every L10 personally with no one else empowered to call out a skipped step, the system tends to
    erode within 6 months.
 
