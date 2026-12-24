@@ -39,7 +39,7 @@ Or clone the whole library and point your agent at the `skills/` directory.
 | [Advocacy & Public Policy](skills/advocacy-policy) | policy analysis, legislative advocacy, coalition building, voter engagement, grassroots mobilization |
 | [Volunteer & People](skills/volunteer-people) | volunteer management, board recruitment, staff retention, succession planning |
 | [Strategy & Growth](skills/strategy-growth) | strategic planning, EOS/Traction for nonprofits, revenue diversification, mergers & fiscal sponsorship, change management |
-| [Technology & Data](skills/technology-data) | donor CRM, data privacy, digital fundraising tools |
+| [Technology & Data](skills/technology-data) | donor CRM, data privacy, digital fundraising tools, AI adoption |
 | [Retail & Resale Operations](skills/retail-operations) | donation intake & grading, retail pricing & merchandising, retail store operations, online resale, retail staffing, in-kind gift acceptance |
 | [Executive Leadership](skills/executive-leadership) | CEO ↔ board partnership, executive transitions, executive search, executive communications, executive dashboard |
 | [Faith-Based Organizations](skills/faith-based) | church governance, finance & clergy comp, 990 exemption, stewardship & giving, ministerial-exception employment, religious liberty compliance, programs & social services, pastoral communications, lay leadership, facilities & sanctuary |
@@ -47,7 +47,7 @@ Or clone the whole library and point your agent at the `skills/` directory.
 | [Community Development Finance](skills/community-development-finance) | CDFI finance, NMTC deals, opportunity zones, community facilities finance, disaster recovery finance |
 | [Arts & Culture](skills/arts-culture) | box office & subscriptions, membership programs, venue rental & earned income, season & production sponsorship, arts grant writing, season & exhibition planning, commissioning & new work, teaching artists & education, performance & music rights, union agreements & artist visas, AD/ED partnership |
 
-## All skills (102)
+## All skills (103)
 
 | Skill | What it's for |
 |---|---|
@@ -103,6 +103,7 @@ Or clone the whole library and point your agent at the `skills/` directory.
 | `nonprofit-donor-crm` | CRM selection/configuration, data hygiene |
 | `nonprofit-data-privacy` | Donor data privacy, PCI compliance |
 | `nonprofit-digital-fundraising-tools` | Online giving platforms, payment processors |
+| `nonprofit-ai-adoption` | One-page staff AI use policy, first pilot tasks, staff training |
 | `nonprofit-ceo-board-partnership` | CEO's side of the board relationship: board reports, exec-session prep, chair 1:1s, CEO evaluation |
 | `nonprofit-executive-transitions` | Incoming/outgoing/interim ED transitions: 90-day plans, listening tours, handoff memos |
 | `nonprofit-executive-search` | Board-run ED/CEO/C-suite hiring: charter, position profile, comp benchmarking, structured interviews |
@@ -218,7 +219,7 @@ python3 scripts/check_supervision.py --json  # machine-readable output
 The supervision script exits 1 for an invalid level and 2 for malformed metadata. Missing
 supervision fields are reported but do not fail, preserving the incremental-adoption behavior.
 
-All 102 skills currently declare a level: **7 unsupervised, 70 review, 25 expert-required**. The
+All 103 skills currently declare a level: **7 unsupervised, 71 review, 25 expert-required**. The
 `expert-required` set is deliberately small and shares one test — a credentialed professional
 (attorney, CPA, licensed auditor) is genuinely needed, not merely advisable. It covers Form 990
 and charitable registration, bylaws and entity structure, audited statements, indirect cost rates

@@ -25,7 +25,7 @@ Boundary: this skill covers hiring, comp, policy, classification, and review-sys
 culture, morale, and retention practices for existing staff are `nonprofit-staff-retention`.
 Executive transition and leadership pipeline planning is `nonprofit-succession-planning`. Unpaid
 volunteer recruitment/management is `nonprofit-volunteer-management`. Board member recruitment is
-`nonprofit-board-recruitment`.
+`nonprofit-board-recruitment`. The staff AI use policy is `nonprofit-ai-adoption`.
 
 ## Hiring Process Design
 
