@@ -7,6 +7,7 @@ metadata:
   supervision_note: "An AI use policy is adopted internal policy that sets data-handling and review rules for all staff; a knowledgeable staff member must review it, and uses touching employment decisions, health information or client records need counsel."
   date_added: "2026-12-21"
   date_added_source: "git:ec8d14547e8de2d593f39906fcb1bd24709c22f3"
+  last_reviewed: "2026-12-23"
 ---
 
 # Nonprofit AI Adoption
@@ -65,7 +66,9 @@ data out of model training and under your organization's account.
 - **Health information needs a contract, not a setting.** If the organization is a HIPAA covered
   entity or business associate, HHS guidance says a cloud provider that creates, receives,
   maintains or transmits ePHI for it is a business associate and needs a business associate
-  agreement (BAA). No BAA, no PHI in that tool. Confirm with counsel whether HIPAA applies at all.
+  agreement (BAA). No BAA, no PHI in that tool. A signed BAA may not cover every feature: Microsoft
+  says web search queries sent from Copilot to Bing aren't covered by its BAA. Confirm with counsel
+  whether HIPAA applies at all.
 - **Name the approved list in the policy** (e.g., "Microsoft Copilot signed in with your work
   account"), and say personal accounts may be used only for public information.
 
@@ -175,7 +178,7 @@ Teaching points that land:
 
 Accommodate hesitant staff: AI use is encouraged, not graded, and no one's job performance is
 judged on adopting it in the first months. Say plainly whether the organization plans to cut
-positions because of AI; silence on that question is the biggest driver of resistance. If it does
+positions because of AI; if leaders stay silent, staff will fill in the answer themselves. If it does
 plan cuts, that is a change-management and HR matter (hand off).
 
 ### 6. Review at 30 days and 6 months
@@ -197,7 +200,7 @@ tools, vendor terms, new state laws, incidents, and what staff are actually doin
   implement either in full.
 - Don't let a vendor demo set the first tasks. Start from the listening round.
 
-## Verify Before Relying (checked 2026-12-21)
+## Verify Before Relying (checked 2026-12-23)
 
 These change. Re-check at the source before the policy is adopted or reviewed:
 - **Vendor training and data terms** — Microsoft's enterprise data protection page for Copilot;
@@ -206,9 +209,13 @@ These change. Re-check at the source before the policy is adopted or reviewed:
 - **State AI laws on consequential decisions** — Illinois amended its Human Rights Act (HB 3773,
   effective January 1, 2026) to bar employer AI use that has a discriminatory effect in hiring,
   discipline and other employment decisions and to require notice of such use. Colorado replaced
-  its 2024 AI Act with SB 26-189, effective January 1, 2027, with enforcement tied to attorney
-  general rulemaking and pending litigation. Check every state where the organization employs
-  people or serves clients; this skill does not track all states.
+  its 2024 AI Act with SB 26-189 (https://leg.colorado.gov/bills/sb26-189), effective January 1,
+  2027. It covers automated tools that materially influence decisions about employment, housing,
+  education, health care, lending, insurance and public benefits, so it can reach client services
+  as well as hiring. Final rules take effect January 14, 2027, and the attorney general has said
+  enforcement won't begin until mid-April 2027. A pause in enforcement doesn't change the
+  effective date. Check every state where the organization employs people or serves clients; this
+  skill does not track all states.
 - **HIPAA** — HHS cloud computing guidance on business associate agreements.
 - **Copyright** — the U.S. Copyright Office's January 2025 report says purely AI-generated
   material isn't copyrightable and prompts alone aren't enough human control; human-authored

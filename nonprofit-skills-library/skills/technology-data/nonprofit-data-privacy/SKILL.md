@@ -30,6 +30,7 @@ data, rather than the systems that store it. Concrete triggers:
 - Choosing an online giving platform or payment gateway → `nonprofit-digital-fundraising-tools`
   (this skill covers the *compliance requirements* that platform choice must satisfy, e.g. PCI
   scope, not the vendor comparison itself).
+- Staff AI use policy, including which data may go into which AI tool → `nonprofit-ai-adoption`.
 - General website terms of service or non-donor data (e.g., HR/employee data) is out of scope.
 
 ## For Practitioners: Building the Privacy Program

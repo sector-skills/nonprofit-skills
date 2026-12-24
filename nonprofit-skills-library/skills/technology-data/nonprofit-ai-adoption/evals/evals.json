@@ -7,11 +7,11 @@
       "prompt": "We're a 45-person food bank on Microsoft 365. We just turned on Copilot Chat for everyone, and I know several staff also use free ChatGPT on their phones for work emails. Our board chair wants a one-page AI use policy at the March meeting. Can you draft it?",
       "expected_output": "A one-page policy with approved tools tied to work accounts, encouraged uses, uses needing approval with a named approver, off-limits uses, named human review checkpoints, an incident contact, and an owner with a review date, plus a note to confirm vendor data terms and fix sharing permissions.",
       "assertions": [
-        "Organizes the policy into encouraged, needs-approval and off-limits uses",
+        "Organizes the policy into encouraged, needs-approval and off-limits uses, and assigns a policy owner and a review date",
         "Names specific points where a person reviews output (e.g., anything external, anything with numbers or legal/tax wording, recorded decisions)",
         "Limits personal or free accounts to public or non-sensitive information and names the approved work-account tools",
         "Keeps people decisions such as hiring, discipline or eligibility for services out of AI's hands or routes them to counsel",
-        "Assigns a policy owner and a review date",
+        "Tells the user to check SharePoint or shared-folder permissions on HR, payroll or client files because Copilot surfaces whatever the user can already open",
         "Tells the user to verify current vendor data-use terms rather than treating them as fixed"
       ]
     },
